@@ -344,139 +344,6 @@
   {
     "id": 19,
     "type": "CHARACTER_PANEL",
-    "question": "SOLID原則において、「クラスが変更される理由は\n1つだけであるべきである」という原則を\n「〇〇〇〇原則」という？",
-    "answer": "単一責任",
-    "choices": [
-      "単",
-      "一",
-      "責",
-      "任",
-      "開",
-      "放",
-      "閉",
-      "鎖",
-      "置",
-      "換"
-    ],
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 20,
-    "type": "CHARACTER_PANEL",
-    "question": "SOLID原則において、「ソフトウェア要素は拡張に\n対して開かれており、変更に対して\n閉じているべきである」という原則を\n「〇〇〇〇原則」という？",
-    "answer": "開放閉鎖",
-    "choices": [
-      "単",
-      "一",
-      "責",
-      "任",
-      "開",
-      "放",
-      "閉",
-      "鎖",
-      "置",
-      "換"
-    ],
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 21,
-    "type": "CHARACTER_PANEL",
-    "question": "SOLID原則において、「サブタイプの\nオブジェクトはスーパータイプのオブジェクトの\n仕様に従わなければならない」という原則を\n「〇〇〇〇置換原則」という？",
-    "answer": "リスコフ",
-    "choices": [
-      "リ",
-      "ス",
-      "コ",
-      "フ",
-      "マ",
-      "イ",
-      "ヌ",
-      "ヨ",
-      "ド",
-      "ア"
-    ],
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 22,
-    "type": "CHARACTER_PANEL",
-    "question": "SOLID原則において、「抽象は詳細に依存しては\nならない。詳細が中小に依存するべきである」\nという原則を「〇〇〇〇〇原則」という？",
-    "answer": "依存性逆転",
-    "choices": [
-      "依",
-      "存",
-      "性",
-      "逆",
-      "転",
-      "特",
-      "閉",
-      "鎖",
-      "置",
-      "換"
-    ],
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 23,
-    "type": "CHARACTER_PANEL",
-    "question": "生体認証システムなどの精度を表す指標の1つで\n「本人が認証を試みているのに本人でないと\n認識され拒否してしまう割合」を何という？",
-    "answer": "本人拒否率",
-    "choices": [
-      "本",
-      "人",
-      "拒",
-      "否",
-      "率",
-      "他",
-      "不",
-      "受",
-      "入",
-      "危"
-    ],
-    "difficulty": "HARD"
-  },
-  {
-    "id": 24,
-    "type": "CHARACTER_PANEL",
-    "question": "生体認証システムなどの精度を表す指標の1つで\n「他人が認証を試みているのに本人であると\n誤認識されてしまう割合」を何という？",
-    "answer": "他人受入率",
-    "choices": [
-      "本",
-      "人",
-      "拒",
-      "否",
-      "率",
-      "他",
-      "不",
-      "受",
-      "入",
-      "危"
-    ],
-    "difficulty": "HARD"
-  },
-  {
-    "id": 25,
-    "type": "CHARACTER_PANEL",
-    "question": "ログインなどの本人確認の際、性質の異なる\n「2つの要素」を組み合わせて\n本人確認を行う仕組みを何という？",
-    "answer": "二要素認証",
-    "choices": [
-      "二",
-      "要",
-      "素",
-      "認",
-      "証",
-      "三",
-      "定",
-      "糸",
-      "性",
-      "脆"
-    ],
-    "difficulty": "HARD"
-  },
-  {
-    "id": 26,
-    "type": "CHARACTER_PANEL",
     "question": "桜の開花予想日が同じである日本の各地点を\n結んだ線のことを、天気図上では線で表現される\n「寒冷前線」「温暖前線」になぞらえてなんという？",
     "answer": "桜前線",
     "choices": [
@@ -494,7 +361,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 27,
+    "id": 20,
     "type": "CHARACTER_PANEL",
     "question": "グラフ上のある一点でグラフに接する\n直線の傾きとして求められるものは何？",
     "answer": "微分係数",
@@ -513,7 +380,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 28,
+    "id": 21,
     "type": "CHARACTER_PANEL",
     "question": "グラフ上のある一点でグラフに接する\n直線の傾きとして求められるものは、\\w\n「微分係数」ですが、\\w微分係数の\n変化の様子を表す関数は何？",
     "answer": "導関数",
@@ -532,26 +399,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 29,
-    "type": "CHARACTER_PANEL",
-    "question": "コンピューターで、情報を一時的に保存する\n主記憶装置を何という？",
-    "answer": "メモリ",
-    "choices": [
-      "メ",
-      "モ",
-      "リ",
-      "マ",
-      "ミ",
-      "ム",
-      "ラ",
-      "ル",
-      "レ",
-      "ロ"
-    ],
-    "difficulty": "EASY"
-  },
-  {
-    "id": 30,
+    "id": 22,
     "type": "CHARACTER_PANEL",
     "question": "霊長類に見られる特徴で\n親指が他の4本の指と向かい合うように\n位置する性質を「〇〇〇〇性」という？",
     "answer": "母指対向",
@@ -570,7 +418,7 @@
     "difficulty": "EASY"
   },
   {
-    "id": 31,
+    "id": 23,
     "type": "CHARACTER_PANEL",
     "question": "熱力学において、系の乱雑さやエネルギーの\n分散を表す状態量は何？",
     "answer": "エントロピー",
@@ -589,7 +437,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 32,
+    "id": 24,
     "type": "CHARACTER_PANEL",
     "question": "惑星の運動に関する三つの法則を発見した\nドイツの天文学者は誰？",
     "answer": "ケプラー",
@@ -608,7 +456,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 33,
+    "id": 25,
     "type": "CHARACTER_PANEL",
     "question": "電磁誘導の法則を発見したイギリスの科学者は誰？",
     "answer": "ファラデー",
@@ -627,7 +475,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 34,
+    "id": 26,
     "type": "CHARACTER_PANEL",
     "question": "微分積分学の基本定理を独立して確立した\nドイツの数学者は誰？",
     "answer": "ライプニッツ",
@@ -646,7 +494,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 35,
+    "id": 27,
     "type": "CHARACTER_PANEL",
     "question": "進化論を著書『種の起源』で発表した\nイギリスの博物学者は誰？",
     "answer": "ダーウィン",
@@ -665,26 +513,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 36,
-    "type": "CHARACTER_PANEL",
-    "question": "不完全性定理を証明した\nオーストリア出身の数学者は誰？",
-    "answer": "ゲーデル",
-    "choices": [
-      "ゲ",
-      "ー",
-      "デ",
-      "ル",
-      "カ",
-      "ン",
-      "ト",
-      "ア",
-      "リ",
-      "ス"
-    ],
-    "difficulty": "HARD"
-  },
-  {
-    "id": 37,
+    "id": 28,
     "type": "CHARACTER_PANEL",
     "question": "国際単位系において、電気抵抗の単位は何？",
     "answer": "オーム",
@@ -703,7 +532,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 38,
+    "id": 29,
     "type": "CHARACTER_PANEL",
     "question": "DNAの二重らせん構造の解明で知られる科学者のうち\nワトソンとともに研究した人物は誰？",
     "answer": "クリック",
@@ -722,7 +551,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 39,
+    "id": 30,
     "type": "CHARACTER_PANEL",
     "question": "DNAの二重らせん構造の解明で知られる科学者のうち\nクリックとともに研究した人物は誰？",
     "answer": "ワトソン",
@@ -741,7 +570,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 40,
+    "id": 31,
     "type": "CHARACTER_PANEL",
     "question": "光合成において、光エネルギーを吸収する\n主要な色素は何？",
     "answer": "クロロフィル",
@@ -760,7 +589,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 41,
+    "id": 32,
     "type": "CHARACTER_PANEL",
     "question": "細胞内でタンパク質の合成が行われる小器官は何？",
     "answer": "リボソーム",
@@ -779,7 +608,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 42,
+    "id": 33,
     "type": "CHARACTER_PANEL",
     "question": "地球の地質時代において\n恐竜が繁栄した中生代を構成する三つの紀のうち\n最も古いものは？",
     "answer": "三畳紀",
@@ -798,7 +627,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 43,
+    "id": 34,
     "type": "CHARACTER_PANEL",
     "question": "数学において、円周の直径に対する比を表す\n定数は何？",
     "answer": "円周率",
@@ -817,26 +646,7 @@
     "difficulty": "EASY"
   },
   {
-    "id": 44,
-    "type": "CHARACTER_PANEL",
-    "question": "コンピュータ科学において\n計算可能性の理論の基礎を築いた\nイギリスの数学者は誰？",
-    "answer": "チューリング",
-    "choices": [
-      "チ",
-      "ュ",
-      "ー",
-      "リ",
-      "ン",
-      "グ",
-      "ノ",
-      "イ",
-      "マ",
-      "モ"
-    ],
-    "difficulty": "HARD"
-  },
-  {
-    "id": 45,
+    "id": 35,
     "type": "CHARACTER_PANEL",
     "question": "液晶ディスプレイにおいて、光の透過を\n制御するために液晶層の前後などに配置される、\n特定方向の偏光を透過させる部品は何？",
     "answer": "偏光板",
@@ -855,7 +665,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 46,
+    "id": 36,
     "type": "CHARACTER_PANEL",
     "question": "散布図に表された2つのデータの関係性をもっとも\nうまく説明・近似するために引かれる直線を\n何という？",
     "answer": "回帰直線",
@@ -874,7 +684,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 47,
+    "id": 37,
     "type": "CHARACTER_PANEL",
     "question": "中学校の数学で学習する、加減法や代入法などを\n用いて複数の方程式を同時に満たす未知数の値を\n求めるものを何という？",
     "answer": "連立方程式",
@@ -893,7 +703,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 48,
+    "id": 38,
     "type": "CHARACTER_PANEL",
     "question": "ベクトルや行列などを主な研究対象とし\n連立一次方程式の解法などにも応用される\n数学の分野を何という？",
     "answer": "線形代数",
@@ -912,7 +722,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 49,
+    "id": 39,
     "type": "CHARACTER_PANEL",
     "question": "電気回路の交流解析や量子力学などで利用され\n実部と虚部を持ち、加減乗除などの演算が\n定義されている数を何という？",
     "answer": "複素数",
@@ -931,7 +741,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 50,
+    "id": 40,
     "type": "CHARACTER_PANEL",
     "question": "音波や電磁波などの周期的な現象を\n数学的に表現する際に用いられる、\nサインやコサインなどが代表例として\n知られる関数の総称は何？",
     "answer": "三角関数",
@@ -950,7 +760,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 51,
+    "id": 41,
     "type": "CHARACTER_PANEL",
     "question": "円において、1つの弧に対する円周角の大きさは\nその弧に対する中心角の半分になることを示す\n定理を何という？",
     "answer": "円周角の定理",
@@ -969,7 +779,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 52,
+    "id": 42,
     "type": "CHARACTER_PANEL",
     "question": "三角形の各頂点から対辺に向かって引いた\n3本の線分が1点で交わる場合、各辺の分割比を\n特定の順序で掛け合わせると1になることを示す定理を\n「〇〇〇の定理」という？",
     "answer": "チェバ",
@@ -988,7 +798,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 53,
+    "id": 43,
     "type": "CHARACTER_PANEL",
     "question": "ガラス管の内側に塗られた蛍光物質が\n紫外線を吸収し、目に見える光を放つ\n仕組みを利用した照明器具は何？",
     "answer": "蛍光灯",
@@ -1007,26 +817,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 54,
-    "type": "CHARACTER_PANEL",
-    "question": "ソフトウェア開発において、データやユーザー\nなどを重複しにくい値で識別するために\n使われる、一般的に128ビットで構成される\n識別子をアルファベット4文字で何という？",
-    "answer": "UUID",
-    "choices": [
-      "U",
-      "I",
-      "D",
-      "H",
-      "J",
-      "K",
-      "B",
-      "C",
-      "S",
-      "T"
-    ],
-    "difficulty": "HARD"
-  },
-  {
-    "id": 55,
+    "id": 44,
     "type": "CHARACTER_PANEL",
     "question": "医療現場で点滴や傷口の洗浄などに使用される\n塩化ナトリウムを0.9％の濃度で含む水溶液を\n何という？",
     "answer": "生理食塩水",
@@ -1045,7 +836,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 56,
+    "id": 45,
     "type": "CHARACTER_PANEL",
     "question": "冬場にドアノブに触れたとき、突然「パチッ」とした\n痛みを感じる原因となる、物体に蓄積した電荷による\n電気的な現象を何という？",
     "answer": "静電気",
@@ -1064,7 +855,7 @@
     "difficulty": "EASY"
   },
   {
-    "id": 57,
+    "id": 46,
     "type": "CHARACTER_PANEL",
     "question": "2つ以上の整数に共通する正の倍数のうち\n最も小さいものを何という？",
     "answer": "最小公倍数",
@@ -1083,7 +874,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 58,
+    "id": 47,
     "type": "CHARACTER_PANEL",
     "question": "2つ以上の整数に共通する正の倍数のうち\n最も小さいものを\\w「最小公倍数」といいますが、\\w\n2つ以上の正の整数に共通する約数のうち\n最も大きいものを何という？",
     "answer": "最大公約数",
@@ -1102,7 +893,7 @@
     "difficulty": "NORMAL"
   },
   {
-    "id": 59,
+    "id": 48,
     "type": "CHARACTER_PANEL",
     "question": "天気予報において、ある地域で一定時間内に\n雨や雪が降る可能性を、パーセントで\n表したものを何という？",
     "answer": "降水確率",
@@ -1121,7 +912,7 @@
     "difficulty": "EASY"
   },
   {
-    "id": 60,
+    "id": 49,
     "type": "CHARACTER_PANEL",
     "question": "網膜などの感覚神経系で見られ、隣接する神経細胞の\n活動を抑えることによって、刺激のコントラストや\n輪郭を強調する神経機構を何という？",
     "answer": "側方抑制",
@@ -1140,7 +931,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 61,
+    "id": 50,
     "type": "CHARACTER_PANEL",
     "question": "心臓が規則正しく拍動するために必要な仕組みで、\n洞房結節、房室結節、ヒス束、プルキンエ線維など\nによって構成されるものを「〇〇〇〇系」という？",
     "answer": "刺激伝導",
@@ -1159,7 +950,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 62,
+    "id": 51,
     "type": "CHARACTER_PANEL",
     "question": "平面や空間において、互いに垂直に交わる\n座標軸を用いて点の位置を表す座標系を\n「〇〇〇〇系」という？",
     "answer": "直交座標",
@@ -1178,7 +969,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 63,
+    "id": 52,
     "type": "CHARACTER_PANEL",
     "question": "平面上の点の位置を、原点からの距離と\n基準となる方向からの角度によって表す\n座標系を「〇〇〇系」という？",
     "answer": "極座標",
@@ -1197,7 +988,7 @@
     "difficulty": "HARD"
   },
   {
-    "id": 64,
+    "id": 53,
     "type": "CHARACTER_PANEL",
     "question": "空気中を落下する物体が、空気抵抗の影響によって\nそれ以上加速しなくなったときの一定の速度を\n何という？",
     "answer": "終端速度",

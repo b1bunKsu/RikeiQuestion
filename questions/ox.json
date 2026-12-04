@@ -2,322 +2,630 @@
   {
     "id": 1,
     "type": "OX",
-    "question": "太陽系で最も大きい惑星は\\w木星である",
+    "question": "磁石のN極とN極を近づけると、互いに\\w反発する",
     "answer": "O",
     "difficulty": "EASY"
   },
   {
     "id": 2,
     "type": "OX",
-    "question": "太陽系で最も大きい惑星は\\w土星である",
+    "question": "磁石のN極とN極を近づけると、互いに\\w引き合う",
     "answer": "X",
     "difficulty": "EASY"
   },
   {
     "id": 3,
     "type": "OX",
-    "question": "ヒトの体細胞に含まれる染色体の数は通常\\w46本である",
+    "question": "アサガオの種子が発芽するとき、\n最初に出てくるのは\\w根である",
     "answer": "O",
     "difficulty": "EASY"
   },
   {
     "id": 4,
     "type": "OX",
-    "question": "ヒトの体細胞に含まれる染色体の数は通常\\w48本である",
+    "question": "アサガオの種子が発芽するとき、\n最初に出てくるのは\\w葉である",
     "answer": "X",
     "difficulty": "EASY"
   },
   {
     "id": 5,
     "type": "OX",
-    "question": "元素記号Feが表す元素は\\w鉄である",
+    "question": "太陽は東の空から昇り、\\w西の空に沈む",
     "answer": "O",
     "difficulty": "EASY"
   },
   {
     "id": 6,
     "type": "OX",
-    "question": "元素記号Feが表す元素は\\w銅である",
+    "question": "太陽は東の空から昇り、\\w北の空に沈む",
     "answer": "X",
     "difficulty": "EASY"
   },
   {
     "id": 7,
     "type": "OX",
-    "question": "直角三角形において、斜辺の長さの2乗は\\w他の2辺の長さの2乗の和に等しい",
+    "question": "水が凍って氷になると、その体積は\\w大きくなる",
     "answer": "O",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 8,
     "type": "OX",
-    "question": "直角三角形において、斜辺の長さの2乗は\\w他の2辺の長さの2乗の差に等しい",
+    "question": "水が凍って氷になると、その体積は\\w小さくなる",
     "answer": "X",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 9,
     "type": "OX",
-    "question": "地球の大気中で最も多く含まれる気体は\\w窒素である",
+    "question": "メダカの腹びれは、雄にも雌にも\\wある",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 10,
     "type": "OX",
-    "question": "地球の大気中で最も多く含まれる気体は\\w酸素である",
+    "question": "メダカの腹びれは、雄にも雌にも\\wない",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 11,
     "type": "OX",
-    "question": "光合成において、植物が放出する酸素は主に\\w水に由来する",
+    "question": "デンプンにヨウ素液を加えると、\\w青紫色になる",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 12,
     "type": "OX",
-    "question": "光合成において、植物が放出する酸素は主に\\w二酸化炭素に由来する",
+    "question": "デンプンにヨウ素液を加えると、\\w赤紫色になる",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 13,
     "type": "OX",
-    "question": "理想気体の状態方程式は\\wPV=nRTで表される",
+    "question": "振り子のおもりの重さを変えずに\n振り子の長さを長くすると、\n1往復する時間は\\w長くなる",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 14,
     "type": "OX",
-    "question": "理想気体の状態方程式は\\wPV=nR/Tで表される",
+    "question": "振り子のおもりの重さを変えずに\n振り子の長さを長くすると、\n1往復する時間は\\w短くなる",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 15,
     "type": "OX",
-    "question": "細胞分裂の際、染色体を両極へ移動させる構造は\\w紡錘体である",
+    "question": "塩酸に青色リトマス紙をつけると、\nリトマス紙は\\w赤色に変化する",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 16,
     "type": "OX",
-    "question": "細胞分裂の際、染色体を両極へ移動させる構造は\\wゴルジ体である",
+    "question": "塩酸に青色リトマス紙をつけると、\nリトマス紙は\\w青色のままである",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 17,
     "type": "OX",
-    "question": "量子力学における不確定性原理では、位置と運動量の不確定さの積は\\w一定の下限を持つ",
+    "question": "1リットルは\\w1000ミリリットルである",
     "answer": "O",
-    "difficulty": "HARD"
+    "difficulty": "EASY"
   },
   {
     "id": 18,
     "type": "OX",
-    "question": "量子力学における不確定性原理では、位置と運動量の不確定さの積は\\w必ずゼロになる",
+    "question": "1リットルは\\w100ミリリットルである",
     "answer": "X",
-    "difficulty": "HARD"
+    "difficulty": "EASY"
   },
   {
     "id": 19,
     "type": "OX",
-    "question": "熱力学第二法則によれば、孤立系のエントロピーは\\w減少しない",
+    "question": "1時間30分を分だけで表すと、\\w90分である",
     "answer": "O",
-    "difficulty": "HARD"
+    "difficulty": "EASY"
   },
   {
     "id": 20,
     "type": "OX",
-    "question": "熱力学第二法則によれば、孤立系のエントロピーは\\w必ず減少する",
+    "question": "1時間30分を分だけで表すと、\\w130分である",
     "answer": "X",
-    "difficulty": "HARD"
+    "difficulty": "EASY"
   },
   {
     "id": 21,
     "type": "OX",
-    "question": "素数のうち、唯一の偶数は\\w2である",
+    "question": "立方体を構成する面の数は\\w6つである",
     "answer": "O",
     "difficulty": "EASY"
   },
   {
     "id": 22,
     "type": "OX",
-    "question": "素数のうち、唯一の偶数は\\w4である",
+    "question": "立方体を構成する面の数は\\w8つである",
     "answer": "X",
     "difficulty": "EASY"
   },
   {
     "id": 23,
     "type": "OX",
-    "question": "音は真空中を\\w伝わらない",
+    "question": "三角形の面積は、底辺×高さを計算した後に\n\\w2で割ることで求められる",
     "answer": "O",
     "difficulty": "EASY"
   },
   {
     "id": 24,
     "type": "OX",
-    "question": "音は真空中を\\w伝わる",
+    "question": "三角形の面積は、底辺×高さを計算した後に\n\\w3で割ることで求められる",
     "answer": "X",
     "difficulty": "EASY"
   },
   {
     "id": 25,
     "type": "OX",
-    "question": "地球の自転周期は、太陽に対して約\\w24時間である",
+    "question": "1平方メートルは\\w10000平方センチメートルである",
     "answer": "O",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 26,
     "type": "OX",
-    "question": "地球の自転周期は、太陽に対して約\\w12時間である",
+    "question": "1平方メートルは\\w100平方センチメートルである",
     "answer": "X",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 27,
     "type": "OX",
-    "question": "水溶液のpHが7より小さい場合、その水溶液は\\w酸性である",
+    "question": "ある数を0.5で割ることは、\nその数を\\w2倍することと等しい",
     "answer": "O",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 28,
     "type": "OX",
-    "question": "水溶液のpHが7より小さい場合、その水溶液は\\wアルカリ性である",
+    "question": "ある数を0.5で割ることは、\nその数を\\w半分にすることと等しい",
     "answer": "X",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 29,
     "type": "OX",
-    "question": "真核細胞において、ATPの大部分が生成される細胞小器官は\\wミトコンドリアである",
+    "question": "ある商品の値段を20％値上げした後、\nその値段から20％値下げすると、\n最初の値段より\\w安くなる",
     "answer": "O",
-    "difficulty": "NORMAL"
+    "difficulty": "HARD"
   },
   {
     "id": 30,
     "type": "OX",
-    "question": "真核細胞において、ATPの大部分が生成される細胞小器官は\\wゴルジ体である",
+    "question": "ある商品の値段を20％値上げした後、\nその値段から20％値下げすると、\n最初の値段より\\w高くなる",
     "answer": "X",
-    "difficulty": "NORMAL"
+    "difficulty": "HARD"
   },
   {
     "id": 31,
     "type": "OX",
-    "question": "標準的なDNAの二重らせん構造では、2本の鎖は\\w逆平行に並んでいる",
+    "question": "光が空気中から水中へ斜めに進むとき、\n屈折角は入射角より\\w小さくなる",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 32,
     "type": "OX",
-    "question": "標準的なDNAの二重らせん構造では、2本の鎖は\\w同じ方向に並んでいる",
+    "question": "光が空気中から水中へ斜めに進むとき、\n屈折角は入射角より\\w大きくなる",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 33,
     "type": "OX",
-    "question": "電磁波のうち、可視光より波長が短いものは\\w紫外線である",
+    "question": "音を発生させる物体の振動数が大きくなると、\n音は\\w高くなる",
     "answer": "O",
-    "difficulty": "NORMAL"
+    "difficulty": "EASY"
   },
   {
     "id": 34,
     "type": "OX",
-    "question": "電磁波のうち、可視光より波長が短いものは\\w赤外線である",
+    "question": "音を発生させる物体の振動数が大きくなると、\n音は\\w低くなる",
     "answer": "X",
-    "difficulty": "NORMAL"
+    "difficulty": "EASY"
   },
   {
     "id": 35,
     "type": "OX",
-    "question": "地球の内部構造において、外核は主に\\w液体の鉄とニッケルからなる",
+    "question": "電流の大きさを一定にしたまま抵抗を2倍にすると、\n抵抗にかかる電圧は\\w2倍になる",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 36,
     "type": "OX",
-    "question": "地球の内部構造において、外核は主に\\w固体の鉄とニッケルからなる",
+    "question": "電流の大きさを一定にしたまま抵抗を2倍にすると、\n抵抗にかかる電圧は\\w半分になる",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 37,
     "type": "OX",
-    "question": "放射性崩壊におけるベータマイナス崩壊では、原子核内の\\w中性子が陽子に変化する",
+    "question": "凸レンズの焦点より内側に物体を置いたときに\nできる像は\\w虚像である",
     "answer": "O",
     "difficulty": "HARD"
   },
   {
     "id": 38,
     "type": "OX",
-    "question": "放射性崩壊におけるベータマイナス崩壊では、原子核内の\\w陽子が中性子に変化する",
+    "question": "凸レンズの焦点より内側に物体を置いたときに\nできる像は\\w実像である",
     "answer": "X",
     "difficulty": "HARD"
   },
   {
     "id": 39,
     "type": "OX",
-    "question": "ヒトの体細胞に含まれる染色体の数は通常\\w46本である",
+    "question": "酸化銀を加熱して分解すると、銀と\\w酸素が発生する",
     "answer": "O",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 40,
     "type": "OX",
-    "question": "ヒトの体細胞に含まれる染色体の数は通常\\w48本である",
+    "question": "酸化銀を加熱して分解すると、銀と\\w水素が発生する",
     "answer": "X",
-    "difficulty": "EASY"
+    "difficulty": "NORMAL"
   },
   {
     "id": 41,
     "type": "OX",
-    "question": "直角三角形において、斜辺の長さの2乗は\\w他の2辺の長さの2乗の和に等しい",
+    "question": "塩化銅水溶液を電気分解すると、\n銅が付着するのは\\w陰極である",
     "answer": "O",
-    "difficulty": "EASY"
+    "difficulty": "HARD"
   },
   {
     "id": 42,
     "type": "OX",
-    "question": "直角三角形において、斜辺の長さの2乗は\\w他の2辺の長さの2乗の差に等しい",
+    "question": "塩化銅水溶液を電気分解すると、\n銅が付着するのは\\w陽極である",
     "answer": "X",
-    "difficulty": "EASY"
+    "difficulty": "HARD"
   },
   {
     "id": 43,
     "type": "OX",
-    "question": "地球の大気中で最も多く含まれる気体は\\w窒素である",
+    "question": "炭酸水素ナトリウムを加熱して発生する気体のうち、\n石灰水を白く濁らせるのは\\w二酸化炭素である",
     "answer": "O",
     "difficulty": "NORMAL"
   },
   {
     "id": 44,
     "type": "OX",
-    "question": "地球の大気中で最も多く含まれる気体は\\w酸素である",
+    "question": "炭酸水素ナトリウムを加熱して発生する気体のうち、\n石灰水を白く濁らせるのは\\w酸素である",
     "answer": "X",
     "difficulty": "NORMAL"
   },
   {
     "id": 45,
     "type": "OX",
-    "question": "熱力学第二法則によれば、孤立系のエントロピーは\\w減少しない",
+    "question": "植物の根から吸収された水や\n無機養分が主に通る管は\\w道管である",
     "answer": "O",
-    "difficulty": "HARD"
+    "difficulty": "NORMAL"
   },
   {
     "id": 46,
     "type": "OX",
-    "question": "熱力学第二法則によれば、孤立系のエントロピーは\\w必ず減少する",
+    "question": "植物の根から吸収された水や\n無機養分が主に通る管は\\w師管である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 47,
+    "type": "OX",
+    "question": "ヒトの血液の成分のうち、\n主に酸素を運ぶ役割を持つのは\\w赤血球である",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 48,
+    "type": "OX",
+    "question": "ヒトの血液の成分のうち、\n主に酸素を運ぶ役割を持つのは\\w白血球である",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 49,
+    "type": "OX",
+    "question": "マグマが地下深くでゆっくり冷えて\n固まってできる岩石を\\w深成岩という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 50,
+    "type": "OX",
+    "question": "マグマが地下深くでゆっくり冷えて\n固まってできる岩石を\\w火山岩という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 51,
+    "type": "OX",
+    "question": "負の数と負の数を掛け合わせると、\n積は\\w正の数になる",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 52,
+    "type": "OX",
+    "question": "負の数と負の数を掛け合わせると、\n積は\\w負の数になる",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 53,
+    "type": "OX",
+    "question": "一次関数y=3x+2のグラフにおいて、\n傾きは\\w3である",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 54,
+    "type": "OX",
+    "question": "一次関数y=3x+2のグラフにおいて、\n傾きは\\w2である",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 55,
+    "type": "OX",
+    "question": "三角形の外角の大きさは、\nそれと隣り合わない2つの内角の\\w和に等しい",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 56,
+    "type": "OX",
+    "question": "三角形の外角の大きさは、\nそれと隣り合わない2つの内角の\\w差に等しい",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 57,
+    "type": "OX",
+    "question": "2つの相似な三角形の相似比が\n2:3であるとき、面積比は\\w4:9である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 58,
+    "type": "OX",
+    "question": "2つの相似な三角形の相似比が\n2:3であるとき、面積比は\\w8:27である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 59,
+    "type": "OX",
+    "question": "同じ円において、同じ弧に対する\n円周角の大きさは、中心角の\\w半分である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 60,
+    "type": "OX",
+    "question": "同じ円において、同じ弧に対する\n円周角の大きさは、中心角の\\w2倍である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 61,
+    "type": "OX",
+    "question": "物体の質量を一定にしたまま速さを2倍にすると、\n運動エネルギーは\\w4倍になる",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 62,
+    "type": "OX",
+    "question": "物体の質量を一定にしたまま速さを2倍にすると、\n運動エネルギーは\\w2倍になる",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 63,
+    "type": "OX",
+    "question": "万有引力の大きさは、\n2つの物体の質量を一定とすると、\n物体間の距離の2乗に\\w反比例する",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 64,
+    "type": "OX",
+    "question": "万有引力の大きさは、\n2つの物体の質量を一定とすると、\n物体間の距離の2乗に\\w比例する",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 65,
+    "type": "OX",
+    "question": "光電効果において、放出される光電子の\n最大運動エネルギーを決める光の性質は\n\\w振動数である",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 66,
+    "type": "OX",
+    "question": "光電効果において、放出される光電子の\n最大運動エネルギーを決める光の性質は\n\\w強度である",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 67,
+    "type": "OX",
+    "question": "原子番号は、原子核に含まれる\\w陽子の数を表している",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 68,
+    "type": "OX",
+    "question": "原子番号は、原子核に含まれる\\w中性子の数を表している",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 69,
+    "type": "OX",
+    "question": "酸化還元反応において、\n物質が電子を失うことを\\w酸化という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 70,
+    "type": "OX",
+    "question": "酸化還元反応において、\n物質が電子を失うことを\\w還元という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 71,
+    "type": "OX",
+    "question": "可逆反応において、\n触媒を加えると化学平衡に達するまでの\n時間は短くなるが、平衡定数は\\w変化しない",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 72,
+    "type": "OX",
+    "question": "可逆反応において、\n触媒を加えると化学平衡に達するまでの\n時間は短くなるが、平衡定数は\\w大きくなる",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 73,
+    "type": "OX",
+    "question": "DNAの塩基配列をもとに\nRNAが合成される過程を\\w転写という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 74,
+    "type": "OX",
+    "question": "DNAの塩基配列をもとに\nRNAが合成される過程を\\w翻訳という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 75,
+    "type": "OX",
+    "question": "ヒトの血糖値を低下させる働きを持つホルモンは\n\\wインスリンである",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 76,
+    "type": "OX",
+    "question": "ヒトの血糖値を低下させる働きを持つホルモンは\n\\wグルカゴンである",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 77,
+    "type": "OX",
+    "question": "真核細胞の呼吸において、\n解糖系が行われる場所は\\w細胞質基質である",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 78,
+    "type": "OX",
+    "question": "真核細胞の呼吸において、\n解糖系が行われる場所は\\wミトコンドリアの\nマトリックスである",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 79,
+    "type": "OX",
+    "question": "恒星の表面温度を比較すると、\n青白い恒星は赤い恒星よりも表面温度が\\w高い",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 80,
+    "type": "OX",
+    "question": "恒星の表面温度を比較すると、\n青白い恒星は赤い恒星よりも表面温度が\\w低い",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 81,
+    "type": "OX",
+    "question": "地球の地殻とマントルの境界を\n\\wモホロビチッチ不連続面という",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 82,
+    "type": "OX",
+    "question": "地球の地殻とマントルの境界を\n\\wグーテンベルク不連続面という",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 83,
+    "type": "OX",
+    "question": "二次方程式の判別式が負の値であるとき、\n異なる実数解の個数は\\w0個である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 84,
+    "type": "OX",
+    "question": "二次方程式の判別式が負の値であるとき、\n異なる実数解の個数は\\w2個である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 85,
+    "type": "OX",
+    "question": "三角関数において、sin30°の値は\\w1/2である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 86,
+    "type": "OX",
+    "question": "三角関数において、sin30°の値は\\w√3/2である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 87,
+    "type": "OX",
+    "question": "数列において、隣り合う項の差が常に一定である\n数列を\\w等差数列という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 88,
+    "type": "OX",
+    "question": "数列において、隣り合う項の差が常に一定である\n数列を\\w等比数列という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 89,
+    "type": "OX",
+    "question": "関数y=sin xをxについて微分すると、\\wy=cos xとなる",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 90,
+    "type": "OX",
+    "question": "関数y=sin xをxについて微分すると、\\wy=-cos xとなる",
     "answer": "X",
     "difficulty": "HARD"
   }

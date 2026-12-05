@@ -2,21 +2,21 @@
   {
     "id": 1,
     "type": "CUBE",
-    "question": "キャベツなどの葉に卵を産む、白い翅を持つチョウ",
+    "question": "キャベツなどの葉に卵を産む、\n白い翅を持つチョウ",
     "answer": "モンシロチョウ",
     "difficulty": "EASY"
   },
   {
     "id": 2,
     "type": "CUBE",
-    "question": "発達した大あごを持ち、その形が武士のかぶとの飾りに似ている昆虫",
+    "question": "発達した大あごを持ち、その形が\n武士のかぶとの飾りに似ている昆虫",
     "answer": "クワガタムシ",
     "difficulty": "EASY"
   },
   {
     "id": 3,
     "type": "CUBE",
-    "question": "丸みを帯びた体を持ち、アブラムシを食べる種類も多い昆虫",
+    "question": "丸みを帯びた体を持ち、\nアブラムシを食べる種類も多い昆虫",
     "answer": "テントウムシ",
     "difficulty": "EASY"
   },
@@ -30,14 +30,14 @@
   {
     "id": 5,
     "type": "CUBE",
-    "question": "小学校の理科で種子の発芽条件を調べる実験によく使われるマメ科の植物",
+    "question": "小学校の理科で種子の発芽条件を\n調べる実験によく使われるマメ科の植物",
     "answer": "インゲンマメ",
     "difficulty": "NORMAL"
   },
   {
     "id": 6,
     "type": "CUBE",
-    "question": "熟した果実に触れるとはじけて種子を飛ばす、ツリフネソウ科の植物",
+    "question": "熟した果実に触れるとはじけて種子を飛ばす、\nツリフネソウ科の植物",
     "answer": "ホウセンカ",
     "difficulty": "NORMAL"
   },
@@ -51,154 +51,154 @@
   {
     "id": 8,
     "type": "CUBE",
-    "question": "缶や箔などの材料に使われる、元素記号Alで表される軽い金属",
+    "question": "缶や箔などの材料に使われる、\n元素記号Alで表される軽い金属",
     "answer": "アルミニウム",
     "difficulty": "EASY"
   },
   {
     "id": 9,
     "type": "CUBE",
-    "question": "電気を蓄えたり放出したりすることができる電子部品",
+    "question": "電気を蓄えたり放出したりすることができる\n電子部品",
     "answer": "コンデンサー",
     "difficulty": "NORMAL"
   },
   {
     "id": 10,
     "type": "CUBE",
-    "question": "少量の液体を吸い取ったり、滴下したりするための実験器具",
+    "question": "少量の液体を吸い取ったり、\n滴下したりするための実験器具",
     "answer": "スポイト",
     "difficulty": "EASY"
   },
   {
     "id": 11,
     "type": "CUBE",
-    "question": "酸性やアルカリ性を調べるための試験紙に使われる色素",
+    "question": "酸性やアルカリ性を調べるための\n試験紙に使われる色素",
     "answer": "リトマス",
     "difficulty": "NORMAL"
   },
   {
     "id": 12,
     "type": "CUBE",
-    "question": "オリオン座にある赤色の恒星で、冬の大三角を構成する星の一つ",
+    "question": "オリオン座にある赤色の恒星で、\n冬の大三角を構成する星の一つ",
     "answer": "ベテルギウス",
     "difficulty": "NORMAL"
   },
   {
     "id": 13,
     "type": "CUBE",
-    "question": "わし座の一等星で、七夕の彦星として知られる恒星",
+    "question": "わし座の一等星で、\n七夕の彦星として知られる恒星",
     "answer": "アルタイル",
     "difficulty": "NORMAL"
   },
   {
     "id": 14,
     "type": "CUBE",
-    "question": "渦巻き状の殻を持ち、中生代の示準化石として知られる生物",
+    "question": "渦巻き状の殻を持ち、\n中生代の示準化石として知られる生物",
     "answer": "アンモナイト",
     "difficulty": "NORMAL"
   },
   {
     "id": 15,
     "type": "CUBE",
-    "question": "古生代に繁栄した、体が縦に三つの部分に分かれて見える節足動物",
+    "question": "古生代に繁栄した、体が縦に三つの部分に\n分かれて見える節足動物",
     "answer": "サンヨウチュウ",
     "difficulty": "HARD"
   },
   {
     "id": 16,
     "type": "CUBE",
-    "question": "植物が光のエネルギーを利用して、二酸化炭素と水から養分を作る働き",
+    "question": "植物が光のエネルギーを利用して、\n二酸化炭素と水から養分を作る働き",
     "answer": "こうごうせい",
     "difficulty": "EASY"
   },
   {
     "id": 17,
     "type": "CUBE",
-    "question": "植物の葉などから、水分が水蒸気となって放出される現象",
+    "question": "植物の葉などから、\n水分が水蒸気となって放出される現象",
     "answer": "じょうさん",
     "difficulty": "NORMAL"
   },
   {
     "id": 18,
     "type": "CUBE",
-    "question": "石灰水を白く濁らせる性質を持ち、人間の呼気にも含まれる気体",
+    "question": "石灰水を白く濁らせる性質を持ち、\n人間の呼気にも含まれる気体",
     "answer": "にさんかたんそ",
     "difficulty": "EASY"
   },
   {
     "id": 19,
     "type": "CUBE",
-    "question": "鉄心に巻いた導線に電流を流すことで磁力を発生させる装置",
+    "question": "鉄心に巻いた導線に電流を流すことで\n磁力を発生させる装置",
     "answer": "でんじしゃく",
     "difficulty": "EASY"
   },
   {
     "id": 20,
     "type": "CUBE",
-    "question": "乾電池と導線を使った電気回路の実験などで用いられる小型の電球",
+    "question": "乾電池と導線を使った電気回路の\n実験などで用いられる小型の電球",
     "answer": "まめでんきゅう",
     "difficulty": "EASY"
   },
   {
     "id": 21,
     "type": "CUBE",
-    "question": "電気回路において、電池や電球などを枝分かれのない一つの経路につなぐ方法",
+    "question": "電気回路において、電池や電球などを\n枝分かれのない一つの経路につなぐ方法",
     "answer": "ちょくれつ",
     "difficulty": "EASY"
   },
   {
     "id": 22,
     "type": "CUBE",
-    "question": "液体の内部からも気泡が発生し、盛んに気体へと変化する現象",
+    "question": "液体の内部からも気泡が発生し、\n盛んに気体へと変化する現象",
     "answer": "ふっとう",
     "difficulty": "EASY"
   },
   {
     "id": 23,
     "type": "CUBE",
-    "question": "天の北極付近に位置し、北の方角を知る目印となる恒星",
+    "question": "天の北極付近に位置し、\n北の方角を知る目印となる恒星",
     "answer": "ほっきょくせい",
     "difficulty": "EASY"
   },
   {
     "id": 24,
     "type": "CUBE",
-    "question": "入道雲とも呼ばれ、雷や激しい雨をもたらすことがある雲",
+    "question": "入道雲とも呼ばれ、雷や激しい雨を\nもたらすことがある雲",
     "answer": "せきらんうん",
     "difficulty": "NORMAL"
   },
   {
     "id": 25,
     "type": "CUBE",
-    "question": "ある位の数字が4以下なら切り捨て、5以上なら切り上げる方法",
+    "question": "ある位の数字が4以下なら切り捨て、\n5以上なら切り上げる方法",
     "answer": "ししゃごにゅう",
     "difficulty": "EASY"
   },
   {
     "id": 26,
     "type": "CUBE",
-    "question": "円周の長さを直径で割った値で、およそ3.14となる数",
+    "question": "円周の長さを直径で割った値で、\nおよそ3.14となる数",
     "answer": "えんしゅうりつ",
     "difficulty": "EASY"
   },
   {
     "id": 27,
     "type": "CUBE",
-    "question": "6つの面が長方形または正方形である、箱のような形をした立体",
+    "question": "6つの面が長方形または正方形である、\n箱のような形をした立体",
     "answer": "ちょくほうたい",
     "difficulty": "EASY"
   },
   {
     "id": 28,
     "type": "CUBE",
-    "question": "ある直線を折り目として折り返したとき、両側がぴったり重なる図形の性質",
+    "question": "ある直線を折り目として折り返したとき、\n両側がぴったり重なる図形の性質",
     "answer": "せんたいしょう",
     "difficulty": "NORMAL"
   },
   {
     "id": 29,
     "type": "CUBE",
-    "question": "多角形において、隣り合わない二つの頂点を結んだ線分",
+    "question": "多角形において、隣り合わない\n二つの頂点を結んだ線分",
     "answer": "たいかくせん",
     "difficulty": "EASY"
   },
@@ -212,28 +212,28 @@
   {
     "id": 31,
     "type": "CUBE",
-    "question": "光が屈折して進むことなく、境界面ですべて反射する現象",
+    "question": "光が屈折して進むことなく、\n境界面ですべて反射する現象",
     "answer": "ぜんはんしゃ",
     "difficulty": "NORMAL"
   },
   {
     "id": 32,
     "type": "CUBE",
-    "question": "コイルを貫く磁界の変化によって起電力が生じる現象",
+    "question": "コイルを貫く磁界の変化によって\n起電力が生じる現象",
     "answer": "でんじゆうどう",
     "difficulty": "NORMAL"
   },
   {
     "id": 33,
     "type": "CUBE",
-    "question": "電気エネルギーを利用して物質を化学的に分解する操作",
+    "question": "電気エネルギーを利用して物質を\n化学的に分解する操作",
     "answer": "でんきぶんかい",
     "difficulty": "EASY"
   },
   {
     "id": 34,
     "type": "CUBE",
-    "question": "物質の溶解度の違いなどを利用して、溶液から再び結晶を取り出す操作",
+    "question": "物質の溶解度の違いなどを利用して、\n溶液から再び結晶を取り出す操作",
     "answer": "さいけっしょう",
     "difficulty": "NORMAL"
   },
@@ -254,35 +254,35 @@
   {
     "id": 37,
     "type": "CUBE",
-    "question": "生殖細胞の形成などに伴って行われる、染色体数が半分になる細胞分裂",
+    "question": "生殖細胞の形成などに伴って行われる、\n染色体数が半分になる細胞分裂",
     "answer": "げんすうぶんれつ",
     "difficulty": "NORMAL"
   },
   {
     "id": 38,
     "type": "CUBE",
-    "question": "生態系における生物同士の食べる・食べられるというつながり",
+    "question": "生態系における生物同士の\n食べる・食べられるというつながり",
     "answer": "しょくもつれんさ",
     "difficulty": "EASY"
   },
   {
     "id": 39,
     "type": "CUBE",
-    "question": "主に火山灰が堆積して固まることで形成される岩石",
+    "question": "主に火山灰が堆積して固まることで\n形成される岩石",
     "answer": "ぎょうかいがん",
     "difficulty": "NORMAL"
   },
   {
     "id": 40,
     "type": "CUBE",
-    "question": "地層が形成された年代を推定するために用いられる化石",
+    "question": "地層が形成された年代を推定するために\n用いられる化石",
     "answer": "しじゅんかせき",
     "difficulty": "NORMAL"
   },
   {
     "id": 41,
     "type": "CUBE",
-    "question": "寒冷前線が温暖前線に追いつくことで形成される前線",
+    "question": "寒冷前線が温暖前線に追いつくことで\n形成される前線",
     "answer": "へいそくぜんせん",
     "difficulty": "HARD"
   },
@@ -296,14 +296,14 @@
   {
     "id": 43,
     "type": "CUBE",
-    "question": "連立方程式において、一方の式を他方の式に代入して解く方法",
+    "question": "連立方程式において、一方の式を\n他方の式に代入して解く方法",
     "answer": "だいにゅうほう",
     "difficulty": "EASY"
   },
   {
     "id": 44,
     "type": "CUBE",
-    "question": "平面図形をある直線の周りに回転させることで得られる立体",
+    "question": "平面図形をある直線の周りに\n回転させることで得られる立体",
     "answer": "かいてんたい",
     "difficulty": "NORMAL"
   },
@@ -317,7 +317,7 @@
   {
     "id": 46,
     "type": "CUBE",
-    "question": "電気信号の増幅やスイッチングなどに用いられる半導体素子",
+    "question": "電気信号の増幅やスイッチングなどに\n用いられる半導体素子",
     "answer": "トランジスタ",
     "difficulty": "EASY"
   },
@@ -331,14 +331,14 @@
   {
     "id": 48,
     "type": "CUBE",
-    "question": "金箔にアルファ粒子を照射する実験などを通じて、原子核の存在を明らかにした物理学者",
+    "question": "金箔にアルファ粒子を照射する実験などを通じて、\n原子核の存在を明らかにした物理学者",
     "answer": "ラザフォード",
     "difficulty": "NORMAL"
   },
   {
     "id": 49,
     "type": "CUBE",
-    "question": "特殊相対性理論や一般相対性理論を提唱した物理学者",
+    "question": "特殊相対性理論や一般相対性理論を提唱した\n物理学者",
     "answer": "アインシュタイン",
     "difficulty": "EASY"
   },
@@ -352,175 +352,168 @@
   {
     "id": 51,
     "type": "CUBE",
-    "question": "摩擦や空気抵抗などによって、時間とともに振幅が小さくなる振動",
+    "question": "摩擦や空気抵抗などによって、\n時間とともに振幅が小さくなる振動",
     "answer": "げんすいしんどう",
     "difficulty": "NORMAL"
   },
   {
     "id": 52,
     "type": "CUBE",
-    "question": "物質に光を照射することで、その物質から電子が放出される現象",
+    "question": "物質に光を照射することで、\nその物質から電子が放出される現象",
     "answer": "こうでんこうか",
     "difficulty": "NORMAL"
   },
   {
     "id": 53,
     "type": "CUBE",
-    "question": "元素の性質の周期性に着目して周期表を作成したロシアの化学者",
+    "question": "元素の性質の周期性に着目して\n周期表を作成したロシアの化学者",
     "answer": "メンデレーエフ",
     "difficulty": "NORMAL"
   },
   {
     "id": 54,
     "type": "CUBE",
-    "question": "分子式C2H2で表される、炭素間に三重結合を持つ最も単純な炭化水素",
+    "question": "分子式C2H2で表される、炭素間に\n三重結合を持つ最も単純な炭化水素",
     "answer": "アセチレン",
     "difficulty": "NORMAL"
   },
   {
     "id": 55,
     "type": "CUBE",
-    "question": "分子式C6H6で表される、6個の炭素原子からなる環状構造を持つ芳香族炭化水素",
+    "question": "分子式C6H6で表される、6個の炭素原子からなる\n環状構造を持つ芳香族炭化水素",
     "answer": "ベンゼン",
     "difficulty": "EASY"
   },
   {
     "id": 56,
     "type": "CUBE",
-    "question": "分子式C3H8O3で表される、3個のヒドロキシ基を持つアルコール",
+    "question": "分子式C3H8O3で表される、\n3個のヒドロキシ基を持つアルコール",
     "answer": "グリセリン",
     "difficulty": "NORMAL"
   },
   {
     "id": 57,
     "type": "CUBE",
-    "question": "植物の細胞壁の主成分である、グルコースが多数結合した多糖類",
+    "question": "植物の細胞壁の主成分である、\nグルコースが多数結合した多糖類",
     "answer": "セルロース",
     "difficulty": "EASY"
   },
   {
     "id": 58,
     "type": "CUBE",
-    "question": "ショ糖とも呼ばれる、グルコースとフルクトースからなる二糖類",
+    "question": "ショ糖とも呼ばれる、\nグルコースとフルクトースからなる二糖類",
     "answer": "スクロース",
     "difficulty": "NORMAL"
   },
   {
     "id": 59,
     "type": "CUBE",
-    "question": "エチレンを付加重合させることで得られる合成樹脂",
+    "question": "エチレンを付加重合させることで得られる\n合成樹脂",
     "answer": "ポリエチレン",
     "difficulty": "EASY"
   },
   {
     "id": 60,
     "type": "CUBE",
-    "question": "少量の酸や塩基を加えても、pHが大きく変化しにくい溶液",
+    "question": "少量の酸や塩基を加えても、\npHが大きく変化しにくい溶液",
     "answer": "かんしょうえき",
     "difficulty": "NORMAL"
   },
   {
     "id": 61,
     "type": "CUBE",
-    "question": "細胞呼吸によってATPを合成する働きを主に担う細胞小器官",
+    "question": "細胞呼吸によってATPを合成する働きを\n主に担う細胞小器官",
     "answer": "ミトコンドリア",
     "difficulty": "EASY"
   },
   {
     "id": 62,
     "type": "CUBE",
-    "question": "塩基・糖・リン酸からなる、DNAやRNAを構成する基本単位",
+    "question": "塩基・糖・リン酸からなる、\nDNAやRNAを構成する基本単位",
     "answer": "ヌクレオチド",
     "difficulty": "NORMAL"
   },
   {
     "id": 63,
     "type": "CUBE",
-    "question": "DNAがヒストンの複合体に巻き付くことで形成されるクロマチンの基本構造",
+    "question": "DNAがヒストンの複合体に巻き付くことで\n形成されるクロマチンの基本構造",
     "answer": "ヌクレオソーム",
     "difficulty": "HARD"
   },
   {
     "id": 64,
     "type": "CUBE",
-    "question": "葉緑体の内部に存在し、光合成の光化学反応が行われる膜状構造",
+    "question": "葉緑体の内部に存在し、\n光合成の光化学反応が行われる膜状構造",
     "answer": "チラコイド",
     "difficulty": "NORMAL"
   },
   {
     "id": 65,
     "type": "CUBE",
-    "question": "膵臓のランゲルハンス島のA細胞から分泌され、血糖濃度を上昇させるホルモン",
+    "question": "膵臓のランゲルハンス島のA細胞から分泌され、\n血糖濃度を上昇させるホルモン",
     "answer": "グルカゴン",
     "difficulty": "NORMAL"
   },
   {
     "id": 66,
     "type": "CUBE",
-    "question": "植物の細胞分裂を促進し、葉の老化を遅らせる作用などを持つ植物ホルモン",
+    "question": "植物の細胞分裂を促進し、葉の老化を遅らせる\n作用などを持つ植物ホルモン",
     "answer": "サイトカイニン",
     "difficulty": "HARD"
   },
   {
     "id": 67,
     "type": "CUBE",
-    "question": "赤色光や遠赤色光を受容し、植物の発芽や花芽形成などの調節に関与する光受容体",
+    "question": "赤色光や遠赤色光を受容し、植物の発芽や\n花芽形成などの調節に関与する光受容体",
     "answer": "フィトクロム",
     "difficulty": "HARD"
   },
   {
     "id": 68,
     "type": "CUBE",
-    "question": "生体の内部環境を一定の範囲に維持しようとする性質で、日本語では恒常性という",
+    "question": "生体の内部環境を一定の範囲に\n維持しようとする性質",
     "answer": "ホメオスタシス",
     "difficulty": "NORMAL"
   },
   {
     "id": 69,
     "type": "CUBE",
-    "question": "地殻と最上部マントルからなる、地球表層の硬い岩石の層",
+    "question": "地殻と最上部マントルからなる、\n地球表層の硬い岩石の層",
     "answer": "リソスフェア",
     "difficulty": "NORMAL"
   },
   {
     "id": 70,
     "type": "CUBE",
-    "question": "太平洋赤道域の中部から東部にかけて、海面水温が平年より高い状態が続く現象",
+    "question": "太平洋赤道域の中部から東部にかけて、\n海面水温が平年より高い状態が続く現象",
     "answer": "エルニーニョ",
     "difficulty": "EASY"
   },
   {
     "id": 71,
     "type": "CUBE",
-    "question": "太陽の縁から炎のように突き出して見えるプラズマの構造で、紅炎とも呼ばれるもの",
+    "question": "太陽の縁から炎のように突き出して見える\nプラズマの構造",
     "answer": "プロミネンス",
     "difficulty": "NORMAL"
   },
   {
     "id": 72,
     "type": "CUBE",
-    "question": "数列において、ある項とそれ以前の項との関係などを表す式",
-    "answer": "ぜんかしき",
-    "difficulty": "EASY"
+    "question": "関数の積の微分公式を利用して\n積分を求める方法",
+    "answer": "ぶぶんせきぶん",
+    "difficulty": "NORMAL"
   },
   {
     "id": 73,
     "type": "CUBE",
-    "question": "関数の積の微分公式を利用して積分を求める方法",
-    "answer": "ぶぶんせきぶん",
+    "question": "平均を中心とする左右対称な釣鐘型の確率分布",
+    "answer": "せいきぶんぷ",
     "difficulty": "NORMAL"
   },
   {
     "id": 74,
     "type": "CUBE",
-    "question": "平均を中心とする左右対称な釣鐘型の確率分布で、ガウス分布とも呼ばれるもの",
-    "answer": "せいきぶんぷ",
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 75,
-    "type": "CUBE",
-    "question": "1、1、2、3、5、8、13のように、前の2項の和が次の項となる数列に名を残す数学者",
+    "question": "ある数列に名を残す数学者",
     "answer": "フィボナッチ",
     "difficulty": "NORMAL"
   }

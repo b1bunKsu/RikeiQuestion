@@ -1,268 +1,863 @@
 [
-	{
-		"id": 3,
-		"type": "REARRANGEMENT",
-		"question": "生物の遺伝情報を担う物質で、\nデオキシリボ核酸の略称は何？",
-		"answer": "DNA",
-		"difficulty": "EASY"
-	},
-	{
-		"id": 6,
-		"type": "REARRANGEMENT",
-		"question": "植物が光エネルギーを利用して\n有機物を合成する働きを何という？",
-		"answer": "光合成",
-		"difficulty": "EASY"
-	},
-	{
-		"id": 7,
-		"type": "REARRANGEMENT",
-		"question": "細胞内でATPを合成する\n主要な細胞小器官は何？",
-		"answer": "ミトコンドリア",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 8,
-		"type": "REARRANGEMENT",
-		"question": "原子核を構成する粒子のうち、\n電荷を持たないものは何？",
-		"answer": "中性子",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 9,
-		"type": "REARRANGEMENT",
-		"question": "地震の規模を表す指標で、\n一般にMという記号で表されるものは何？",
-		"answer": "マグニチュード",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 10,
-		"type": "REARRANGEMENT",
-		"question": "数学において、\n三角形の3辺の長さの関係を表す\n直角三角形に関する定理は何？",
-		"answer": "ピタゴラスの定理",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 13,
-		"type": "REARRANGEMENT",
-		"question": "電気回路において、\n電圧・電流・抵抗の関係を表す法則は何？",
-		"answer": "オームの法則",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 15,
-		"type": "REARRANGEMENT",
-		"question": "量子力学において、\n粒子の位置と運動量を同時に\n任意の精度で決定できないという原理は何？",
-		"answer": "不確定性原理",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 16,
-		"type": "REARRANGEMENT",
-		"question": "一般相対性理論において、\n極めて強い重力により光さえ\n脱出できない天体は何？",
-		"answer": "ブラックホール",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 17,
-		"type": "REARRANGEMENT",
-		"question": "生物学において、\n細胞が自らの構成成分を分解し\n再利用する仕組みを何という？",
-		"answer": "オートファジー",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 18,
-		"type": "REARRANGEMENT",
-		"question": "統計学において、\n母集団の平均値を推定する際に\n用いられる標本の平均値を何という？",
-		"answer": "標本平均",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 19,
-		"type": "REARRANGEMENT",
-		"question": "熱力学において、\n系の乱雑さやエネルギーの分散を\n表す状態量は何？",
-		"answer": "エントロピー",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 20,
-		"type": "REARRANGEMENT",
-		"question": "1946年にアメリカの\nペンシルベニア大学で公開された、\n初期の電子式汎用コンピューターは何？",
-		"answer": "ENIAC",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 24,
-		"type": "REARRANGEMENT",
-		"question": "コンピューターの中央処理装置を\nアルファベット3文字で何という？",
-		"answer": "CPU",
-		"difficulty": "EASY"
-	},
-	{
-		"id": 25,
-		"type": "REARRANGEMENT",
-		"question": "植物の細胞に存在し、\n光合成を行う細胞小器官は何？",
-		"answer": "葉緑体",
-		"difficulty": "EASY"
-	},
-	{
-		"id": 26,
-		"type": "REARRANGEMENT",
-		"question": "物体に働く重力によって生じる\n位置エネルギーを何という？",
-		"answer": "重力位置エネルギー",
-		"difficulty": "EASY"
-	},
-	{
-		"id": 30,
-		"type": "REARRANGEMENT",
-		"question": "原子核が分裂して\n複数の原子核に分かれる現象を何という？",
-		"answer": "核分裂",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 31,
-		"type": "REARRANGEMENT",
-		"question": "数学において、\n複素数を表す平面を何という？",
-		"answer": "複素平面",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 32,
-		"type": "REARRANGEMENT",
-		"question": "電磁波のうち、\n可視光線より波長が短く\nX線より波長が長いものは何？",
-		"answer": "紫外線",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 33,
-		"type": "REARRANGEMENT",
-		"question": "地球内部のマントルが\n長い時間をかけてゆっくりと\n流動する現象を何という？",
-		"answer": "マントル対流",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 35,
-		"type": "REARRANGEMENT",
-		"question": "量子力学において、\n粒子が古典力学では越えられない\nエネルギー障壁を通過する現象は何？",
-		"answer": "トンネル効果",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 36,
-		"type": "REARRANGEMENT",
-		"question": "熱力学において、\n温度が一定の状態で進行する\n熱力学的な過程を何という？",
-		"answer": "等温過程",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 37,
-		"type": "REARRANGEMENT",
-		"question": "化学において、\n分子が互いに鏡像の関係にあり\n重ね合わせられない性質を何という？",
-		"answer": "キラリティ",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 38,
-		"type": "REARRANGEMENT",
-		"question": "天文学において、\n恒星が進化の最終段階で\n重力崩壊を起こして形成される、\n主に中性子からなる高密度天体は何？",
-		"answer": "中性子星",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 39,
-		"type": "REARRANGEMENT",
-		"question": "統計学において、\n標本から母集団の性質を推測する\n統計学の分野を何という？",
-		"answer": "推測統計学",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 40,
-		"type": "REARRANGEMENT",
-		"question": "数学において、\n複素数を用いて実数の範囲では\n解けない方程式を扱うための\n数の体系を何という？",
-		"answer": "複素数",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 45,
-		"type": "REARRANGEMENT",
-		"question": "太陽光を電気エネルギーに変換する\n装置を何という？",
-		"answer": "太陽電池",
-		"difficulty": "EASY"
-	},
-	{
-		"id": 48,
-		"type": "REARRANGEMENT",
-		"question": "地球の大気中で、\n紫外線を吸収する働きを持つ\nオゾンが多く存在する層は何？",
-		"answer": "オゾン層",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 49,
-		"type": "REARRANGEMENT",
-		"question": "物理学において、\n物体の速度の時間変化率を何という？",
-		"answer": "加速度",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 50,
-		"type": "REARRANGEMENT",
-		"question": "生物学において、\n細胞の内部を満たす液状の部分で、\n細胞小器官が存在する領域を何という？",
-		"answer": "細胞質",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 51,
-		"type": "REARRANGEMENT",
-		"question": "数学において、\n直角三角形の辺の比を用いて\n角度との関係を表す関数を何という？",
-		"answer": "三角関数",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 54,
-		"type": "REARRANGEMENT",
-		"question": "電磁気学において、\n磁束の時間変化によって\n起電力が生じる現象を何という？",
-		"answer": "電磁誘導",
-		"difficulty": "NORMAL"
-	},
-	{
-		"id": 55,
-		"type": "REARRANGEMENT",
-		"question": "量子力学において、\n粒子が持つ波動的な性質を表す\n数学的な関数を何という？",
-		"answer": "波動関数",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 56,
-		"type": "REARRANGEMENT",
-		"question": "化学において、\n化学反応の進行に必要な\n最小限のエネルギーを何という？",
-		"answer": "活性化エネルギー",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 57,
-		"type": "REARRANGEMENT",
-		"question": "物理学において、\n物体の速度が光速に近づくと\n時間や空間の測定に影響が現れることを\n説明する理論は何？",
-		"answer": "特殊相対性理論",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 58,
-		"type": "REARRANGEMENT",
-		"question": "生物学において、\nDNAの塩基配列が変化する現象を何という？",
-		"answer": "突然変異",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 59,
-		"type": "REARRANGEMENT",
-		"question": "数学において、\n無限個の項を足し合わせた\n式を何という？",
-		"answer": "無限級数",
-		"difficulty": "HARD"
-	},
-	{
-		"id": 60,
-		"type": "REARRANGEMENT",
-		"question": "統計学において、\n確率変数が取り得る値と\nその確率の対応関係を何という？",
-		"answer": "確率分布",
-		"difficulty": "HARD"
-	}
+  {
+    "id": 1,
+    "type": "REARRANGEMENT",
+    "question": "水溶液が酸性かアルカリ性かを\n調べるために使う、赤色と青色の\n試験紙を何という？",
+    "answer": "リトマス紙",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 2,
+    "type": "REARRANGEMENT",
+    "question": "石灰水に通すと白く濁らせる性質を持つ\n気体は何？",
+    "answer": "二酸化炭素",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 3,
+    "type": "REARRANGEMENT",
+    "question": "植物の葉にデンプンが含まれているかを\n調べるために使う、デンプンに反応して\n青紫色になる液体は何？",
+    "answer": "ヨウ素液",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 4,
+    "type": "REARRANGEMENT",
+    "question": "北の空にあり、一晩中ほとんど\n位置が変わらないように見える星は何？",
+    "answer": "北極星",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 5,
+    "type": "REARRANGEMENT",
+    "question": "乾電池などを使った実験で、\n電気を通す道筋が輪のように\nつながったものを何という？",
+    "answer": "電気回路",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 6,
+    "type": "REARRANGEMENT",
+    "question": "鉄心に導線を巻きつけ、\n電流を流すことで磁石の性質を\n持たせたものを何という？",
+    "answer": "電磁石",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 7,
+    "type": "REARRANGEMENT",
+    "question": "流れる水の働きのうち、\n土地を削り取る働きを何という？",
+    "answer": "侵食作用",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 8,
+    "type": "REARRANGEMENT",
+    "question": "流れる水の働きのうち、\n運ばれてきた砂や泥を積もらせる\n働きを何という？",
+    "answer": "堆積作用",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 9,
+    "type": "REARRANGEMENT",
+    "question": "生き物どうしの食べる・食べられるという\n関係のつながりを何という？",
+    "answer": "食物連鎖",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 10,
+    "type": "REARRANGEMENT",
+    "question": "四角形のうち、向かい合う2組の辺が\nそれぞれ平行なものを何という？",
+    "answer": "平行四辺形",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 11,
+    "type": "REARRANGEMENT",
+    "question": "三角形のうち、2つの辺の長さが\n等しいものを何という？",
+    "answer": "二等辺三角形",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 12,
+    "type": "REARRANGEMENT",
+    "question": "三角形のうち、1つの角が\n90度になっているものを何という？",
+    "answer": "直角三角形",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 13,
+    "type": "REARRANGEMENT",
+    "question": "2つ以上の整数に共通する倍数のうち、\n最も小さい正の整数を何という？",
+    "answer": "最小公倍数",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 14,
+    "type": "REARRANGEMENT",
+    "question": "小数において、整数部分と小数部分を\n区切るために使われる点を何という？",
+    "answer": "小数点",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 15,
+    "type": "REARRANGEMENT",
+    "question": "6つの面がすべて正方形である\n立体を何という？",
+    "answer": "立方体",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 16,
+    "type": "REARRANGEMENT",
+    "question": "6つの面が長方形または正方形である\n箱のような形の立体を何という？",
+    "answer": "直方体",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 17,
+    "type": "REARRANGEMENT",
+    "question": "立体の面を切り開いて、\n平面上に広げた図を何という？",
+    "answer": "展開図",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 18,
+    "type": "REARRANGEMENT",
+    "question": "円周の長さを直径の長さで割った値で、\n小学校では主に3.14として\n計算する数を何という？",
+    "answer": "円周率",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 19,
+    "type": "REARRANGEMENT",
+    "question": "ある位の数字が4以下なら切り捨て、\n5以上なら切り上げる方法を何という？",
+    "answer": "四捨五入",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 20,
+    "type": "REARRANGEMENT",
+    "question": "ある直線を折り目として図形を折ると、\n両側がぴったりと重なる性質を何という？",
+    "answer": "線対称",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 21,
+    "type": "REARRANGEMENT",
+    "question": "ある点を中心として図形を180度回転させると、\nもとの図形にぴったりと重なる\n性質を何という？",
+    "answer": "点対称",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 22,
+    "type": "REARRANGEMENT",
+    "question": "気温などの時間による変化を表すのに適した、\n点と点を直線で結んで作るグラフは何？",
+    "answer": "折れ線グラフ",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 23,
+    "type": "REARRANGEMENT",
+    "question": "全体に対する各部分の割合を、\n長方形の帯を区切って表した\nグラフを何という？",
+    "answer": "帯グラフ",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 24,
+    "type": "REARRANGEMENT",
+    "question": "人口を土地の面積で割って求められる、\n単位面積あたりの人口を何という？",
+    "answer": "人口密度",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 25,
+    "type": "REARRANGEMENT",
+    "question": "春の七草の一つで、\n綿毛のついた種子を風で飛ばす\n黄色い花を咲かせる植物は何？",
+    "answer": "タンポポ",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 26,
+    "type": "REARRANGEMENT",
+    "question": "夏に大きな黄色い花を咲かせる、\n種子から油を採ることもできる植物は何？",
+    "answer": "ヒマワリ",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 27,
+    "type": "REARRANGEMENT",
+    "question": "幼虫がアブラナやキャベツなどの葉を食べ、\n成虫になると白い羽を持つ昆虫は何？",
+    "answer": "モンシロチョウ",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 28,
+    "type": "REARRANGEMENT",
+    "question": "人間の体内で、酸素を全身に運ぶ\n働きを持つ血液中の成分は何？",
+    "answer": "赤血球",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 29,
+    "type": "REARRANGEMENT",
+    "question": "水が気体になった状態で、\n通常は目に見えないものを何という？",
+    "answer": "水蒸気",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 30,
+    "type": "REARRANGEMENT",
+    "question": "磁石の性質を利用して、\n東西南北の方角を調べる道具は何？",
+    "answer": "方位磁針",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 31,
+    "type": "REARRANGEMENT",
+    "question": "物質が水に溶けているとき、\n水溶液全体の質量に対する溶質の質量の割合を\n百分率で表したものを何という？",
+    "answer": "質量パーセント濃度",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 32,
+    "type": "REARRANGEMENT",
+    "question": "水溶液の温度を下げるなどして、\n溶けていた物質を再び結晶として\n取り出す方法を何という？",
+    "answer": "再結晶",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 33,
+    "type": "REARRANGEMENT",
+    "question": "物質が固体・液体・気体の間で\n姿を変える現象をまとめて何という？",
+    "answer": "状態変化",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 34,
+    "type": "REARRANGEMENT",
+    "question": "水に溶けると水素イオンと塩化物イオンを\n生じる、化学式HClで表される物質は何？",
+    "answer": "塩化水素",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 35,
+    "type": "REARRANGEMENT",
+    "question": "化学反応の前後で、\n反応に関わる物質全体の質量が\n変化しないという法則を何という？",
+    "answer": "質量保存の法則",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 36,
+    "type": "REARRANGEMENT",
+    "question": "水溶液などに電流を流して、\n物質を分解する操作を何という？",
+    "answer": "電気分解",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 37,
+    "type": "REARRANGEMENT",
+    "question": "水に溶けたときに電離し、\n水溶液に電流を流す性質を持つ\n物質を何という？",
+    "answer": "電解質",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 38,
+    "type": "REARRANGEMENT",
+    "question": "植物の茎や根において、\n道管や師管が集まって束になった\nつくりを何という？",
+    "answer": "維管束",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 39,
+    "type": "REARRANGEMENT",
+    "question": "背骨を持つ動物をまとめて何という？",
+    "answer": "脊椎動物",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 40,
+    "type": "REARRANGEMENT",
+    "question": "生殖細胞がつくられる際に行われる、\n染色体の数が半分になる細胞分裂を\n何という？",
+    "answer": "減数分裂",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 41,
+    "type": "REARRANGEMENT",
+    "question": "地震が発生した際に、\nP波が到達してからS波が到達するまでの\n小さな揺れを何という？",
+    "answer": "初期微動",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 42,
+    "type": "REARRANGEMENT",
+    "question": "マグマが地下深くでゆっくりと冷えて\n固まることでできる火成岩を何という？",
+    "answer": "深成岩",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 43,
+    "type": "REARRANGEMENT",
+    "question": "寒気が暖気の下にもぐり込み、\n暖気を押し上げながら進む前線を\n何という？",
+    "answer": "寒冷前線",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 44,
+    "type": "REARRANGEMENT",
+    "question": "0より小さい数をまとめて何という？",
+    "answer": "負の数",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 45,
+    "type": "REARRANGEMENT",
+    "question": "数直線上において、\nある数に対応する点と原点との距離を\n何という？",
+    "answer": "絶対値",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 46,
+    "type": "REARRANGEMENT",
+    "question": "文字を含む式において、\n文字の部分が同じである項どうしを\n何という？",
+    "answer": "同類項",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 47,
+    "type": "REARRANGEMENT",
+    "question": "移項などによってax+b=0の形に整理できる、\n未知数が1種類で、その次数が1である\n方程式を何という？",
+    "answer": "一次方程式",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 48,
+    "type": "REARRANGEMENT",
+    "question": "複数の方程式を組み合わせ、\nそれらを同時に満たす解を求める\n方程式の組を何という？",
+    "answer": "連立方程式",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 49,
+    "type": "REARRANGEMENT",
+    "question": "未知数の最高次数が2である\n一元方程式を何という？",
+    "answer": "二次方程式",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 50,
+    "type": "REARRANGEMENT",
+    "question": "多項式を、いくつかの式の積の形に\n変形することを何という？",
+    "answer": "因数分解",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 51,
+    "type": "REARRANGEMENT",
+    "question": "2乗するとある数になる数を何という？",
+    "answer": "平方根",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 52,
+    "type": "REARRANGEMENT",
+    "question": "y=ax+bの形で表される、\nグラフが直線となる関数を何という？",
+    "answer": "一次関数",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 53,
+    "type": "REARRANGEMENT",
+    "question": "yがxに比例するとき、\ny=axにおける定数aを何という？",
+    "answer": "比例定数",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 54,
+    "type": "REARRANGEMENT",
+    "question": "関数において、xの増加量に対する\nyの増加量の割合を何という？",
+    "answer": "変化の割合",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 55,
+    "type": "REARRANGEMENT",
+    "question": "2本の直線が交わってできる角のうち、\n頂点を挟んで向かい合う角を何という？",
+    "answer": "対頂角",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 56,
+    "type": "REARRANGEMENT",
+    "question": "相似な2つの図形において、\n対応する辺の長さの比を何という？",
+    "answer": "相似比",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 57,
+    "type": "REARRANGEMENT",
+    "question": "円の中心を頂点とし、\n2本の半径によってつくられる角を\n何という？",
+    "answer": "中心角",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 58,
+    "type": "REARRANGEMENT",
+    "question": "データをいくつかの階級に分け、\n各階級の度数を柱の高さで表した\nグラフを何という？",
+    "answer": "ヒストグラム",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 59,
+    "type": "REARRANGEMENT",
+    "question": "種子植物のうち、胚珠が子房の中に\n包まれている植物を何という？",
+    "answer": "被子植物",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 60,
+    "type": "REARRANGEMENT",
+    "question": "感覚器官で受け取った刺激の情報を\n脳や脊髄へ伝える神経を何という？",
+    "answer": "感覚神経",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 61,
+    "type": "REARRANGEMENT",
+    "question": "物体が外力を受けない限り、\n静止または等速直線運動を続けるという\nニュートンの運動の第1法則は何？",
+    "answer": "慣性の法則",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 62,
+    "type": "REARRANGEMENT",
+    "question": "弾性限界内において、ばねの伸びが\n加えた力の大きさに比例するという\n法則を何という？",
+    "answer": "フックの法則",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 63,
+    "type": "REARRANGEMENT",
+    "question": "波の発生源と観測者の相対運動によって、\n観測される波の振動数が変化する\n現象を何という？",
+    "answer": "ドップラー効果",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 64,
+    "type": "REARRANGEMENT",
+    "question": "物体に光を当てることで、\n物体の表面から電子が飛び出す\n現象を何という？",
+    "answer": "光電効果",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 65,
+    "type": "REARRANGEMENT",
+    "question": "導体に電流を流したとき、\n電気抵抗によって発生する熱を\n何という？",
+    "answer": "ジュール熱",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 66,
+    "type": "REARRANGEMENT",
+    "question": "電気陰性度の差が大きい原子間などで、\n陽イオンと陰イオンの静電気力によって\n形成される化学結合は何？",
+    "answer": "イオン結合",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 67,
+    "type": "REARRANGEMENT",
+    "question": "原子どうしが価電子を共有することで\n形成される化学結合を何という？",
+    "answer": "共有結合",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 68,
+    "type": "REARRANGEMENT",
+    "question": "化学平衡にある系に温度や圧力などの\n変化を加えると、その変化を緩和する方向へ\n平衡が移動するという原理は何？",
+    "answer": "ルシャトリエの原理",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 69,
+    "type": "REARRANGEMENT",
+    "question": "1molの物質に含まれる粒子の数に\n対応する、約6.02×10の23乗毎molの\n値を持つ定数は何？",
+    "answer": "アボガドロ定数",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 70,
+    "type": "REARRANGEMENT",
+    "question": "少量の酸や塩基を加えても、\npHが大きく変化しにくい水溶液を\n何という？",
+    "answer": "緩衝液",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 71,
+    "type": "REARRANGEMENT",
+    "question": "生物の細胞膜を構成する主要な脂質で、\n親水性の頭部と疎水性の尾部を持つ\n物質を何という？",
+    "answer": "リン脂質",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 72,
+    "type": "REARRANGEMENT",
+    "question": "細胞内でmRNAの塩基配列に従って\nアミノ酸をつなぎ、タンパク質を合成する\n細胞内構造を何という？",
+    "answer": "リボソーム",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 73,
+    "type": "REARRANGEMENT",
+    "question": "細胞がプログラムされた仕組みによって\n自ら死滅する現象のうち、\n細胞の収縮や断片化を伴うものは何？",
+    "answer": "アポトーシス",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 74,
+    "type": "REARRANGEMENT",
+    "question": "光合成の過程において、\nATPやNADPHを利用して二酸化炭素を\n固定する一連の反応経路は何？",
+    "answer": "カルビン回路",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 75,
+    "type": "REARRANGEMENT",
+    "question": "地球表面を覆う複数の岩板が移動し、\n地震や火山活動などを引き起こすとする\n地球科学の理論は何？",
+    "answer": "プレートテクトニクス",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 76,
+    "type": "REARRANGEMENT",
+    "question": "数学において、2つの集合の\n両方に属する要素を集めた集合を\n何という？",
+    "answer": "共通部分",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 77,
+    "type": "REARRANGEMENT",
+    "question": "数学において、ある全体集合のうち、\n指定された集合に属さない要素を\n集めた集合を何という？",
+    "answer": "補集合",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 78,
+    "type": "REARRANGEMENT",
+    "question": "ある命題が真であることを示すために、\nその否定を仮定して矛盾を導く\n証明方法を何という？",
+    "answer": "背理法",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 79,
+    "type": "REARRANGEMENT",
+    "question": "二次方程式ax²+bx+c=0において、\n実数解の個数を調べるために用いる\nb²-4acを何という？",
+    "answer": "判別式",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 80,
+    "type": "REARRANGEMENT",
+    "question": "統計において、データの分散の\n正の平方根として求められる\nデータの散らばりの指標は何？",
+    "answer": "標準偏差",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 81,
+    "type": "REARRANGEMENT",
+    "question": "2つの変量の直線的な相関の強さと\n向きを、-1から1までの数値で\n表したものを何という？",
+    "answer": "相関係数",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 82,
+    "type": "REARRANGEMENT",
+    "question": "ある事象が起こったという条件のもとで、\n別の事象が起こる確率を何という？",
+    "answer": "条件付き確率",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 83,
+    "type": "REARRANGEMENT",
+    "question": "三角形の各辺の長さと、\nそれぞれの対角の正弦との比が\n等しいことを示す定理は何？",
+    "answer": "正弦定理",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 84,
+    "type": "REARRANGEMENT",
+    "question": "三角形において、1辺の長さの2乗を\n残りの2辺の長さとその間の角の余弦を\n用いて表す定理は何？",
+    "answer": "余弦定理",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 85,
+    "type": "REARRANGEMENT",
+    "question": "三角関数において、2つの角の和や差の\n三角関数の値を、それぞれの角の\n三角関数で表す公式を何という？",
+    "answer": "加法定理",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 86,
+    "type": "REARRANGEMENT",
+    "question": "数列において、隣り合う項の差が\n常に一定である数列を何という？",
+    "answer": "等差数列",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 87,
+    "type": "REARRANGEMENT",
+    "question": "数列において、各項がその直前の項に\n一定の数を掛けた値となる数列を\n何という？",
+    "answer": "等比数列",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 88,
+    "type": "REARRANGEMENT",
+    "question": "自然数に関する命題について、\n最初の自然数で成立することと、\nkからk+1への成立を示す証明方法は何？",
+    "answer": "数学的帰納法",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 89,
+    "type": "REARRANGEMENT",
+    "question": "複素数を絶対値と偏角を用いて、\nr(cosθ+isinθ)の形で表したものを\n何という？",
+    "answer": "極形式",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 90,
+    "type": "REARRANGEMENT",
+    "question": "積分において、2つの関数の積の積分を\n積の微分法を利用して変形し、\n計算する方法を何という？",
+    "answer": "部分積分法",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 91,
+    "type": "REARRANGEMENT",
+    "question": "生物の遺伝情報を担う物質で、\nデオキシリボ核酸の略称は何？",
+    "answer": "DNA",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 92,
+    "type": "REARRANGEMENT",
+    "question": "細胞内でATPを合成する\n主要な細胞小器官は何？",
+    "answer": "ミトコンドリア",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 93,
+    "type": "REARRANGEMENT",
+    "question": "原子核を構成する粒子のうち、\n電荷を持たないものは何？",
+    "answer": "中性子",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 94,
+    "type": "REARRANGEMENT",
+    "question": "地震の規模を表す指標で、\n一般にMという記号で表されるものは何？",
+    "answer": "マグニチュード",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 95,
+    "type": "REARRANGEMENT",
+    "question": "数学において、\n三角形の3辺の長さの関係を表す\n直角三角形に関する定理は何？",
+    "answer": "ピタゴラスの定理",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 96,
+    "type": "REARRANGEMENT",
+    "question": "電気回路において、\n電圧・電流・抵抗の関係を表す法則は何？",
+    "answer": "オームの法則",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 97,
+    "type": "REARRANGEMENT",
+    "question": "一般相対性理論において、\n極めて強い重力により光さえ\n脱出できない天体は何？",
+    "answer": "ブラックホール",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 98,
+    "type": "REARRANGEMENT",
+    "question": "生物学において、\n細胞が自らの構成成分を分解し\n再利用する仕組みを何という？",
+    "answer": "オートファジー",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 99,
+    "type": "REARRANGEMENT",
+    "question": "統計学において、\n母集団の平均値を推定する際に\n用いられる標本の平均値を何という？",
+    "answer": "標本平均",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 100,
+    "type": "REARRANGEMENT",
+    "question": "熱力学において、\n系の乱雑さやエネルギーの分散を\n表す状態量は何？",
+    "answer": "エントロピー",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 101,
+    "type": "REARRANGEMENT",
+    "question": "植物の細胞に存在し、\n光合成を行う細胞小器官は何？",
+    "answer": "葉緑体",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 102,
+    "type": "REARRANGEMENT",
+    "question": "原子核が分裂して\n複数の原子核に分かれる現象を何という？",
+    "answer": "核分裂",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 103,
+    "type": "REARRANGEMENT",
+    "question": "数学において、\n複素数を表す平面を何という？",
+    "answer": "複素平面",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 104,
+    "type": "REARRANGEMENT",
+    "question": "電磁波のうち、\n可視光線より波長が短く\nX線より波長が長いものは何？",
+    "answer": "紫外線",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 105,
+    "type": "REARRANGEMENT",
+    "question": "地球内部のマントルが\n長い時間をかけてゆっくりと\n流動する現象を何という？",
+    "answer": "マントル対流",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 106,
+    "type": "REARRANGEMENT",
+    "question": "量子力学において、\n粒子が古典力学では越えられない\nエネルギー障壁を通過する現象は何？",
+    "answer": "トンネル効果",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 107,
+    "type": "REARRANGEMENT",
+    "question": "熱力学において、\n温度が一定の状態で進行する\n熱力学的な過程を何という？",
+    "answer": "等温過程",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 108,
+    "type": "REARRANGEMENT",
+    "question": "化学において、\n分子が互いに鏡像の関係にあり\n重ね合わせられない性質を何という？",
+    "answer": "キラリティ",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 109,
+    "type": "REARRANGEMENT",
+    "question": "天文学において、\n恒星が進化の最終段階で\n重力崩壊を起こして形成される、\n主に中性子からなる高密度天体は何？",
+    "answer": "中性子星",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 110,
+    "type": "REARRANGEMENT",
+    "question": "統計学において、\n標本から母集団の性質を推測する\n統計学の分野を何という？",
+    "answer": "推測統計学",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 111,
+    "type": "REARRANGEMENT",
+    "question": "数学において、\n複素数を用いて実数の範囲では\n解けない方程式を扱うための\n数の体系を何という？",
+    "answer": "複素数",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 112,
+    "type": "REARRANGEMENT",
+    "question": "太陽光を電気エネルギーに変換する\n装置を何という？",
+    "answer": "太陽電池",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 113,
+    "type": "REARRANGEMENT",
+    "question": "地球の大気中で、\n紫外線を吸収する働きを持つ\nオゾンが多く存在する層は何？",
+    "answer": "オゾン層",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 114,
+    "type": "REARRANGEMENT",
+    "question": "物理学において、\n物体の速度の時間変化率を何という？",
+    "answer": "加速度",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 115,
+    "type": "REARRANGEMENT",
+    "question": "生物学において、\n細胞の内部を満たす液状の部分で、\n細胞小器官が存在する領域を何という？",
+    "answer": "細胞質",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 116,
+    "type": "REARRANGEMENT",
+    "question": "数学において、\n直角三角形の辺の比を用いて\n角度との関係を表す関数を何という？",
+    "answer": "三角関数",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 117,
+    "type": "REARRANGEMENT",
+    "question": "電磁気学において、\n磁束の時間変化によって\n起電力が生じる現象を何という？",
+    "answer": "電磁誘導",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 118,
+    "type": "REARRANGEMENT",
+    "question": "量子力学において、\n粒子が持つ波動的な性質を表す\n数学的な関数を何という？",
+    "answer": "波動関数",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 119,
+    "type": "REARRANGEMENT",
+    "question": "化学において、\n化学反応の進行に必要な\n最小限のエネルギーを何という？",
+    "answer": "活性化エネルギー",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 120,
+    "type": "REARRANGEMENT",
+    "question": "物理学において、\n物体の速度が光速に近づくと\n時間や空間の測定に影響が現れることを\n説明する理論は何？",
+    "answer": "特殊相対性理論",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 121,
+    "type": "REARRANGEMENT",
+    "question": "生物学において、\nDNAの塩基配列が変化する現象を何という？",
+    "answer": "突然変異",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 122,
+    "type": "REARRANGEMENT",
+    "question": "数学において、\n無限個の項を足し合わせた\n式を何という？",
+    "answer": "無限級数",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 123,
+    "type": "REARRANGEMENT",
+    "question": "統計学において、\n確率変数が取り得る値と\nその確率の対応関係を何という？",
+    "answer": "確率分布",
+    "difficulty": "HARD"
+  }
 ]

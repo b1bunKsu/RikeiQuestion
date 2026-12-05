@@ -242,7 +242,7 @@
   {
     "id": 31,
     "type": "EFFECT",
-    "question": "手足などの震えを医学用語で？",
+    "question": "手足などの震えを医療用語で？",
     "hint": "振戦",
     "answer": "しんせん",
     "difficulty": "NORMAL"
@@ -258,7 +258,7 @@
   {
     "id": 33,
     "type": "EFFECT",
-    "question": "吐き気を医学用語で？",
+    "question": "吐き気を医療用語で？",
     "hint": "悪心",
     "answer": "おしん",
     "difficulty": "NORMAL"
@@ -266,7 +266,7 @@
   {
     "id": 34,
     "type": "EFFECT",
-    "question": "咳を医学用語で？",
+    "question": "咳を医療用語で？",
     "hint": "咳嗽",
     "answer": "がいそう",
     "difficulty": "HARD"
@@ -274,7 +274,7 @@
   {
     "id": 35,
     "type": "EFFECT",
-    "question": "飲み込むことを医学用語で？",
+    "question": "飲み込むことを医療用語で？",
     "hint": "嚥下",
     "answer": "えんげ",
     "difficulty": "NORMAL"
@@ -282,7 +282,7 @@
   {
     "id": 36,
     "type": "EFFECT",
-    "question": "歯が生えることを医学用語で？",
+    "question": "歯が生えることを医療用語で？",
     "hint": "萌出",
     "answer": "ほうしゅつ",
     "difficulty": "HARD"
@@ -298,7 +298,7 @@
   {
     "id": 38,
     "type": "EFFECT",
-    "question": "歯が前後に重なったりねじれたりして\nデコボコに生えている歯並び",
+    "question": "植物が群がって生えること",
     "hint": "叢生",
     "answer": "そうせい",
     "difficulty": "HARD"
@@ -346,41 +346,105 @@
   {
     "id": 44,
     "type": "EFFECT",
-    "question": "累乗において、掛け合わせる回数を表す数",
-    "hint": "指数",
-    "answer": "しすう",
-    "difficulty": "EASY"
+    "question": "当たったら死んでしまいます",
+    "hint": "河豚",
+    "answer": "フグ",
+    "difficulty": "NORMAL"
   },
   {
     "id": 45,
     "type": "EFFECT",
-    "question": "光などの電磁波によってエネルギーが放出されること",
-    "hint": "輻射",
-    "answer": "ふくしゃ",
+    "question": "花を咲かせずに実をつけるように見えるため\nこの漢字が当てられた果物",
+    "hint": "無花果",
+    "answer": "イチジク",
     "difficulty": "NORMAL"
   },
   {
     "id": 46,
     "type": "EFFECT",
-    "question": "物体の内部で、隣り合う部分が\n互いにずれるように変形すること",
-    "hint": "剪断",
-    "answer": "せんだん",
+    "question": "種をまくこと",
+    "hint": "播種",
+    "answer": "はしゅ",
     "difficulty": "NORMAL"
   },
   {
     "id": 47,
     "type": "EFFECT",
-    "question": "細胞が分裂する際に染色体を引き離す繊維状の構造",
-    "hint": "紡錘糸",
-    "answer": "ぼうすいし",
+    "question": "回転している物体の回転軸が、別の軸を中心にして\n円を描くようにゆっくりと向きを変える現象",
+    "hint": "歳差",
+    "answer": "さいさ",
     "difficulty": "NORMAL"
   },
   {
     "id": 48,
     "type": "EFFECT",
-    "question": "生物の発生過程で細胞が特定の形や\n機能を獲得すること",
-    "hint": "分化",
-    "answer": "ぶんか",
+    "question": "叫びすぎてしまいました",
+    "hint": "嗄声",
+    "answer": "させい",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 49,
+    "type": "EFFECT",
+    "question": "仰向けを医療用語で？",
+    "hint": "仰臥位",
+    "answer": "ぎょうがい",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 50,
+    "type": "EFFECT",
+    "question": "うつ伏せを医療用語で？",
+    "hint": "腹臥位",
+    "answer": "ふくがい",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 51,
+    "type": "EFFECT",
+    "question": "細胞培養において増殖した細胞の一部を\n新しい培養容器と新鮮な培地に移し替える操作",
+    "hint": "継代",
+    "answer": "けいだい",
     "difficulty": "NORMAL"
+  },
+  {
+    "id": 52,
+    "type": "EFFECT",
+    "question": "核酸の塩基同士が特定の組み合わせで結合する性質",
+    "hint": "相補性",
+    "answer": "そうほせい",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 53,
+    "type": "EFFECT",
+    "question": "発生生物学で、胚の各部分が将来どのような\n組織や器官に分化するかを示すもの",
+    "hint": "予定運命",
+    "answer": "よていうんめい",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 54,
+    "type": "EFFECT",
+    "question": "生物が刺激の方向に応じて移動する性質",
+    "hint": "趨性",
+    "answer": "すうせい",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 55,
+    "type": "EFFECT",
+    "question": "生物が新たな環境条件に生理的に適応すること",
+    "hint": "馴化",
+    "answer": "じゅんか",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 56,
+    "type": "EFFECT",
+    "question": "昆虫採集の標的にされがち",
+    "hint": "兜虫",
+    "answer": "カブトムシ",
+    "difficulty": "HARD"
   }
 ]

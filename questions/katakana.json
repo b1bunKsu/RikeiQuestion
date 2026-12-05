@@ -16,57 +16,8 @@
   {
     "id": 3,
     "type": "KATAKANA",
-    "question": "鉄を主成分とし、炭素などを含む\n合金で、建築物や機械の材料として\n広く使われるものを何という？",
-    "answer": "スチール",
-    "difficulty": "EASY"
-  },
-  {
-    "id": 4,
-    "type": "KATAKANA",
     "question": "細胞内でタンパク質の合成を行い\nメッセンジャーRNAの情報をもとに\nアミノ酸をつなぎ合わせる構造体は何？",
     "answer": "リボソーム",
     "difficulty": "NORMAL"
-  },
-  {
-    "id": 5,
-    "type": "KATAKANA",
-    "question": "化学反応の速度を高める働きを持ち\n生体内ではタンパク質などからなる\n生体触媒を何という？",
-    "answer": "エンザイム",
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 6,
-    "type": "KATAKANA",
-    "question": "地球の表面を覆う岩石圏が\n複数の板状の部分に分かれているとする\nプレートテクトニクスの板を何という？",
-    "answer": "プレート",
-    "difficulty": "NORMAL"
-  },
-  {
-    "id": 7,
-    "type": "KATAKANA",
-    "question": "原子核を構成する陽子や中性子などが\nクォークによって構成される粒子で\n強い相互作用を受けるものの総称は何？",
-    "answer": "ハドロン",
-    "difficulty": "HARD"
-  },
-  {
-    "id": 8,
-    "type": "KATAKANA",
-    "question": "細胞内で不要になったタンパク質を\nユビキチンによる標識などに基づいて\n分解する巨大な複合体は何？",
-    "answer": "プロテアソーム",
-    "difficulty": "HARD"
-  },
-  {
-    "id": 9,
-    "type": "KATAKANA",
-    "question": "数学において、複素数を用いた解析で\n正則関数の積分に関する重要な定理に\n名前を残すフランスの数学者は誰？",
-    "answer": "コーシー",
-    "difficulty": "HARD"
-  },
-  {
-    "id": 10,
-    "type": "KATAKANA",
-    "question": "電磁場を量子化したときに現れる\n光や電磁波のエネルギーを担う\n素粒子を何という？",
-    "answer": "フォトン",
-    "difficulty": "HARD"
   }
 ]

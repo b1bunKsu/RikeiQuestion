@@ -2130,5 +2130,1407 @@
       }
     },
     "difficulty": "HARD"
+  },
+  {
+    "id": 1,
+    "type": "GROUP",
+    "question": "次の装置を情報の入力・出力・記憶の\n役割によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "入力装置",
+        "choices": [
+          "マウス",
+          "マイク"
+        ]
+      },
+      "B": {
+        "name": "出力装置",
+        "choices": [
+          "プリンター",
+          "スピーカー"
+        ]
+      },
+      "C": {
+        "name": "記憶装置",
+        "choices": [
+          "SSD"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 2,
+    "type": "GROUP",
+    "question": "次のものをハードウェアと\nソフトウェアに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "ハードウェア",
+        "choices": [
+          "CPU",
+          "キーボード",
+          "メモリー"
+        ]
+      },
+      "B": {
+        "name": "ソフトウェア",
+        "choices": [
+          "ブラウザー",
+          "表計算ソフト"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 3,
+    "type": "GROUP",
+    "question": "次のソフトウェアを基本ソフトウェアと\n応用ソフトウェアに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "基本ソフトウェア",
+        "choices": [
+          "Windows",
+          "Linux"
+        ]
+      },
+      "B": {
+        "name": "応用ソフトウェア",
+        "choices": [
+          "Excel",
+          "Word",
+          "Chrome"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 4,
+    "type": "GROUP",
+    "question": "次の記憶装置を電源を切っても\nデータが保持されるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "保持される",
+        "choices": [
+          "SSD",
+          "HDD",
+          "SDカード",
+          "USBメモリー"
+        ]
+      },
+      "B": {
+        "name": "保持されない",
+        "choices": [
+          "DRAM"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 5,
+    "type": "GROUP",
+    "question": "次の情報の表現方法を\nアナログとデジタルに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "アナログ",
+        "choices": [
+          "時計の針の角度",
+          "水銀柱の高さ"
+        ]
+      },
+      "B": {
+        "name": "デジタル",
+        "choices": [
+          "二進数",
+          "電子時計の数字"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 6,
+    "type": "GROUP",
+    "question": "次の拡張子を主に表す\nデータの種類によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "画像",
+        "choices": [
+          ".jpg",
+          ".png"
+        ]
+      },
+      "B": {
+        "name": "音声",
+        "choices": [
+          ".mp3",
+          ".wav"
+        ]
+      },
+      "C": {
+        "name": "動画",
+        "choices": [
+          ".mp4"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 7,
+    "type": "GROUP",
+    "question": "次の通信手段を\n有線通信と無線通信に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "有線通信",
+        "choices": [
+          "光ファイバー",
+          "LANケーブル"
+        ]
+      },
+      "B": {
+        "name": "無線通信",
+        "choices": [
+          "Wi-Fi",
+          "Bluetooth",
+          "赤外線通信"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 8,
+    "type": "GROUP",
+    "question": "次の数を二進数として\n表記できるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "表記できる",
+        "choices": [
+          "1010",
+          "1101"
+        ]
+      },
+      "B": {
+        "name": "表記できない",
+        "choices": [
+          "1021",
+          "2100",
+          "1234"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 9,
+    "type": "GROUP",
+    "question": "次の二進数を十進数に変換したときの\n偶数・奇数によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "偶数",
+        "choices": [
+          "1010",
+          "1100",
+          "10000"
+        ]
+      },
+      "B": {
+        "name": "奇数",
+        "choices": [
+          "1001",
+          "1111"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 10,
+    "type": "GROUP",
+    "question": "次の数を1バイトの符号なし整数で\n表現できるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "表現できる",
+        "choices": [
+          "128",
+          "255"
+        ]
+      },
+      "B": {
+        "name": "表現できない",
+        "choices": [
+          "256",
+          "512",
+          "-1"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 11,
+    "type": "GROUP",
+    "question": "次の操作を非圧縮画像のデータ量が\n増えるか減るかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "増える",
+        "choices": [
+          "画素数を増やす",
+          "色のビット数増加"
+        ]
+      },
+      "B": {
+        "name": "減る",
+        "choices": [
+          "画素数を減らす",
+          "色のビット数減少"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 12,
+    "type": "GROUP",
+    "question": "次の色を光の三原色に\n含まれるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "含まれる",
+        "choices": [
+          "赤",
+          "緑",
+          "青"
+        ]
+      },
+      "B": {
+        "name": "含まれない",
+        "choices": [
+          "黄",
+          "シアン"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 13,
+    "type": "GROUP",
+    "question": "次の行動を情報セキュリティを\n高めるか低下させるかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "高める",
+        "choices": [
+          "OSの更新",
+          "二段階認証"
+        ]
+      },
+      "B": {
+        "name": "低下させる",
+        "choices": [
+          "暗証番号の共有",
+          "パスワードの公開"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 14,
+    "type": "GROUP",
+    "question": "次のものを情報セキュリティへの\n脅威と対策に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "脅威",
+        "choices": [
+          "不正アクセス",
+          "ウイルス感染",
+          "情報漏えい"
+        ]
+      },
+      "B": {
+        "name": "対策",
+        "choices": [
+          "暗号化",
+          "アクセス制限"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 15,
+    "type": "GROUP",
+    "question": "次の認証に用いる情報を\n情報の種類によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "知識情報",
+        "choices": [
+          "パスワード",
+          "暗証番号"
+        ]
+      },
+      "B": {
+        "name": "生体情報",
+        "choices": [
+          "指紋",
+          "虹彩",
+          "顔の特徴"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 16,
+    "type": "GROUP",
+    "question": "次の機器をセンサーと\nアクチュエーターに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "センサー",
+        "choices": [
+          "温度センサー",
+          "光センサー",
+          "人感センサー"
+        ]
+      },
+      "B": {
+        "name": "アクチュエーター",
+        "choices": [
+          "モーター",
+          "ソレノイド"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 17,
+    "type": "GROUP",
+    "question": "次の処理を計測と制御に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "計測",
+        "choices": [
+          "温度を測る",
+          "距離を測る"
+        ]
+      },
+      "B": {
+        "name": "制御",
+        "choices": [
+          "照明を点灯",
+          "モーターを停止",
+          "ヒーターを起動"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 18,
+    "type": "GROUP",
+    "question": "次の処理をプログラムの\n基本構造によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "順次処理",
+        "choices": [
+          "入力後に表示"
+        ]
+      },
+      "B": {
+        "name": "条件分岐",
+        "choices": [
+          "暗ければ点灯"
+        ]
+      },
+      "C": {
+        "name": "反復処理",
+        "choices": [
+          "10回測定"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 19,
+    "type": "GROUP",
+    "question": "次の反復処理を実行回数が\nあらかじめ決まっているかどうかで\n分類しなさい",
+    "groups": {
+      "A": {
+        "name": "決まっている",
+        "choices": [
+          "5回点灯する",
+          "10回測定する"
+        ]
+      },
+      "B": {
+        "name": "決まっていない",
+        "choices": [
+          "満杯まで給水",
+          "検知まで待つ"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 20,
+    "type": "GROUP",
+    "question": "変数xが5のとき、次の条件式を\n真偽によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "真",
+        "choices": [
+          "x>3",
+          "x<10",
+          "x≠0"
+        ]
+      },
+      "B": {
+        "name": "偽",
+        "choices": [
+          "x<3",
+          "x=10"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 21,
+    "type": "GROUP",
+    "question": "次のデータを整数と文字列に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "整数",
+        "choices": [
+          "123",
+          "-50"
+        ]
+      },
+      "B": {
+        "name": "文字列",
+        "choices": [
+          "\"123\"",
+          "\"ABC\""
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 22,
+    "type": "GROUP",
+    "question": "次の数を2の倍数かつ3の倍数で\nあるかどうかによって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "条件を満たす",
+        "choices": [
+          "6",
+          "12"
+        ]
+      },
+      "B": {
+        "name": "条件を満たさない",
+        "choices": [
+          "4",
+          "9",
+          "10"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 23,
+    "type": "GROUP",
+    "question": "次の表計算ソフトの処理を\n並べ替えと絞り込みに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "並べ替え",
+        "choices": [
+          "点数の昇順",
+          "名前順",
+          "日付の降順"
+        ]
+      },
+      "B": {
+        "name": "絞り込み",
+        "choices": [
+          "80点以上を表示",
+          "1年生だけ表示"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 24,
+    "type": "GROUP",
+    "question": "次の行動を著作権を尊重する\n行動かどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "尊重する",
+        "choices": [
+          "利用許諾を得る",
+          "引用条件を守る"
+        ]
+      },
+      "B": {
+        "name": "尊重しない",
+        "choices": [
+          "漫画の無断転載",
+          "映画の無断配信"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 25,
+    "type": "GROUP",
+    "question": "次のファイル操作を元の場所に\nファイルが残るかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "残る",
+        "choices": [
+          "別名で複製",
+          "別フォルダへ複製"
+        ]
+      },
+      "B": {
+        "name": "残らない",
+        "choices": [
+          "別フォルダへ移動",
+          "完全に削除"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 26,
+    "type": "GROUP",
+    "question": "次の情報伝達手段を通常は即時の応答を\n前提とするかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "即時応答が前提",
+        "choices": [
+          "電話",
+          "ビデオ通話"
+        ]
+      },
+      "B": {
+        "name": "即時応答が不要",
+        "choices": [
+          "電子メール",
+          "掲示板",
+          "ブログ"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 27,
+    "type": "GROUP",
+    "question": "次の情報を一般的な公開情報と\n秘密にすべき認証情報に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "公開情報",
+        "choices": [
+          "天気予報"
+        ]
+      },
+      "B": {
+        "name": "認証情報",
+        "choices": [
+          "パスワード",
+          "暗証番号",
+          "秘密の質問の答え",
+          "認証コード"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 28,
+    "type": "GROUP",
+    "question": "次の処理を情報の収集と分析に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "収集",
+        "choices": [
+          "アンケート調査",
+          "気温の測定"
+        ]
+      },
+      "B": {
+        "name": "分析",
+        "choices": [
+          "平均値の計算",
+          "傾向の把握"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 29,
+    "type": "GROUP",
+    "question": "次の表計算ソフトの関数を\n数値の集計と条件による判定に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "数値の集計",
+        "choices": [
+          "SUM",
+          "AVERAGE",
+          "MAX"
+        ]
+      },
+      "B": {
+        "name": "条件による判定",
+        "choices": [
+          "IF"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 30,
+    "type": "GROUP",
+    "question": "次の行動を生成AIの適切な\n利用方法かどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "適切",
+        "choices": [
+          "根拠を確認する",
+          "資料と比較する",
+          "誤りを確認する"
+        ]
+      },
+      "B": {
+        "name": "不適切",
+        "choices": [
+          "無条件に信じる",
+          "誤情報を拡散"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 1,
+    "type": "GROUP",
+    "question": "次の二進数を十進数に変換したときの\n値によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "10未満",
+        "choices": [
+          "1001",
+          "111",
+          "1000"
+        ]
+      },
+      "B": {
+        "name": "10以上",
+        "choices": [
+          "1010",
+          "1100"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 2,
+    "type": "GROUP",
+    "question": "次の十六進数を十進数に変換したときの\n値によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "20未満",
+        "choices": [
+          "F",
+          "12"
+        ]
+      },
+      "B": {
+        "name": "20以上",
+        "choices": [
+          "14",
+          "1A",
+          "20"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 3,
+    "type": "GROUP",
+    "question": "次の整数を8ビットの2の補数表現で\n表せるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "表せる",
+        "choices": [
+          "-128",
+          "0",
+          "127"
+        ]
+      },
+      "B": {
+        "name": "表せない",
+        "choices": [
+          "-129",
+          "128"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 4,
+    "type": "GROUP",
+    "question": "次の論理演算を\n演算結果によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "結果が1",
+        "choices": [
+          "1 AND 1",
+          "0 OR 1",
+          "NOT 0"
+        ]
+      },
+      "B": {
+        "name": "結果が0",
+        "choices": [
+          "1 AND 0",
+          "NOT 1"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 5,
+    "type": "GROUP",
+    "question": "次の論理演算を2つの入力がともに\n1のときの出力によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "出力が1",
+        "choices": [
+          "AND",
+          "OR",
+          "XNOR"
+        ]
+      },
+      "B": {
+        "name": "出力が0",
+        "choices": [
+          "XOR",
+          "NAND"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 6,
+    "type": "GROUP",
+    "question": "次の論理演算を\n入力が1つか2つかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "単項演算",
+        "choices": [
+          "NOT"
+        ]
+      },
+      "B": {
+        "name": "二項演算",
+        "choices": [
+          "AND",
+          "OR",
+          "XOR",
+          "NAND"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 7,
+    "type": "GROUP",
+    "question": "次の画像形式を一般的な\n圧縮方式によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "可逆圧縮",
+        "choices": [
+          "PNG",
+          "GIF"
+        ]
+      },
+      "B": {
+        "name": "非可逆圧縮",
+        "choices": [
+          "JPEG",
+          "非可逆WebP"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 8,
+    "type": "GROUP",
+    "question": "次の音声圧縮形式を\n可逆圧縮と非可逆圧縮に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "可逆圧縮",
+        "choices": [
+          "FLAC",
+          "ALAC"
+        ]
+      },
+      "B": {
+        "name": "非可逆圧縮",
+        "choices": [
+          "MP3",
+          "AAC-LC",
+          "Opus"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 9,
+    "type": "GROUP",
+    "question": "次の操作を非圧縮音声のデータ量が\n増えるか減るかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "増える",
+        "choices": [
+          "標本化周波数増加",
+          "量子化ビット増加"
+        ]
+      },
+      "B": {
+        "name": "減る",
+        "choices": [
+          "録音時間短縮",
+          "標本化周波数減少",
+          "量子化ビット減少"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 10,
+    "type": "GROUP",
+    "question": "次の画像形式をラスター形式と\nベクター形式に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "ラスター形式",
+        "choices": [
+          "JPEG",
+          "PNG",
+          "BMP",
+          "GIF"
+        ]
+      },
+      "B": {
+        "name": "ベクター形式",
+        "choices": [
+          "SVG"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 11,
+    "type": "GROUP",
+    "question": "次の色を加法混色と減法混色の\n三原色に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "加法混色",
+        "choices": [
+          "赤",
+          "緑"
+        ]
+      },
+      "B": {
+        "name": "減法混色",
+        "choices": [
+          "シアン",
+          "マゼンタ",
+          "黄"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 12,
+    "type": "GROUP",
+    "question": "次の通信プロトコルを通常の通信で\n暗号化を用いるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "暗号化を用いる",
+        "choices": [
+          "HTTPS",
+          "SSH",
+          "SFTP"
+        ]
+      },
+      "B": {
+        "name": "暗号化を用いない",
+        "choices": [
+          "HTTP",
+          "Telnet"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 13,
+    "type": "GROUP",
+    "question": "次のIPv4アドレスを\nプライベートIPアドレスかどうかで\n分類しなさい",
+    "groups": {
+      "A": {
+        "name": "プライベートIP",
+        "choices": [
+          "10.0.0.1",
+          "172.16.0.1"
+        ]
+      },
+      "B": {
+        "name": "それ以外",
+        "choices": [
+          "8.8.8.8",
+          "1.1.1.1",
+          "9.9.9.9"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 14,
+    "type": "GROUP",
+    "question": "次の暗号方式を共通鍵暗号方式と\n公開鍵暗号方式に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "共通鍵暗号方式",
+        "choices": [
+          "AES",
+          "DES",
+          "ChaCha20"
+        ]
+      },
+      "B": {
+        "name": "公開鍵暗号方式",
+        "choices": [
+          "RSA",
+          "ElGamal"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 15,
+    "type": "GROUP",
+    "question": "次の認証方法を\n認証に用いる要素によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "知識認証",
+        "choices": [
+          "パスワード",
+          "PINコード"
+        ]
+      },
+      "B": {
+        "name": "所持認証",
+        "choices": [
+          "ICカード"
+        ]
+      },
+      "C": {
+        "name": "生体認証",
+        "choices": [
+          "指紋認証",
+          "虹彩認証"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 16,
+    "type": "GROUP",
+    "question": "次の事例を情報セキュリティの三要素のうち\n主に損なわれるものによって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "機密性",
+        "choices": [
+          "機密文書の流出"
+        ]
+      },
+      "B": {
+        "name": "完全性",
+        "choices": [
+          "成績の改ざん"
+        ]
+      },
+      "C": {
+        "name": "可用性",
+        "choices": [
+          "サーバーの停止"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 17,
+    "type": "GROUP",
+    "question": "次の権利を産業財産権に\n含まれるかどうかで分類しなさい",
+    "groups": {
+      "A": {
+        "name": "産業財産権",
+        "choices": [
+          "特許権",
+          "商標権",
+          "意匠権",
+          "実用新案権"
+        ]
+      },
+      "B": {
+        "name": "それ以外",
+        "choices": [
+          "著作権"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 18,
+    "type": "GROUP",
+    "question": "次の特徴を線形探索と\n二分探索に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "線形探索",
+        "choices": [
+          "順番に調べる",
+          "未整列でも可能"
+        ]
+      },
+      "B": {
+        "name": "二分探索",
+        "choices": [
+          "探索範囲を半減",
+          "整列が前提"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 19,
+    "type": "GROUP",
+    "question": "次の整列アルゴリズムを\n平均計算量によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "O(n²)",
+        "choices": [
+          "バブルソート",
+          "選択ソート",
+          "挿入ソート"
+        ]
+      },
+      "B": {
+        "name": "O(n log n)",
+        "choices": [
+          "マージソート",
+          "クイックソート"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 20,
+    "type": "GROUP",
+    "question": "次のPythonの演算式を\n計算結果のデータ型によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "int型",
+        "choices": [
+          "5//2",
+          "5%2",
+          "2**3"
+        ]
+      },
+      "B": {
+        "name": "float型",
+        "choices": [
+          "4/2",
+          "2.0+3"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 21,
+    "type": "GROUP",
+    "question": "Pythonでx=10のとき、\n次の条件式を真偽によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "True",
+        "choices": [
+          "x>=10",
+          "x%2==0"
+        ]
+      },
+      "B": {
+        "name": "False",
+        "choices": [
+          "x<10",
+          "x%3==0",
+          "x!=10"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 22,
+    "type": "GROUP",
+    "question": "次のPythonの式を\n評価した結果によって分類しなさい",
+    "groups": {
+      "A": {
+        "name": "True",
+        "choices": [
+          "2**3==8",
+          "5%2==1",
+          "3!=5"
+        ]
+      },
+      "B": {
+        "name": "False",
+        "choices": [
+          "5//2==3",
+          "10%3==0"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 23,
+    "type": "GROUP",
+    "question": "次のデータを量的データと\n質的データに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "量的データ",
+        "choices": [
+          "身長",
+          "通学時間",
+          "降水量"
+        ]
+      },
+      "B": {
+        "name": "質的データ",
+        "choices": [
+          "血液型",
+          "郵便番号"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 24,
+    "type": "GROUP",
+    "question": "次の量的データを離散データと\n連続データに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "離散データ",
+        "choices": [
+          "生徒の人数",
+          "商品の個数"
+        ]
+      },
+      "B": {
+        "name": "連続データ",
+        "choices": [
+          "気温",
+          "身長",
+          "経過時間"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 25,
+    "type": "GROUP",
+    "question": "次の相関係数を正の相関・負の相関・\n無相関に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "正の相関",
+        "choices": [
+          "0.8",
+          "0.5"
+        ]
+      },
+      "B": {
+        "name": "負の相関",
+        "choices": [
+          "-0.7",
+          "-0.9"
+        ]
+      },
+      "C": {
+        "name": "無相関",
+        "choices": [
+          "0"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 26,
+    "type": "GROUP",
+    "question": "次の統計量を中心的傾向を表すものと\n散らばりを表すものに分類しなさい",
+    "groups": {
+      "A": {
+        "name": "中心的傾向",
+        "choices": [
+          "平均値",
+          "中央値",
+          "最頻値"
+        ]
+      },
+      "B": {
+        "name": "散らばり",
+        "choices": [
+          "分散",
+          "標準偏差"
+        ]
+      }
+    },
+    "difficulty": "EASY"
+  },
+  {
+    "id": 27,
+    "type": "GROUP",
+    "question": "次の機械学習の手法を\n教師あり学習と教師なし学習に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "教師あり学習",
+        "choices": [
+          "線形回帰",
+          "決定木分類"
+        ]
+      },
+      "B": {
+        "name": "教師なし学習",
+        "choices": [
+          "主成分分析",
+          "k-means法"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 28,
+    "type": "GROUP",
+    "question": "次のSQLの命令をデータ定義言語と\nデータ操作言語に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "データ定義言語",
+        "choices": [
+          "CREATE",
+          "ALTER"
+        ]
+      },
+      "B": {
+        "name": "データ操作言語",
+        "choices": [
+          "INSERT",
+          "UPDATE",
+          "DELETE"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 29,
+    "type": "GROUP",
+    "question": "次のデータベースの操作を\n関係演算の選択・射影・結合に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "選択",
+        "choices": [
+          "条件で行を抽出"
+        ]
+      },
+      "B": {
+        "name": "射影",
+        "choices": [
+          "指定列を抽出"
+        ]
+      },
+      "C": {
+        "name": "結合",
+        "choices": [
+          "共通属性で結合"
+        ]
+      }
+    },
+    "difficulty": "HARD"
+  },
+  {
+    "id": 30,
+    "type": "GROUP",
+    "question": "次の表計算ソフトのセル参照を\n相対参照・絶対参照・複合参照に分類しなさい",
+    "groups": {
+      "A": {
+        "name": "相対参照",
+        "choices": [
+          "A1",
+          "B5"
+        ]
+      },
+      "B": {
+        "name": "絶対参照",
+        "choices": [
+          "$C$3"
+        ]
+      },
+      "C": {
+        "name": "複合参照",
+        "choices": [
+          "$A1",
+          "B$5"
+        ]
+      }
+    },
+    "difficulty": "NORMAL"
   }
 ]

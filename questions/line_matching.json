@@ -2806,5 +2806,2595 @@
       "データベースを操作"
     ],
     "difficulty": "NORMAL"
+  },
+  {
+    "id": 152,
+    "type": "LINE_MATCHING",
+    "question": "次の動物と成体の呼吸に使う器官を\n正しく結びなさい",
+    "leftChoices": [
+      "メダカ",
+      "バッタ",
+      "ウサギ"
+    ],
+    "rightChoices": [
+      "えら",
+      "気管",
+      "肺"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 153,
+    "type": "LINE_MATCHING",
+    "question": "次の人体の器官と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "心臓",
+      "肺",
+      "小腸",
+      "腎臓"
+    ],
+    "rightChoices": [
+      "血液を送り出す",
+      "酸素を取り込む",
+      "養分を吸収する",
+      "尿をつくる"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 154,
+    "type": "LINE_MATCHING",
+    "question": "次の植物と種子が運ばれる主な方法を\n正しく結びなさい",
+    "leftChoices": [
+      "タンポポ",
+      "オナモミ",
+      "ホウセンカ",
+      "ヤシ"
+    ],
+    "rightChoices": [
+      "風で飛ぶ",
+      "動物に付着する",
+      "果実がはじける",
+      "水に浮かんで運ばれる"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 155,
+    "type": "LINE_MATCHING",
+    "question": "次の生物と食物連鎖における役割を\n正しく結びなさい",
+    "leftChoices": [
+      "草",
+      "バッタ",
+      "カエル",
+      "ヘビ"
+    ],
+    "rightChoices": [
+      "養分をつくる",
+      "草を食べる",
+      "バッタを食べる",
+      "カエルを食べる"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 156,
+    "type": "LINE_MATCHING",
+    "question": "次の水の状態変化と\n身近な現象の例を正しく結びなさい",
+    "leftChoices": [
+      "蒸発",
+      "凝結",
+      "凝固",
+      "融解"
+    ],
+    "rightChoices": [
+      "洗濯物が乾く",
+      "窓に水滴がつく",
+      "水が氷になる",
+      "雪がとける"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 157,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と常温での状態や特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "鉄",
+      "食塩",
+      "水",
+      "酸素"
+    ],
+    "rightChoices": [
+      "磁石につく固体",
+      "水に溶ける白い固体",
+      "無色透明な液体",
+      "燃焼を助ける気体"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 158,
+    "type": "LINE_MATCHING",
+    "question": "次の実験操作と主な目的を\n正しく結びなさい",
+    "leftChoices": [
+      "かき混ぜる",
+      "ろ過する",
+      "食塩水を蒸発させる"
+    ],
+    "rightChoices": [
+      "溶ける速さを上げる",
+      "不溶物を取り除く",
+      "食塩を取り出す"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 159,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と主な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "銅",
+      "アルミニウム",
+      "ガラス",
+      "ゴム"
+    ],
+    "rightChoices": [
+      "赤褐色の金属",
+      "軽い銀白色の金属",
+      "透明で割れやすい",
+      "伸び縮みしやすい"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 160,
+    "type": "LINE_MATCHING",
+    "question": "次の磁石の組み合わせと\n磁力の働き方を正しく結びなさい",
+    "leftChoices": [
+      "N極とS極",
+      "N極とN極",
+      "N極と木片"
+    ],
+    "rightChoices": [
+      "引き合う",
+      "しりぞけ合う",
+      "ほぼ力が働かない"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 161,
+    "type": "LINE_MATCHING",
+    "question": "同じ豆電球を使った次の回路と\n点灯の様子を正しく結びなさい",
+    "leftChoices": [
+      "乾電池1個",
+      "乾電池2個を直列",
+      "回路が切れている"
+    ],
+    "rightChoices": [
+      "基準の明るさ",
+      "より明るく光る",
+      "光らない"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 162,
+    "type": "LINE_MATCHING",
+    "question": "次の光に関する現象と\n身近な例を正しく結びなさい",
+    "leftChoices": [
+      "光の反射",
+      "光の直進",
+      "光の集光"
+    ],
+    "rightChoices": [
+      "鏡に姿が映る",
+      "物の後ろに影ができる",
+      "虫眼鏡で光を集める"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 163,
+    "type": "LINE_MATCHING",
+    "question": "次の天気に関する観測器具と\n測定するものを正しく結びなさい",
+    "leftChoices": [
+      "温度計",
+      "雨量計",
+      "風向計",
+      "風速計"
+    ],
+    "rightChoices": [
+      "気温",
+      "降水量",
+      "風の向き",
+      "風の速さ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 164,
+    "type": "LINE_MATCHING",
+    "question": "次の時刻と日本の大部分の地域での\n太陽の位置を正しく結びなさい",
+    "leftChoices": [
+      "日の出ごろ",
+      "南中時",
+      "日の入りごろ"
+    ],
+    "rightChoices": [
+      "東の空",
+      "南の空",
+      "西の空"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 165,
+    "type": "LINE_MATCHING",
+    "question": "次の火山から出るものと\nその特徴を正しく結びなさい",
+    "leftChoices": [
+      "溶岩",
+      "火山灰",
+      "火山ガス"
+    ],
+    "rightChoices": [
+      "流れ出たマグマ",
+      "細かな固体の粒",
+      "放出される気体"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 166,
+    "type": "LINE_MATCHING",
+    "question": "次の化石とそのもとになった生物の\n仲間を正しく結びなさい",
+    "leftChoices": [
+      "アンモナイト",
+      "マンモス",
+      "三葉虫"
+    ],
+    "rightChoices": [
+      "イカに近い仲間",
+      "ゾウの仲間",
+      "節足動物の仲間"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 167,
+    "type": "LINE_MATCHING",
+    "question": "次の物理量とその単位を\n正しく結びなさい",
+    "leftChoices": [
+      "電流",
+      "電圧",
+      "電気抵抗",
+      "振動数",
+      "力"
+    ],
+    "rightChoices": [
+      "A",
+      "V",
+      "Ω",
+      "Hz",
+      "N"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 168,
+    "type": "LINE_MATCHING",
+    "question": "次の力とその説明を\n正しく結びなさい",
+    "leftChoices": [
+      "重力",
+      "摩擦力",
+      "弾性力",
+      "浮力"
+    ],
+    "rightChoices": [
+      "地球が物体を引く力",
+      "面の滑りを妨げる力",
+      "変形を戻そうとする力",
+      "流体からの上向きの力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 169,
+    "type": "LINE_MATCHING",
+    "question": "次の音に関する量と\n主に関係する音の性質を結びなさい",
+    "leftChoices": [
+      "振幅",
+      "振動数",
+      "波形"
+    ],
+    "rightChoices": [
+      "音の大きさ",
+      "音の高さ",
+      "音色"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 170,
+    "type": "LINE_MATCHING",
+    "question": "凸レンズの焦点距離をfとするとき、\n物体との距離と像を正しく結びなさい",
+    "leftChoices": [
+      "2fより遠い",
+      "ちょうど2f",
+      "fより遠く2f未満",
+      "fより近い"
+    ],
+    "rightChoices": [
+      "縮小された実像",
+      "等倍の実像",
+      "拡大された実像",
+      "拡大された虚像"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 171,
+    "type": "LINE_MATCHING",
+    "question": "次の気体の発生実験と\n生じる気体を正しく結びなさい",
+    "leftChoices": [
+      "亜鉛と塩酸",
+      "石灰石と塩酸",
+      "過酸化水素水とMnO₂"
+    ],
+    "rightChoices": [
+      "水素",
+      "二酸化炭素",
+      "酸素"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 172,
+    "type": "LINE_MATCHING",
+    "question": "次の化学反応と\nその主な生成物を正しく結びなさい",
+    "leftChoices": [
+      "銅の酸化",
+      "鉄と硫黄の化合",
+      "水素の燃焼"
+    ],
+    "rightChoices": [
+      "酸化銅",
+      "硫化鉄",
+      "水"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 173,
+    "type": "LINE_MATCHING",
+    "question": "次の水溶液の性質とBTB液を\n加えたときの色を正しく結びなさい",
+    "leftChoices": [
+      "酸性",
+      "中性",
+      "アルカリ性"
+    ],
+    "rightChoices": [
+      "黄色",
+      "緑色",
+      "青色"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 174,
+    "type": "LINE_MATCHING",
+    "question": "次の栄養分と消化によって生じる\n主な物質を正しく結びなさい",
+    "leftChoices": [
+      "デンプン",
+      "タンパク質",
+      "脂肪"
+    ],
+    "rightChoices": [
+      "ブドウ糖",
+      "アミノ酸",
+      "脂肪酸など"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 175,
+    "type": "LINE_MATCHING",
+    "question": "次の動物の分類と\n代表的な動物を正しく結びなさい",
+    "leftChoices": [
+      "軟体動物",
+      "節足動物",
+      "環形動物",
+      "棘皮動物"
+    ],
+    "rightChoices": [
+      "イカ",
+      "エビ",
+      "ミミズ",
+      "ウニ"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 176,
+    "type": "LINE_MATCHING",
+    "question": "次の植物とその分類を\n正しく結びなさい",
+    "leftChoices": [
+      "イネ",
+      "アブラナ",
+      "マツ",
+      "ゼンマイ",
+      "ゼニゴケ"
+    ],
+    "rightChoices": [
+      "単子葉類",
+      "双子葉類",
+      "裸子植物",
+      "シダ植物",
+      "コケ植物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 177,
+    "type": "LINE_MATCHING",
+    "question": "次の細胞の構造と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "核",
+      "細胞膜",
+      "葉緑体",
+      "液胞",
+      "細胞壁"
+    ],
+    "rightChoices": [
+      "遺伝情報を保持",
+      "物質の出入りを調節",
+      "光合成を行う",
+      "水などを蓄える",
+      "細胞を外側から支える"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 178,
+    "type": "LINE_MATCHING",
+    "question": "次の堆積岩とその主な構成物質を\n正しく結びなさい",
+    "leftChoices": [
+      "れき岩",
+      "砂岩",
+      "泥岩",
+      "凝灰岩",
+      "石灰岩"
+    ],
+    "rightChoices": [
+      "れき",
+      "砂",
+      "泥",
+      "火山灰",
+      "炭酸カルシウム"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 179,
+    "type": "LINE_MATCHING",
+    "question": "次の地震に関する現象と\nその主な原因を正しく結びなさい",
+    "leftChoices": [
+      "初期微動",
+      "主要動",
+      "津波"
+    ],
+    "rightChoices": [
+      "P波の到達",
+      "S波の到達",
+      "海底の急激な変動"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 180,
+    "type": "LINE_MATCHING",
+    "question": "次の気団とその代表的な性質を\n正しく結びなさい",
+    "leftChoices": [
+      "シベリア気団",
+      "小笠原気団",
+      "オホーツク海気団"
+    ],
+    "rightChoices": [
+      "寒冷で乾燥",
+      "高温で湿潤",
+      "寒冷で湿潤"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 181,
+    "type": "LINE_MATCHING",
+    "question": "次の天体に関する現象と\nその主な原因を正しく結びなさい",
+    "leftChoices": [
+      "星の日周運動",
+      "星の年周運動",
+      "月の満ち欠け"
+    ],
+    "rightChoices": [
+      "地球の自転",
+      "地球の公転",
+      "月の公転"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 182,
+    "type": "LINE_MATCHING",
+    "question": "次の道具と利用している仕組みを\n正しく結びなさい",
+    "leftChoices": [
+      "虫眼鏡",
+      "方位磁針",
+      "栓抜き",
+      "温度計"
+    ],
+    "rightChoices": [
+      "光を集める",
+      "地球の磁力",
+      "てこの原理",
+      "温度による体積変化"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 183,
+    "type": "LINE_MATCHING",
+    "question": "次の物体と音を出すときに\n主に振動する部分を結びなさい",
+    "leftChoices": [
+      "ギター",
+      "太鼓",
+      "リコーダー"
+    ],
+    "rightChoices": [
+      "弦",
+      "膜",
+      "管の中の空気"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 184,
+    "type": "LINE_MATCHING",
+    "question": "次の発電方法と利用するものを\n正しく結びなさい",
+    "leftChoices": [
+      "太陽光発電",
+      "風力発電",
+      "水力発電",
+      "地熱発電"
+    ],
+    "rightChoices": [
+      "太陽の光",
+      "風の力",
+      "水の流れ",
+      "地下の熱"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 185,
+    "type": "LINE_MATCHING",
+    "question": "次の器具と測定するものを\n正しく結びなさい",
+    "leftChoices": [
+      "はかり",
+      "ストップウォッチ",
+      "定規",
+      "ばねばかり"
+    ],
+    "rightChoices": [
+      "質量",
+      "時間",
+      "長さ",
+      "力の大きさ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 186,
+    "type": "LINE_MATCHING",
+    "question": "次の電気器具と主に利用する働きを\n正しく結びなさい",
+    "leftChoices": [
+      "電気ストーブ",
+      "LED照明",
+      "電動扇風機",
+      "電磁石"
+    ],
+    "rightChoices": [
+      "発熱",
+      "発光",
+      "回転運動",
+      "磁力の発生"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 187,
+    "type": "LINE_MATCHING",
+    "question": "次の条件での物体の影と\nその特徴を正しく結びなさい",
+    "leftChoices": [
+      "太陽が高い",
+      "太陽が低い",
+      "光源がない"
+    ],
+    "rightChoices": [
+      "影が短い",
+      "影が長い",
+      "影ができない"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 188,
+    "type": "LINE_MATCHING",
+    "question": "次のてこを利用した道具と\n支点に当たる部分を結びなさい",
+    "leftChoices": [
+      "はさみ",
+      "シーソー",
+      "くぎ抜き"
+    ],
+    "rightChoices": [
+      "刃をつなぐねじ",
+      "中央の支柱",
+      "板に接する部分"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 189,
+    "type": "LINE_MATCHING",
+    "question": "次の熱の伝わり方と身近な例を\n正しく結びなさい",
+    "leftChoices": [
+      "伝導",
+      "対流",
+      "放射"
+    ],
+    "rightChoices": [
+      "金属の棒が熱くなる",
+      "温水が上へ移動する",
+      "太陽の熱が届く"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 190,
+    "type": "LINE_MATCHING",
+    "question": "次の電気回路の部品と働きを\n正しく結びなさい",
+    "leftChoices": [
+      "乾電池",
+      "導線",
+      "スイッチ",
+      "豆電球"
+    ],
+    "rightChoices": [
+      "電気を供給する",
+      "電流を通す",
+      "回路を開閉する",
+      "光を出す"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 191,
+    "type": "LINE_MATCHING",
+    "question": "次の物体と主に利用している力を\n正しく結びなさい",
+    "leftChoices": [
+      "磁石付きフック",
+      "ばね式のおもちゃ",
+      "滑り止めマット"
+    ],
+    "rightChoices": [
+      "磁力",
+      "弾性力",
+      "摩擦力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 192,
+    "type": "LINE_MATCHING",
+    "question": "次の昆虫と幼虫の主な食べ物を\n正しく結びなさい",
+    "leftChoices": [
+      "モンシロチョウ",
+      "カイコ",
+      "カブトムシ"
+    ],
+    "rightChoices": [
+      "キャベツの葉",
+      "クワの葉",
+      "腐葉土"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 193,
+    "type": "LINE_MATCHING",
+    "question": "次の植物と花の代表的な色を\n正しく結びなさい",
+    "leftChoices": [
+      "アブラナ",
+      "シロツメクサ",
+      "レンゲソウ"
+    ],
+    "rightChoices": [
+      "黄色",
+      "白色",
+      "紅紫色"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 194,
+    "type": "LINE_MATCHING",
+    "question": "次の花の部分と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "おしべ",
+      "めしべ",
+      "花びら",
+      "がく"
+    ],
+    "rightChoices": [
+      "花粉をつくる",
+      "花粉を受け取る",
+      "昆虫を引き寄せる",
+      "つぼみを守る"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 195,
+    "type": "LINE_MATCHING",
+    "question": "次の動物と体を覆う特徴的なものを\n正しく結びなさい",
+    "leftChoices": [
+      "スズメ",
+      "イヌ",
+      "コイ",
+      "カブトムシ"
+    ],
+    "rightChoices": [
+      "羽毛",
+      "体毛",
+      "うろこ",
+      "外骨格"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 196,
+    "type": "LINE_MATCHING",
+    "question": "次の植物と成長した根の特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "ダイコン",
+      "イネ",
+      "サツマイモ"
+    ],
+    "rightChoices": [
+      "太い主根",
+      "ひげ根",
+      "養分を蓄える塊根"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 197,
+    "type": "LINE_MATCHING",
+    "question": "次の生物と主な移動方法を\n正しく結びなさい",
+    "leftChoices": [
+      "メダカ",
+      "ミミズ",
+      "モグラ",
+      "トンボ"
+    ],
+    "rightChoices": [
+      "ひれで泳ぐ",
+      "体を伸縮させる",
+      "前足で土を掘る",
+      "羽で飛ぶ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 198,
+    "type": "LINE_MATCHING",
+    "question": "次の生物と冬を越す代表的な姿を\n正しく結びなさい",
+    "leftChoices": [
+      "モンシロチョウ",
+      "カマキリ",
+      "アサガオ"
+    ],
+    "rightChoices": [
+      "さなぎ",
+      "卵",
+      "種子"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 199,
+    "type": "LINE_MATCHING",
+    "question": "次の人体の部分と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "骨",
+      "筋肉",
+      "関節"
+    ],
+    "rightChoices": [
+      "体を支える",
+      "縮んで体を動かす",
+      "骨の曲げ伸ばしを可能に"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 200,
+    "type": "LINE_MATCHING",
+    "question": "次の動物と代表的な食べ物を\n正しく結びなさい",
+    "leftChoices": [
+      "パンダ",
+      "コアラ",
+      "アリクイ",
+      "ラッコ"
+    ],
+    "rightChoices": [
+      "竹",
+      "ユーカリの葉",
+      "アリ",
+      "貝類"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 201,
+    "type": "LINE_MATCHING",
+    "question": "次の植物と食用にする主な部分を\n正しく結びなさい",
+    "leftChoices": [
+      "ゴボウ",
+      "アスパラガス",
+      "ホウレンソウ",
+      "エダマメ"
+    ],
+    "rightChoices": [
+      "根",
+      "茎",
+      "葉",
+      "種子"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 202,
+    "type": "LINE_MATCHING",
+    "question": "次の天気に関する現象と特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "霧",
+      "霜",
+      "露",
+      "雪"
+    ],
+    "rightChoices": [
+      "地表付近の細かな水滴",
+      "地表などにできる氷",
+      "物の表面につく水滴",
+      "空から降る氷の結晶"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 203,
+    "type": "LINE_MATCHING",
+    "question": "次の雲の名称と代表的な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "巻雲",
+      "積雲",
+      "積乱雲"
+    ],
+    "rightChoices": [
+      "すじ状に広がる",
+      "綿のように見える",
+      "雷雨をもたらす"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 204,
+    "type": "LINE_MATCHING",
+    "question": "次の川の場所と一般的な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "上流",
+      "中流",
+      "下流"
+    ],
+    "rightChoices": [
+      "大きく角張った石",
+      "丸みのある小石",
+      "細かな砂や泥"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 205,
+    "type": "LINE_MATCHING",
+    "question": "次の天体と代表的な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "太陽",
+      "月",
+      "地球"
+    ],
+    "rightChoices": [
+      "自ら光を出す",
+      "地球の衛星",
+      "人類が暮らす惑星"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 206,
+    "type": "LINE_MATCHING",
+    "question": "次の星とその星の色を\n正しく結びなさい",
+    "leftChoices": [
+      "ベテルギウス",
+      "リゲル",
+      "カペラ"
+    ],
+    "rightChoices": [
+      "赤色",
+      "青白色",
+      "黄色"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 207,
+    "type": "LINE_MATCHING",
+    "question": "次の星座と名前の由来となったものを\n正しく結びなさい",
+    "leftChoices": [
+      "はくちょう座",
+      "さそり座",
+      "こと座",
+      "おうし座"
+    ],
+    "rightChoices": [
+      "鳥",
+      "サソリ",
+      "楽器",
+      "ウシ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 208,
+    "type": "LINE_MATCHING",
+    "question": "次の自然災害と主な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "地震",
+      "洪水",
+      "土石流",
+      "火山噴火"
+    ],
+    "rightChoices": [
+      "地面が揺れる",
+      "川の水があふれる",
+      "土砂が流れ下る",
+      "マグマなどが噴出"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 209,
+    "type": "LINE_MATCHING",
+    "question": "次の季節の節目と日本での\n昼夜の長さを正しく結びなさい",
+    "leftChoices": [
+      "夏至",
+      "冬至",
+      "春分"
+    ],
+    "rightChoices": [
+      "昼が最も長い",
+      "夜が最も長い",
+      "昼夜がほぼ等しい"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 210,
+    "type": "LINE_MATCHING",
+    "question": "次の月の形と光って見える割合を\n正しく結びなさい",
+    "leftChoices": [
+      "新月",
+      "半月",
+      "満月"
+    ],
+    "rightChoices": [
+      "ほぼ0%",
+      "約50%",
+      "ほぼ100%"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 211,
+    "type": "LINE_MATCHING",
+    "question": "次の地形と代表的な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "扇状地",
+      "三角州",
+      "河岸段丘"
+    ],
+    "rightChoices": [
+      "山の出口の扇形地形",
+      "河口付近の堆積地形",
+      "川沿いの階段状地形"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 212,
+    "type": "LINE_MATCHING",
+    "question": "次の気体と代表的な性質を\n正しく結びなさい",
+    "leftChoices": [
+      "酸素",
+      "窒素",
+      "二酸化炭素"
+    ],
+    "rightChoices": [
+      "燃焼を助ける",
+      "空気中に最も多い",
+      "石灰水を白く濁らせる"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 213,
+    "type": "LINE_MATCHING",
+    "question": "次の水溶液とその主な溶質を\n正しく結びなさい",
+    "leftChoices": [
+      "食塩水",
+      "砂糖水",
+      "炭酸水"
+    ],
+    "rightChoices": [
+      "食塩",
+      "砂糖",
+      "二酸化炭素"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 214,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と主な利用方法を\n正しく結びなさい",
+    "leftChoices": [
+      "食塩",
+      "ミョウバン",
+      "重曹"
+    ],
+    "rightChoices": [
+      "料理の塩味付け",
+      "ナスの色止め",
+      "ふくらし粉の成分"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 215,
+    "type": "LINE_MATCHING",
+    "question": "次の実験器具と主な用途を\n正しく結びなさい",
+    "leftChoices": [
+      "メスシリンダー",
+      "蒸発皿",
+      "ろうと",
+      "試験管"
+    ],
+    "rightChoices": [
+      "液体の体積測定",
+      "液体を蒸発させる",
+      "ろ過を行う",
+      "少量の物質を反応させる"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 216,
+    "type": "LINE_MATCHING",
+    "question": "次の水溶液と青色リトマス紙の\n変化などを正しく結びなさい",
+    "leftChoices": [
+      "塩酸",
+      "食塩水",
+      "石灰水"
+    ],
+    "rightChoices": [
+      "酸性で赤色に変化",
+      "中性で変化なし",
+      "アルカリ性で変化なし"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 217,
+    "type": "LINE_MATCHING",
+    "question": "次の燃焼に関係するものと\nその役割を正しく結びなさい",
+    "leftChoices": [
+      "ろう",
+      "酸素",
+      "点火の熱"
+    ],
+    "rightChoices": [
+      "燃料になる",
+      "燃焼を助ける",
+      "燃焼を開始させる"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 218,
+    "type": "LINE_MATCHING",
+    "question": "次の水の状態と代表的な例を\n正しく結びなさい",
+    "leftChoices": [
+      "固体",
+      "液体",
+      "気体"
+    ],
+    "rightChoices": [
+      "氷",
+      "雨粒",
+      "水蒸気"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 219,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と代表的な色を\n正しく結びなさい",
+    "leftChoices": [
+      "炭",
+      "硫黄",
+      "銅",
+      "食塩"
+    ],
+    "rightChoices": [
+      "黒色",
+      "黄色",
+      "赤褐色",
+      "白色"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 220,
+    "type": "LINE_MATCHING",
+    "question": "次の水溶液と代表的なにおいを\n正しく結びなさい",
+    "leftChoices": [
+      "アンモニア水",
+      "食酢",
+      "食塩水"
+    ],
+    "rightChoices": [
+      "鼻を刺激するにおい",
+      "酸っぱいにおい",
+      "ほぼ無臭"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 221,
+    "type": "LINE_MATCHING",
+    "question": "次の物質の変化と生じるものを\n正しく結びなさい",
+    "leftChoices": [
+      "鉄がさびる",
+      "水が凍る",
+      "木炭が完全燃焼する"
+    ],
+    "rightChoices": [
+      "鉄さび",
+      "氷",
+      "二酸化炭素"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 222,
+    "type": "LINE_MATCHING",
+    "question": "次の電気回路に関する量と\nその測定器を正しく結びなさい",
+    "leftChoices": [
+      "電流",
+      "電圧",
+      "電気抵抗"
+    ],
+    "rightChoices": [
+      "電流計",
+      "電圧計",
+      "抵抗計"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 223,
+    "type": "LINE_MATCHING",
+    "question": "次の電圧と電流の組み合わせを\n電気抵抗の値と正しく結びなさい",
+    "leftChoices": [
+      "6V・2A",
+      "8V・2A",
+      "10V・2A",
+      "12V・2A"
+    ],
+    "rightChoices": [
+      "3Ω",
+      "4Ω",
+      "5Ω",
+      "6Ω"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 224,
+    "type": "LINE_MATCHING",
+    "question": "次の電圧と電流の組み合わせを\n電力の値と正しく結びなさい",
+    "leftChoices": [
+      "3V・2A",
+      "5V・2A",
+      "6V・3A",
+      "10V・4A"
+    ],
+    "rightChoices": [
+      "6W",
+      "10W",
+      "18W",
+      "40W"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 225,
+    "type": "LINE_MATCHING",
+    "question": "次の物理量と求め方を\n正しく結びなさい",
+    "leftChoices": [
+      "速さ",
+      "仕事",
+      "仕事率",
+      "電力量"
+    ],
+    "rightChoices": [
+      "距離÷時間",
+      "力×移動距離",
+      "仕事÷時間",
+      "電力×時間"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 226,
+    "type": "LINE_MATCHING",
+    "question": "次の運動とその特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "等速直線運動",
+      "自由落下",
+      "単振り子の運動"
+    ],
+    "rightChoices": [
+      "一定の速さで直進",
+      "重力だけで落下",
+      "支点の下で往復運動"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 227,
+    "type": "LINE_MATCHING",
+    "question": "次のエネルギー変換と\n代表的な装置を正しく結びなさい",
+    "leftChoices": [
+      "電気→運動",
+      "運動→電気",
+      "光→電気",
+      "電気→熱"
+    ],
+    "rightChoices": [
+      "モーター",
+      "発電機",
+      "太陽電池",
+      "電熱線"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 228,
+    "type": "LINE_MATCHING",
+    "question": "次の力学に関する法則と\nその内容を正しく結びなさい",
+    "leftChoices": [
+      "慣性の法則",
+      "作用反作用の法則",
+      "フックの法則"
+    ],
+    "rightChoices": [
+      "運動状態を保つ",
+      "互いに逆向きの力",
+      "ばねの伸びと力が比例"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 229,
+    "type": "LINE_MATCHING",
+    "question": "次の光学に関する用語と\nその意味を正しく結びなさい",
+    "leftChoices": [
+      "入射角",
+      "反射角",
+      "屈折角",
+      "焦点距離"
+    ],
+    "rightChoices": [
+      "入射光と法線の角",
+      "反射光と法線の角",
+      "屈折光と法線の角",
+      "レンズと焦点の距離"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 230,
+    "type": "LINE_MATCHING",
+    "question": "次の力の大きさと面積から\n圧力の値を求めて結びなさい",
+    "leftChoices": [
+      "10N・2m²",
+      "30N・3m²",
+      "60N・4m²",
+      "80N・2m²"
+    ],
+    "rightChoices": [
+      "5Pa",
+      "10Pa",
+      "15Pa",
+      "40Pa"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 231,
+    "type": "LINE_MATCHING",
+    "question": "次の質量と体積の組み合わせを\n密度の値と正しく結びなさい",
+    "leftChoices": [
+      "10g・10cm³",
+      "30g・10cm³",
+      "40g・8cm³",
+      "80g・10cm³"
+    ],
+    "rightChoices": [
+      "1g/cm³",
+      "3g/cm³",
+      "5g/cm³",
+      "8g/cm³"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 232,
+    "type": "LINE_MATCHING",
+    "question": "次の元素と元素記号を\n正しく結びなさい",
+    "leftChoices": [
+      "カルシウム",
+      "カリウム",
+      "塩素",
+      "アルミニウム",
+      "ナトリウム"
+    ],
+    "rightChoices": [
+      "Ca",
+      "K",
+      "Cl",
+      "Al",
+      "Na"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 233,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と分子を構成する\n原子の総数を正しく結びなさい",
+    "leftChoices": [
+      "酸素",
+      "水",
+      "アンモニア",
+      "メタン"
+    ],
+    "rightChoices": [
+      "2個",
+      "3個",
+      "4個",
+      "5個"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 234,
+    "type": "LINE_MATCHING",
+    "question": "次の物質の分離方法と\n利用する性質を正しく結びなさい",
+    "leftChoices": [
+      "蒸留",
+      "ろ過",
+      "再結晶",
+      "磁石による分離"
+    ],
+    "rightChoices": [
+      "沸点の違い",
+      "粒子の通過の可否",
+      "溶解度の温度変化",
+      "磁石につく性質"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 235,
+    "type": "LINE_MATCHING",
+    "question": "次の気体と適した確認方法を\n正しく結びなさい",
+    "leftChoices": [
+      "水素",
+      "酸素",
+      "二酸化炭素",
+      "アンモニア"
+    ],
+    "rightChoices": [
+      "点火すると音を立てる",
+      "線香が激しく燃える",
+      "石灰水が白く濁る",
+      "赤リトマス紙が青に"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 236,
+    "type": "LINE_MATCHING",
+    "question": "次のイオンとイオン式を\n正しく結びなさい",
+    "leftChoices": [
+      "ナトリウムイオン",
+      "銀イオン",
+      "カルシウムイオン",
+      "亜鉛イオン"
+    ],
+    "rightChoices": [
+      "Na⁺",
+      "Ag⁺",
+      "Ca²⁺",
+      "Zn²⁺"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 237,
+    "type": "LINE_MATCHING",
+    "question": "次の化学反応に関する用語と\nその意味を正しく結びなさい",
+    "leftChoices": [
+      "酸化",
+      "還元",
+      "発熱反応",
+      "吸熱反応"
+    ],
+    "rightChoices": [
+      "酸素と結びつく",
+      "酸素を失う",
+      "熱を放出する",
+      "熱を吸収する"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 238,
+    "type": "LINE_MATCHING",
+    "question": "次の水溶液とその溶質の化学式を\n正しく結びなさい",
+    "leftChoices": [
+      "塩酸",
+      "石灰水",
+      "硫酸",
+      "水酸化Na水溶液"
+    ],
+    "rightChoices": [
+      "HCl",
+      "Ca(OH)2",
+      "H2SO4",
+      "NaOH"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 239,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と完全に分解したときの\n生成物を正しく結びなさい",
+    "leftChoices": [
+      "酸化銀",
+      "水",
+      "炭酸水素ナトリウム"
+    ],
+    "rightChoices": [
+      "銀と酸素",
+      "水素と酸素",
+      "炭酸Na・水・CO₂"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 240,
+    "type": "LINE_MATCHING",
+    "question": "次の溶質と溶液の質量から\n質量パーセント濃度を求めなさい",
+    "leftChoices": [
+      "5g・100g",
+      "20g・200g",
+      "30g・150g",
+      "60g・200g"
+    ],
+    "rightChoices": [
+      "5%",
+      "10%",
+      "20%",
+      "30%"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 241,
+    "type": "LINE_MATCHING",
+    "question": "次の中和反応の組み合わせと\n生じる塩を正しく結びなさい",
+    "leftChoices": [
+      "HClとNaOH",
+      "HClとKOH",
+      "H₂SO₄とNaOH"
+    ],
+    "rightChoices": [
+      "NaCl",
+      "KCl",
+      "Na₂SO₄"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 242,
+    "type": "LINE_MATCHING",
+    "question": "次の火成岩と代表的な色合いを\n正しく結びなさい",
+    "leftChoices": [
+      "花崗岩",
+      "閃緑岩",
+      "斑れい岩"
+    ],
+    "rightChoices": [
+      "白っぽい",
+      "灰色がかった色",
+      "黒っぽい"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 243,
+    "type": "LINE_MATCHING",
+    "question": "次の示相化石と当時の環境を\n正しく結びなさい",
+    "leftChoices": [
+      "サンゴ",
+      "シジミ",
+      "ブナ"
+    ],
+    "rightChoices": [
+      "暖かく浅い海",
+      "河口などの汽水域",
+      "冷涼な陸地"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 244,
+    "type": "LINE_MATCHING",
+    "question": "次の火山と代表的な火山の形を\n正しく結びなさい",
+    "leftChoices": [
+      "富士山",
+      "昭和新山",
+      "マウナロア"
+    ],
+    "rightChoices": [
+      "円すい形",
+      "ドーム状",
+      "なだらかな盾状"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 245,
+    "type": "LINE_MATCHING",
+    "question": "次の気象に関する用語と\nその意味を正しく結びなさい",
+    "leftChoices": [
+      "湿度",
+      "気圧",
+      "露点",
+      "飽和水蒸気量"
+    ],
+    "rightChoices": [
+      "水蒸気量の割合",
+      "大気による圧力",
+      "凝結が始まる温度",
+      "含める水蒸気の限界量"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 246,
+    "type": "LINE_MATCHING",
+    "question": "次の気象現象と主な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "高気圧",
+      "低気圧",
+      "台風"
+    ],
+    "rightChoices": [
+      "下降気流が生じやすい",
+      "上昇気流が生じやすい",
+      "発達した熱帯低気圧"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 247,
+    "type": "LINE_MATCHING",
+    "question": "次の季節と日本付近の\n代表的な気圧配置などを結びなさい",
+    "leftChoices": [
+      "春",
+      "梅雨",
+      "夏",
+      "冬"
+    ],
+    "rightChoices": [
+      "移動性高気圧",
+      "停滞前線",
+      "太平洋高気圧",
+      "西高東低"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 248,
+    "type": "LINE_MATCHING",
+    "question": "次の惑星と代表的な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "水星",
+      "金星",
+      "木星",
+      "天王星"
+    ],
+    "rightChoices": [
+      "太陽に最も近い",
+      "表面温度が最も高い",
+      "大赤斑がある",
+      "自転軸が大きく傾く"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 249,
+    "type": "LINE_MATCHING",
+    "question": "次の天体現象とその説明を\n正しく結びなさい",
+    "leftChoices": [
+      "日食",
+      "月食",
+      "流星"
+    ],
+    "rightChoices": [
+      "月が太陽を隠す",
+      "月が地球の影に入る",
+      "微粒子が大気中で発光"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 250,
+    "type": "LINE_MATCHING",
+    "question": "次の天体の分類と代表例を\n正しく結びなさい",
+    "leftChoices": [
+      "恒星",
+      "惑星",
+      "衛星",
+      "準惑星"
+    ],
+    "rightChoices": [
+      "シリウス",
+      "海王星",
+      "ガニメデ",
+      "冥王星"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 251,
+    "type": "LINE_MATCHING",
+    "question": "次の地質に関する用語と\nその説明を正しく結びなさい",
+    "leftChoices": [
+      "地層",
+      "断層",
+      "褶曲",
+      "不整合"
+    ],
+    "rightChoices": [
+      "堆積物の層状構造",
+      "地層のずれ",
+      "地層の曲がり",
+      "堆積の中断を示す境界"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 252,
+    "type": "LINE_MATCHING",
+    "question": "次の脊椎動物の分類と\n代表的な動物を正しく結びなさい",
+    "leftChoices": [
+      "魚類",
+      "両生類",
+      "爬虫類",
+      "鳥類",
+      "哺乳類"
+    ],
+    "rightChoices": [
+      "サメ",
+      "イモリ",
+      "ヤモリ",
+      "ペンギン",
+      "コウモリ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 253,
+    "type": "LINE_MATCHING",
+    "question": "次の植物の組織と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "道管",
+      "師管",
+      "気孔",
+      "根毛"
+    ],
+    "rightChoices": [
+      "水や無機養分の輸送",
+      "有機養分の輸送",
+      "気体の出入り",
+      "水の吸収面積を増やす"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 254,
+    "type": "LINE_MATCHING",
+    "question": "次の血管とその特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "動脈",
+      "静脈",
+      "毛細血管"
+    ],
+    "rightChoices": [
+      "心臓から血液を運ぶ",
+      "心臓へ血液を戻す",
+      "組織との物質交換"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 255,
+    "type": "LINE_MATCHING",
+    "question": "次の心臓の部屋と\n直接つながる血管を結びなさい",
+    "leftChoices": [
+      "右心房",
+      "右心室",
+      "左心房",
+      "左心室"
+    ],
+    "rightChoices": [
+      "大静脈",
+      "肺動脈",
+      "肺静脈",
+      "大動脈"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 256,
+    "type": "LINE_MATCHING",
+    "question": "次の神経系の構造と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "感覚神経",
+      "運動神経",
+      "脳"
+    ],
+    "rightChoices": [
+      "刺激の情報を伝える",
+      "筋肉へ命令を伝える",
+      "情報を統合して判断"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 257,
+    "type": "LINE_MATCHING",
+    "question": "次の感覚器官と刺激を受け取る\n代表的な部分を結びなさい",
+    "leftChoices": [
+      "目",
+      "耳",
+      "鼻",
+      "舌"
+    ],
+    "rightChoices": [
+      "網膜",
+      "うずまき管",
+      "嗅細胞",
+      "味蕾"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 258,
+    "type": "LINE_MATCHING",
+    "question": "次の生物の生活に関する用語と\nその意味を正しく結びなさい",
+    "leftChoices": [
+      "光合成",
+      "呼吸",
+      "蒸散"
+    ],
+    "rightChoices": [
+      "光で有機物を合成",
+      "有機物からエネルギー",
+      "水を水蒸気として放出"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 259,
+    "type": "LINE_MATCHING",
+    "question": "次の生物の生殖に関する用語と\nその意味を正しく結びなさい",
+    "leftChoices": [
+      "受粉",
+      "受精",
+      "発生",
+      "発芽"
+    ],
+    "rightChoices": [
+      "花粉が柱頭につく",
+      "精細胞と卵細胞の融合",
+      "受精卵から体ができる",
+      "種子から芽が出る"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 260,
+    "type": "LINE_MATCHING",
+    "question": "次の生態系の構成者と\n代表的な生物を正しく結びなさい",
+    "leftChoices": [
+      "生産者",
+      "一次消費者",
+      "二次消費者",
+      "分解者"
+    ],
+    "rightChoices": [
+      "イネ",
+      "イナゴ",
+      "カエル",
+      "カビ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 261,
+    "type": "LINE_MATCHING",
+    "question": "次の生物の進化に関する用語と\nその説明を正しく結びなさい",
+    "leftChoices": [
+      "相同器官",
+      "相似器官",
+      "自然選択"
+    ],
+    "rightChoices": [
+      "共通の祖先に由来",
+      "異なる起源で似た働き",
+      "有利な形質が残りやすい"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 262,
+    "type": "LINE_MATCHING",
+    "question": "次の物理量とその関係式を\n正しく結びなさい",
+    "leftChoices": [
+      "重力の位置エネルギー",
+      "弾性エネルギー",
+      "運動エネルギー"
+    ],
+    "rightChoices": [
+      "mgh",
+      "kx²/2",
+      "mv²/2"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 263,
+    "type": "LINE_MATCHING",
+    "question": "次の運動と周期を表す式を\n正しく結びなさい",
+    "leftChoices": [
+      "等速円運動",
+      "ばね振り子",
+      "単振り子"
+    ],
+    "rightChoices": [
+      "2πr/v",
+      "2π√(m/k)",
+      "2π√(l/g)"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 264,
+    "type": "LINE_MATCHING",
+    "question": "次の熱力学的変化と\n一定に保たれる量を結びなさい",
+    "leftChoices": [
+      "等温変化",
+      "定圧変化",
+      "定積変化",
+      "断熱変化"
+    ],
+    "rightChoices": [
+      "温度",
+      "圧力",
+      "体積",
+      "熱の出入りが0"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 265,
+    "type": "LINE_MATCHING",
+    "question": "次の電磁波と代表的な利用例を\n正しく結びなさい",
+    "leftChoices": [
+      "赤外線",
+      "紫外線",
+      "X線",
+      "マイクロ波"
+    ],
+    "rightChoices": [
+      "サーモグラフィー",
+      "蛍光による鑑定",
+      "骨の透過撮影",
+      "電子レンジ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 266,
+    "type": "LINE_MATCHING",
+    "question": "次の物理現象と関係する法則を\n正しく結びなさい",
+    "leftChoices": [
+      "静電気力",
+      "電流による発熱",
+      "誘導起電力",
+      "誘導電流の向き"
+    ],
+    "rightChoices": [
+      "クーロンの法則",
+      "ジュールの法則",
+      "ファラデーの法則",
+      "レンツの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 267,
+    "type": "LINE_MATCHING",
+    "question": "次の電気回路の素子と\n代表的な性質を正しく結びなさい",
+    "leftChoices": [
+      "抵抗器",
+      "コンデンサー",
+      "コイル",
+      "ダイオード"
+    ],
+    "rightChoices": [
+      "電気エネルギーを消費",
+      "電荷を蓄える",
+      "電流の変化を妨げる",
+      "電流を整流する"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 268,
+    "type": "LINE_MATCHING",
+    "question": "次の光や粒子に関する式と\n表している量を正しく結びなさい",
+    "leftChoices": [
+      "hν",
+      "h/p",
+      "mc²",
+      "c/ν"
+    ],
+    "rightChoices": [
+      "光子のエネルギー",
+      "ドブロイ波長",
+      "静止エネルギー",
+      "真空中の光の波長"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 269,
+    "type": "LINE_MATCHING",
+    "question": "次の波に関する物理量と\nそのSI単位を正しく結びなさい",
+    "leftChoices": [
+      "波長",
+      "周期",
+      "振動数",
+      "波の速さ"
+    ],
+    "rightChoices": [
+      "m",
+      "s",
+      "Hz",
+      "m/s"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 270,
+    "type": "LINE_MATCHING",
+    "question": "次の核反応とその説明を\n正しく結びなさい",
+    "leftChoices": [
+      "核分裂",
+      "核融合",
+      "α崩壊",
+      "β⁻崩壊"
+    ],
+    "rightChoices": [
+      "重い原子核が分裂",
+      "軽い原子核が結合",
+      "ヘリウム原子核を放出",
+      "中性子が陽子に変化"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 271,
+    "type": "LINE_MATCHING",
+    "question": "次の物理学者と代表的な業績を\n正しく結びなさい",
+    "leftChoices": [
+      "ガリレオ",
+      "ニュートン",
+      "アインシュタイン",
+      "ボーア"
+    ],
+    "rightChoices": [
+      "落体の法則",
+      "万有引力の法則",
+      "特殊相対性理論",
+      "水素原子の量子模型"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 272,
+    "type": "LINE_MATCHING",
+    "question": "次の細胞小器官と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "リボソーム",
+      "ゴルジ体",
+      "ミトコンドリア",
+      "リソソーム"
+    ],
+    "rightChoices": [
+      "タンパク質合成",
+      "物質の修飾と仕分け",
+      "好気呼吸",
+      "細胞内消化"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 273,
+    "type": "LINE_MATCHING",
+    "question": "次の細胞分裂の時期と\n代表的な現象を正しく結びなさい",
+    "leftChoices": [
+      "前期",
+      "中期",
+      "後期",
+      "終期"
+    ],
+    "rightChoices": [
+      "染色体が凝縮",
+      "染色体が赤道面に整列",
+      "染色分体が分離",
+      "核膜が再形成"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 274,
+    "type": "LINE_MATCHING",
+    "question": "次のDNAの塩基配列と\n対応する相補鎖を結びなさい",
+    "leftChoices": [
+      "5'-ATG-3'",
+      "5'-GCC-3'",
+      "5'-TTA-3'",
+      "5'-CGT-3'"
+    ],
+    "rightChoices": [
+      "3'-TAC-5'",
+      "3'-CGG-5'",
+      "3'-AAT-5'",
+      "3'-GCA-5'"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 275,
+    "type": "LINE_MATCHING",
+    "question": "次のRNAの種類と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "mRNA",
+      "tRNA",
+      "rRNA"
+    ],
+    "rightChoices": [
+      "遺伝情報を伝える",
+      "アミノ酸を運ぶ",
+      "リボソームを構成"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 276,
+    "type": "LINE_MATCHING",
+    "question": "次の胚葉などの構造と\n主に形成される器官を結びなさい",
+    "leftChoices": [
+      "外胚葉",
+      "中胚葉",
+      "内胚葉"
+    ],
+    "rightChoices": [
+      "神経系",
+      "骨格筋",
+      "消化管の上皮"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 277,
+    "type": "LINE_MATCHING",
+    "question": "次の脳の部位と主な働きを\n正しく結びなさい",
+    "leftChoices": [
+      "大脳",
+      "小脳",
+      "延髄",
+      "視床下部"
+    ],
+    "rightChoices": [
+      "思考や記憶",
+      "運動の調節",
+      "呼吸中枢",
+      "体温調節"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 278,
+    "type": "LINE_MATCHING",
+    "question": "次の生物間の関係と代表例を\n正しく結びなさい",
+    "leftChoices": [
+      "相利共生",
+      "寄生",
+      "捕食",
+      "競争"
+    ],
+    "rightChoices": [
+      "マメ科植物と根粒菌",
+      "ヒトと回虫",
+      "ライオンとシマウマ",
+      "光を奪い合う植物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 279,
+    "type": "LINE_MATCHING",
+    "question": "次の窒素循環に関する過程と\nその変化を正しく結びなさい",
+    "leftChoices": [
+      "窒素固定",
+      "硝化",
+      "脱窒"
+    ],
+    "rightChoices": [
+      "窒素からアンモニア",
+      "アンモニアから硝酸",
+      "硝酸から窒素"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 280,
+    "type": "LINE_MATCHING",
+    "question": "次の生物学者と代表的な業績を\n正しく結びなさい",
+    "leftChoices": [
+      "メンデル",
+      "ダーウィン",
+      "パスツール",
+      "モーガン"
+    ],
+    "rightChoices": [
+      "遺伝の法則",
+      "自然選択説",
+      "自然発生説の否定",
+      "遺伝子の染色体上の位置"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 281,
+    "type": "LINE_MATCHING",
+    "question": "次の細胞膜を介した輸送と\nその特徴を正しく結びなさい",
+    "leftChoices": [
+      "単純拡散",
+      "能動輸送",
+      "浸透",
+      "エンドサイトーシス"
+    ],
+    "rightChoices": [
+      "濃度勾配に従う直接移動",
+      "エネルギーを使う輸送",
+      "半透膜を介した水の移動",
+      "小胞による取り込み"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 282,
+    "type": "LINE_MATCHING",
+    "question": "次の物質とモル質量を\n正しく結びなさい",
+    "leftChoices": [
+      "H₂",
+      "O₂",
+      "CO₂",
+      "NH₃",
+      "H₂O"
+    ],
+    "rightChoices": [
+      "2g/mol",
+      "32g/mol",
+      "44g/mol",
+      "17g/mol",
+      "18g/mol"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 283,
+    "type": "LINE_MATCHING",
+    "question": "次の元素と最外殻電子の数を\n正しく結びなさい",
+    "leftChoices": [
+      "Na",
+      "Mg",
+      "Al",
+      "Si",
+      "Cl"
+    ],
+    "rightChoices": [
+      "1個",
+      "2個",
+      "3個",
+      "4個",
+      "7個"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 284,
+    "type": "LINE_MATCHING",
+    "question": "次の物質と指定された元素の\n酸化数を正しく結びなさい",
+    "leftChoices": [
+      "H₂OのO",
+      "H₂O₂のO",
+      "SO₂のS",
+      "H₂SO₄のS",
+      "KMnO₄のMn"
+    ],
+    "rightChoices": [
+      "-2",
+      "-1",
+      "+4",
+      "+6",
+      "+7"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 285,
+    "type": "LINE_MATCHING",
+    "question": "次の水素イオン濃度と\n対応するpHを正しく結びなさい",
+    "leftChoices": [
+      "10⁻²mol/L",
+      "10⁻⁴mol/L",
+      "10⁻⁷mol/L",
+      "10⁻⁹mol/L"
+    ],
+    "rightChoices": [
+      "2",
+      "4",
+      "7",
+      "9"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 286,
+    "type": "LINE_MATCHING",
+    "question": "次の有機化合物と官能基の名称を\n正しく結びなさい",
+    "leftChoices": [
+      "フェノール",
+      "アニリン",
+      "アセトアルデヒド",
+      "酢酸"
+    ],
+    "rightChoices": [
+      "ヒドロキシ基",
+      "アミノ基",
+      "アルデヒド基",
+      "カルボキシ基"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 287,
+    "type": "LINE_MATCHING",
+    "question": "次の金属イオンと水溶液中での\n代表的な色を正しく結びなさい",
+    "leftChoices": [
+      "Cu²⁺",
+      "Fe²⁺",
+      "Fe³⁺",
+      "Co²⁺"
+    ],
+    "rightChoices": [
+      "青色",
+      "淡緑色",
+      "黄褐色",
+      "桃色"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 288,
+    "type": "LINE_MATCHING",
+    "question": "次の沈殿と代表的な色を\n正しく結びなさい",
+    "leftChoices": [
+      "AgCl",
+      "AgI",
+      "Cu(OH)₂",
+      "Fe(OH)₃",
+      "CuS"
+    ],
+    "rightChoices": [
+      "白色",
+      "黄色",
+      "青白色",
+      "赤褐色",
+      "黒色"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 289,
+    "type": "LINE_MATCHING",
+    "question": "次の有機化学反応と\nその代表的な生成物を結びなさい",
+    "leftChoices": [
+      "エチレンの水素付加",
+      "エタノールの脱水",
+      "酢酸とエタノール",
+      "油脂のけん化"
+    ],
+    "rightChoices": [
+      "エタン",
+      "エチレン",
+      "酢酸エチル",
+      "セッケン"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 290,
+    "type": "LINE_MATCHING",
+    "question": "次の電池と代表的な負極材料を\n正しく結びなさい",
+    "leftChoices": [
+      "ダニエル電池",
+      "鉛蓄電池",
+      "リチウムイオン電池"
+    ],
+    "rightChoices": [
+      "亜鉛",
+      "鉛",
+      "黒鉛"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 291,
+    "type": "LINE_MATCHING",
+    "question": "次の化学結合や分子間力と\n代表的な例を正しく結びなさい",
+    "leftChoices": [
+      "イオン結合",
+      "共有結合",
+      "金属結合",
+      "水素結合"
+    ],
+    "rightChoices": [
+      "Na⁺とCl⁻",
+      "H₂分子内の結合",
+      "銅結晶内の結合",
+      "水分子間の結合"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 292,
+    "type": "LINE_MATCHING",
+    "question": "次のプレート境界の種類と\n代表的な地形を正しく結びなさい",
+    "leftChoices": [
+      "発散境界",
+      "沈み込み境界",
+      "すれ違う境界"
+    ],
+    "rightChoices": [
+      "中央海嶺",
+      "海溝",
+      "トランスフォーム断層"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 293,
+    "type": "LINE_MATCHING",
+    "question": "次の地震波とその特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "P波",
+      "S波",
+      "表面波"
+    ],
+    "rightChoices": [
+      "最も速く伝わる",
+      "液体中を伝わらない",
+      "地表付近を伝わる"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 294,
+    "type": "LINE_MATCHING",
+    "question": "次の鉱物とモース硬度を\n正しく結びなさい",
+    "leftChoices": [
+      "滑石",
+      "方解石",
+      "石英",
+      "コランダム",
+      "ダイヤモンド"
+    ],
+    "rightChoices": [
+      "1",
+      "3",
+      "7",
+      "9",
+      "10"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 295,
+    "type": "LINE_MATCHING",
+    "question": "次の変成岩と代表的な原岩を\n正しく結びなさい",
+    "leftChoices": [
+      "結晶質石灰岩",
+      "珪岩",
+      "ホルンフェルス"
+    ],
+    "rightChoices": [
+      "石灰岩",
+      "石英に富む砂岩",
+      "泥岩"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 296,
+    "type": "LINE_MATCHING",
+    "question": "次の地質時代と代表的な出来事を\n正しく結びなさい",
+    "leftChoices": [
+      "カンブリア紀",
+      "デボン紀",
+      "石炭紀",
+      "白亜紀末"
+    ],
+    "rightChoices": [
+      "動物の急速な多様化",
+      "魚類の繁栄",
+      "大規模な森林の発達",
+      "非鳥類型恐竜の絶滅"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 297,
+    "type": "LINE_MATCHING",
+    "question": "次の大気の循環に関する用語と\n代表的な特徴を結びなさい",
+    "leftChoices": [
+      "ハドレー循環",
+      "フェレル循環",
+      "極循環"
+    ],
+    "rightChoices": [
+      "低緯度の循環",
+      "中緯度の循環",
+      "高緯度の循環"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 298,
+    "type": "LINE_MATCHING",
+    "question": "次の海流と主に流れる海域を\n正しく結びなさい",
+    "leftChoices": [
+      "黒潮",
+      "親潮",
+      "メキシコ湾流",
+      "ベンゲラ海流"
+    ],
+    "rightChoices": [
+      "日本の南方",
+      "千島列島付近",
+      "北大西洋西部",
+      "アフリカ南西岸"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 299,
+    "type": "LINE_MATCHING",
+    "question": "次の恒星のスペクトル型と\n代表的な表面の色を結びなさい",
+    "leftChoices": [
+      "O型",
+      "A型",
+      "G型",
+      "M型"
+    ],
+    "rightChoices": [
+      "青色",
+      "白色",
+      "黄色",
+      "赤色"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 300,
+    "type": "LINE_MATCHING",
+    "question": "次の太陽の構造と代表的な特徴を\n正しく結びなさい",
+    "leftChoices": [
+      "中心核",
+      "光球",
+      "彩層",
+      "コロナ"
+    ],
+    "rightChoices": [
+      "核融合が起こる",
+      "黒点が見られる",
+      "赤い薄い大気層",
+      "高温で希薄な外層"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 301,
+    "type": "LINE_MATCHING",
+    "question": "次の宇宙に関する距離の単位と\nその定義を正しく結びなさい",
+    "leftChoices": [
+      "天文単位",
+      "光年",
+      "パーセク"
+    ],
+    "rightChoices": [
+      "地球太陽間の平均距離",
+      "光が1年間に進む距離",
+      "年周視差1秒角の距離"
+    ],
+    "difficulty": "HARD"
   }
 ]

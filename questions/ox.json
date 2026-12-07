@@ -628,5 +628,425 @@
     "question": "関数y=sin xをxについて微分すると、\\wy=-cos xとなる",
     "answer": "X",
     "difficulty": "HARD"
+  },
+  {
+    "id": 91,
+    "type": "OX",
+    "question": "コンピューターを構成する\n物理的な機器のことを\\wハードウェアという",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 92,
+    "type": "OX",
+    "question": "コンピューターを構成する\n物理的な機器のことを\\wソフトウェアという",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 93,
+    "type": "OX",
+    "question": "コンピューターで演算や制御を行う\n中央処理装置の略称は\\wCPUである",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 94,
+    "type": "OX",
+    "question": "コンピューターで演算や制御を行う\n中央処理装置の略称は\\wUSBである",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 95,
+    "type": "OX",
+    "question": "コンピューターの基本的な動作を管理する\n基本ソフトウェアを\\wOSという",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 96,
+    "type": "OX",
+    "question": "コンピューターの基本的な動作を管理する\n基本ソフトウェアを\\wURLという",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 97,
+    "type": "OX",
+    "question": "コンピューターで情報を表す2進数に\n使用される数字は\\w0と1である",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 98,
+    "type": "OX",
+    "question": "コンピューターで情報を表す2進数に\n使用される数字は\\w1と2である",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 99,
+    "type": "OX",
+    "question": "情報量の単位において、\n1バイトは\\w8ビットである",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 100,
+    "type": "OX",
+    "question": "情報量の単位において、\n1バイトは\\w16ビットである",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 101,
+    "type": "OX",
+    "question": "ディスプレイにおける光の三原色は、\n赤・緑・\\w青である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 102,
+    "type": "OX",
+    "question": "ディスプレイにおける光の三原色は、\n赤・緑・\\w黄である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 103,
+    "type": "OX",
+    "question": "デジタル画像を構成する\n一つ一つの小さな点を\\w画素という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 104,
+    "type": "OX",
+    "question": "デジタル画像を構成する\n一つ一つの小さな点を\\w周波数という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 105,
+    "type": "OX",
+    "question": "学校や家庭などの限られた範囲で\n構築されるネットワークを\\wLANという",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 106,
+    "type": "OX",
+    "question": "学校や家庭などの限られた範囲で\n構築されるネットワークを\\wWANという",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 107,
+    "type": "OX",
+    "question": "ネットワーク上で他のコンピューターに\nサービスを提供するコンピューターを\n\\wサーバーという",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 108,
+    "type": "OX",
+    "question": "ネットワーク上で他のコンピューターに\nサービスを提供するコンピューターを\n\\wクライアントという",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 109,
+    "type": "OX",
+    "question": "問題を解決するための計算や処理の手順を\n\\wアルゴリズムという",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 110,
+    "type": "OX",
+    "question": "問題を解決するための計算や処理の手順を\n\\wインターフェースという",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 111,
+    "type": "OX",
+    "question": "フローチャートにおいて、\n条件による分岐を表す図形は\n一般的に\\wひし形である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 112,
+    "type": "OX",
+    "question": "フローチャートにおいて、\n条件による分岐を表す図形は\n一般的に\\w長方形である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 113,
+    "type": "OX",
+    "question": "プログラムの中で数値や文字列などを保存し、\n値を変更できるものを\\w変数という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 114,
+    "type": "OX",
+    "question": "プログラムの中で数値や文字列などを保存し、\n値を変更できるものを\\w定数という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 115,
+    "type": "OX",
+    "question": "データの消失に備えて、\n別の場所にデータの複製を保存することを\n\\wバックアップという",
+    "answer": "O",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 116,
+    "type": "OX",
+    "question": "データの消失に備えて、\n別の場所にデータの複製を保存することを\n\\wフォーマットという",
+    "answer": "X",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 117,
+    "type": "OX",
+    "question": "偽のWebサイトなどに誘導して\nパスワードなどを盗み取る手口を\n\\wフィッシングという",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 118,
+    "type": "OX",
+    "question": "偽のWebサイトなどに誘導して\nパスワードなどを盗み取る手口を\n\\wキャッシングという",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 119,
+    "type": "OX",
+    "question": "日本において、著作権は原則として\n著作物を創作した時点で\n\\w自動的に発生する",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 120,
+    "type": "OX",
+    "question": "日本において、著作権は原則として\n著作物を創作した時点で\n\\w登録しなければ発生しない",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 121,
+    "type": "OX",
+    "question": "2進数の1010を10進数で表すと\\w10になる",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 122,
+    "type": "OX",
+    "question": "2進数の1010を10進数で表すと\\w12になる",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 123,
+    "type": "OX",
+    "question": "16進数において、\n10進数の15を1桁で表すと\\wFになる",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 124,
+    "type": "OX",
+    "question": "16進数において、\n10進数の15を1桁で表すと\\wEになる",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 125,
+    "type": "OX",
+    "question": "8ビットの情報で表現できる\n異なるビット列の数は\\w256通りである",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 126,
+    "type": "OX",
+    "question": "8ビットの情報で表現できる\n異なるビット列の数は\\w128通りである",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 127,
+    "type": "OX",
+    "question": "音声のデジタル化において、\n一定の時間間隔で音の波形の値を\n取り出すことを\\w標本化という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 128,
+    "type": "OX",
+    "question": "音声のデジタル化において、\n一定の時間間隔で音の波形の値を\n取り出すことを\\w量子化という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 129,
+    "type": "OX",
+    "question": "データ圧縮において、\n圧縮前のデータを完全に復元できる方式を\n\\w可逆圧縮という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 130,
+    "type": "OX",
+    "question": "データ圧縮において、\n圧縮前のデータを完全に復元できる方式を\n\\w非可逆圧縮という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 131,
+    "type": "OX",
+    "question": "2入力の論理演算において、\n両方の入力が1の場合に限り\n出力が1になる演算は\\wANDである",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 132,
+    "type": "OX",
+    "question": "2入力の論理演算において、\n両方の入力が1の場合に限り\n出力が1になる演算は\\wORである",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 133,
+    "type": "OX",
+    "question": "2入力の論理演算において、\n入力の値が異なる場合に限り\n出力が1になる演算は\\wXORである",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 134,
+    "type": "OX",
+    "question": "2入力の論理演算において、\n入力の値が異なる場合に限り\n出力が1になる演算は\\wANDである",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 135,
+    "type": "OX",
+    "question": "インターネットにおいて、\nドメイン名とIPアドレスの\n対応付けなどを行う仕組みを\\wDNSという",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 136,
+    "type": "OX",
+    "question": "インターネットにおいて、\nドメイン名とIPアドレスの\n対応付けなどを行う仕組みを\\wSMTPという",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 137,
+    "type": "OX",
+    "question": "IPv4におけるIPアドレスの長さは\n\\w32ビットである",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 138,
+    "type": "OX",
+    "question": "IPv4におけるIPアドレスの長さは\n\\w128ビットである",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 139,
+    "type": "OX",
+    "question": "暗号化と復号に同じ鍵を使用する暗号方式を\n\\w共通鍵暗号方式という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 140,
+    "type": "OX",
+    "question": "暗号化と復号に同じ鍵を使用する暗号方式を\n\\w公開鍵暗号方式という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 141,
+    "type": "OX",
+    "question": "整列済みのデータに対し、\n探索範囲を半分ずつ絞り込んで\n目的の値を探す方法を\\w二分探索という",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 142,
+    "type": "OX",
+    "question": "整列済みのデータに対し、\n探索範囲を半分ずつ絞り込んで\n目的の値を探す方法を\\w線形探索という",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 143,
+    "type": "OX",
+    "question": "隣り合うデータを比較し、\n必要に応じて交換する操作を繰り返す\n整列方法を\\wバブルソートという",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 144,
+    "type": "OX",
+    "question": "隣り合うデータを比較し、\n必要に応じて交換する操作を繰り返す\n整列方法を\\w選択ソートという",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 145,
+    "type": "OX",
+    "question": "データ分析において、\n相関係数が取り得る値の範囲は\n\\w-1以上1以下である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 146,
+    "type": "OX",
+    "question": "データ分析において、\n相関係数が取り得る値の範囲は\n\\w0以上1以下である",
+    "answer": "X",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 147,
+    "type": "OX",
+    "question": "関係データベースにおいて、\n各レコードを一意に識別するために\n設定するキーを\\w主キーという",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 148,
+    "type": "OX",
+    "question": "関係データベースにおいて、\n各レコードを一意に識別するために\n設定するキーを\\w外部キーという",
+    "answer": "X",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 149,
+    "type": "OX",
+    "question": "機械学習において、\n正解ラベルの付いたデータを用いて\n学習する方法を\\w教師あり学習という",
+    "answer": "O",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 150,
+    "type": "OX",
+    "question": "機械学習において、\n正解ラベルの付いたデータを用いて\n学習する方法を\\w教師なし学習という",
+    "answer": "X",
+    "difficulty": "HARD"
   }
 ]

@@ -1696,5 +1696,1115 @@
       "7"
     ],
     "difficulty": "NORMAL"
+  },
+  {
+    "id": 91,
+    "type": "LINE_MATCHING",
+    "question": "次の記号とキーボードで入力される文字の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "アットマーク",
+      "スラッシュ",
+      "ハイフン",
+      "アンダーバー"
+    ],
+    "rightChoices": [
+      "@",
+      "/",
+      "-",
+      "_"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 92,
+    "type": "LINE_MATCHING",
+    "question": "次のコンピューターの装置と主な働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "入力装置",
+      "出力装置",
+      "記憶装置",
+      "演算装置",
+      "制御装置"
+    ],
+    "rightChoices": [
+      "情報を取り込む",
+      "処理結果を伝える",
+      "情報を保存する",
+      "計算や判断を行う",
+      "各装置に指示を出す"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 93,
+    "type": "LINE_MATCHING",
+    "question": "次のコンピューターの部品と主な役割の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "CPU",
+      "RAM",
+      "SSD",
+      "GPU"
+    ],
+    "rightChoices": [
+      "命令の実行",
+      "作業データの一時記憶",
+      "データの長期保存",
+      "画像処理の高速化"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 94,
+    "type": "LINE_MATCHING",
+    "question": "次のソフトウェアとその分類の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "Windows",
+      "Excel",
+      "PowerPoint",
+      "Chrome"
+    ],
+    "rightChoices": [
+      "OS",
+      "表計算ソフト",
+      "プレゼンソフト",
+      "Webブラウザー"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 95,
+    "type": "LINE_MATCHING",
+    "question": "次のファイルの拡張子と主なデータの種類の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      ".txt",
+      ".jpg",
+      ".mp3",
+      ".mp4",
+      ".zip"
+    ],
+    "rightChoices": [
+      "テキスト",
+      "画像",
+      "音声",
+      "動画",
+      "圧縮ファイル"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 96,
+    "type": "LINE_MATCHING",
+    "question": "次の記憶媒体と主な記録方式の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "HDD",
+      "DVD",
+      "USBメモリー"
+    ],
+    "rightChoices": [
+      "磁気記録",
+      "光学記録",
+      "半導体記録"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 97,
+    "type": "LINE_MATCHING",
+    "question": "次の情報通信機器と主な役割の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "ルーター",
+      "ハブ",
+      "モデム"
+    ],
+    "rightChoices": [
+      "ネットワーク間の中継",
+      "LAN内の機器を接続",
+      "通信信号の変換"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 98,
+    "type": "LINE_MATCHING",
+    "question": "次の通信に関する用語とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "LAN",
+      "WAN",
+      "Wi-Fi",
+      "Bluetooth"
+    ],
+    "rightChoices": [
+      "限られた範囲の通信網",
+      "広域の通信網",
+      "無線LANの規格",
+      "近距離無線通信規格"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 99,
+    "type": "LINE_MATCHING",
+    "question": "次のネットワーク用語とその意味の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "サーバー",
+      "クライアント",
+      "IPアドレス",
+      "URL"
+    ],
+    "rightChoices": [
+      "サービスを提供する側",
+      "サービスを利用する側",
+      "通信機器の論理的住所",
+      "Web資源の所在"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 100,
+    "type": "LINE_MATCHING",
+    "question": "次の情報セキュリティ用語とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "暗号化",
+      "認証",
+      "バックアップ",
+      "アクセス制御"
+    ],
+    "rightChoices": [
+      "情報を読めなく変換",
+      "利用者の確認",
+      "予備データの保存",
+      "利用権限の制限"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 101,
+    "type": "LINE_MATCHING",
+    "question": "次のサイバー犯罪などの手口とその特徴の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "フィッシング",
+      "ランサムウェア",
+      "スパイウェア"
+    ],
+    "rightChoices": [
+      "偽サイトで情報を盗む",
+      "データを人質にする",
+      "利用者の情報を収集"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 102,
+    "type": "LINE_MATCHING",
+    "question": "次の認証方法と本人確認に使う情報の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "パスワード認証",
+      "指紋認証",
+      "顔認証",
+      "静脈認証"
+    ],
+    "rightChoices": [
+      "秘密の文字列",
+      "指の模様",
+      "顔の特徴",
+      "血管の模様"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 103,
+    "type": "LINE_MATCHING",
+    "question": "次の知的財産権と主に保護する対象の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "著作権",
+      "特許権",
+      "商標権",
+      "意匠権"
+    ],
+    "rightChoices": [
+      "創作的な表現",
+      "技術的な発明",
+      "商品などの目印",
+      "物品などのデザイン"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 104,
+    "type": "LINE_MATCHING",
+    "question": "次の情報通信のサービスと主な用途の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "電子メール",
+      "ビデオ通話",
+      "検索エンジン",
+      "クラウドストレージ"
+    ],
+    "rightChoices": [
+      "電子的な手紙の送受信",
+      "映像付きの会話",
+      "Web情報の検索",
+      "オンラインでの保存"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 105,
+    "type": "LINE_MATCHING",
+    "question": "次の2進数と等しい10進数の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "10",
+      "11",
+      "100",
+      "101",
+      "111"
+    ],
+    "rightChoices": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 106,
+    "type": "LINE_MATCHING",
+    "question": "次の情報量とビットで表した値の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "1バイト",
+      "2バイト",
+      "4バイト",
+      "8バイト"
+    ],
+    "rightChoices": [
+      "8ビット",
+      "16ビット",
+      "32ビット",
+      "64ビット"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 107,
+    "type": "LINE_MATCHING",
+    "question": "次の情報量の単位とその大きさの\n正しい組み合わせを選びなさい（1000倍換算）",
+    "leftChoices": [
+      "1KB",
+      "1MB",
+      "1GB",
+      "1TB"
+    ],
+    "rightChoices": [
+      "1000B",
+      "1000KB",
+      "1000MB",
+      "1000GB"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 108,
+    "type": "LINE_MATCHING",
+    "question": "次の画像に関する用語とその意味の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "画素",
+      "解像度",
+      "階調"
+    ],
+    "rightChoices": [
+      "画像を構成する点",
+      "画像の細かさの指標",
+      "明暗などの段階"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 109,
+    "type": "LINE_MATCHING",
+    "question": "次のRGBの記号と対応する光の色の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "R",
+      "G",
+      "B"
+    ],
+    "rightChoices": [
+      "赤",
+      "緑",
+      "青"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 110,
+    "type": "LINE_MATCHING",
+    "question": "次の光の混合と得られる色の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "赤+緑",
+      "緑+青",
+      "赤+青",
+      "赤+緑+青"
+    ],
+    "rightChoices": [
+      "黄",
+      "シアン",
+      "マゼンタ",
+      "白"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 111,
+    "type": "LINE_MATCHING",
+    "question": "次のフローチャートの図形と一般的な意味の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "端子形",
+      "長方形",
+      "ひし形",
+      "矢印",
+      "平行四辺形"
+    ],
+    "rightChoices": [
+      "開始・終了",
+      "処理",
+      "判断",
+      "処理の流れ",
+      "入出力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 112,
+    "type": "LINE_MATCHING",
+    "question": "次のプログラミング用語とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "変数",
+      "定数",
+      "条件式",
+      "関数"
+    ],
+    "rightChoices": [
+      "値を保持する入れ物",
+      "変化しない値",
+      "真偽を判定する式",
+      "まとめられた処理"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 113,
+    "type": "LINE_MATCHING",
+    "question": "次の比較演算子と一般的な意味の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "==",
+      "!=",
+      ">",
+      "<=",
+      ">="
+    ],
+    "rightChoices": [
+      "等しい",
+      "等しくない",
+      "より大きい",
+      "以下",
+      "以上"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 114,
+    "type": "LINE_MATCHING",
+    "question": "次の論理演算とその条件の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "AND",
+      "OR",
+      "NOT"
+    ],
+    "rightChoices": [
+      "両方が真なら真",
+      "少なくとも一方が真",
+      "真偽を反転する"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 115,
+    "type": "LINE_MATCHING",
+    "question": "次のセンサーとその活用例の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "湿度センサー",
+      "加速度センサー",
+      "温度センサー",
+      "照度センサー"
+    ],
+    "rightChoices": [
+      "自動加湿器",
+      "歩数計",
+      "電子体温計",
+      "自動調光装置"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 116,
+    "type": "LINE_MATCHING",
+    "question": "次の計測・制御システムの構成要素と働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "センサー",
+      "制御装置",
+      "アクチュエーター"
+    ],
+    "rightChoices": [
+      "状態を計測する",
+      "動作を判断する",
+      "指示に従い動作する"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 117,
+    "type": "LINE_MATCHING",
+    "question": "次の表計算ソフトの用語とその意味の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "セル",
+      "行",
+      "列",
+      "シート"
+    ],
+    "rightChoices": [
+      "一つの入力枠",
+      "横方向の並び",
+      "縦方向の並び",
+      "表を構成する作業面"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 118,
+    "type": "LINE_MATCHING",
+    "question": "次の表計算ソフトの関数とその働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "SUM",
+      "AVERAGE",
+      "MAX",
+      "MIN",
+      "COUNT"
+    ],
+    "rightChoices": [
+      "合計",
+      "平均",
+      "最大値",
+      "最小値",
+      "数値の個数"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 119,
+    "type": "LINE_MATCHING",
+    "question": "次のHTMLタグと主な役割の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "<p>",
+      "<img>",
+      "<a>",
+      "<h1>",
+      "<br>"
+    ],
+    "rightChoices": [
+      "段落",
+      "画像",
+      "リンク",
+      "最上位の見出し",
+      "改行"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 120,
+    "type": "LINE_MATCHING",
+    "question": "次の情報技術の略称とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "AI",
+      "IoT",
+      "ICT",
+      "GPS"
+    ],
+    "rightChoices": [
+      "人工知能",
+      "モノのインターネット",
+      "情報通信技術",
+      "衛星測位システム"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 121,
+    "type": "LINE_MATCHING",
+    "question": "次の情報の利用に関する用語とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "デジタルデバイド",
+      "アクセシビリティ",
+      "ユーザビリティ"
+    ],
+    "rightChoices": [
+      "情報技術の利用格差",
+      "利用のしやすさへの配慮",
+      "使いやすさ"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 122,
+    "type": "LINE_MATCHING",
+    "question": "次の2進数と等しい10進数の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "1010",
+      "1100",
+      "1111",
+      "10000",
+      "10101"
+    ],
+    "rightChoices": [
+      "10",
+      "12",
+      "15",
+      "16",
+      "21"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 123,
+    "type": "LINE_MATCHING",
+    "question": "次の16進数と等しい10進数の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "A",
+      "F",
+      "10",
+      "1F",
+      "FF"
+    ],
+    "rightChoices": [
+      "10",
+      "15",
+      "16",
+      "31",
+      "255"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 124,
+    "type": "LINE_MATCHING",
+    "question": "次の16進数と等しい2進数の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "3",
+      "7",
+      "A",
+      "C",
+      "F"
+    ],
+    "rightChoices": [
+      "0011",
+      "0111",
+      "1010",
+      "1100",
+      "1111"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 125,
+    "type": "LINE_MATCHING",
+    "question": "次のビット数と表現できる異なる状態の数の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "2ビット",
+      "4ビット",
+      "6ビット",
+      "8ビット",
+      "10ビット"
+    ],
+    "rightChoices": [
+      "4通り",
+      "16通り",
+      "64通り",
+      "256通り",
+      "1024通り"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 126,
+    "type": "LINE_MATCHING",
+    "question": "次の論理演算と出力が1になる条件の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "AND",
+      "OR",
+      "XOR",
+      "NAND",
+      "NOR"
+    ],
+    "rightChoices": [
+      "両方の入力が1",
+      "少なくとも一方が1",
+      "入力が互いに異なる",
+      "少なくとも一方が0",
+      "両方の入力が0"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 127,
+    "type": "LINE_MATCHING",
+    "question": "次の音声のデジタル化の過程とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "標本化",
+      "量子化",
+      "符号化"
+    ],
+    "rightChoices": [
+      "一定間隔で値を取得",
+      "値を離散的な段階に変換",
+      "値をビット列に変換"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 128,
+    "type": "LINE_MATCHING",
+    "question": "次の音声データの条件と1秒間のデータ量の\n正しい組み合わせを選びなさい（モノラル・非圧縮）",
+    "leftChoices": [
+      "8kHz・8bit",
+      "8kHz・16bit",
+      "16kHz・16bit",
+      "48kHz・16bit"
+    ],
+    "rightChoices": [
+      "8KB",
+      "16KB",
+      "32KB",
+      "96KB"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 129,
+    "type": "LINE_MATCHING",
+    "question": "次のRGBのカラーコードと表される色の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "#FF0000",
+      "#00FF00",
+      "#0000FF",
+      "#FFFFFF",
+      "#000000"
+    ],
+    "rightChoices": [
+      "赤",
+      "緑",
+      "青",
+      "白",
+      "黒"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 130,
+    "type": "LINE_MATCHING",
+    "question": "次の文字コードとその特徴の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "ASCII",
+      "Shift_JIS",
+      "UTF-8"
+    ],
+    "rightChoices": [
+      "基本は7ビット",
+      "日本語向けの文字コード",
+      "1〜4バイトで表現"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 131,
+    "type": "LINE_MATCHING",
+    "question": "次のデータ圧縮に関する用語とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "可逆圧縮",
+      "非可逆圧縮",
+      "伸長"
+    ],
+    "rightChoices": [
+      "完全復元が可能な圧縮",
+      "完全復元できない圧縮",
+      "圧縮データを展開"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 132,
+    "type": "LINE_MATCHING",
+    "question": "次の通信プロトコルと主な役割の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "HTTP",
+      "SMTP",
+      "FTP",
+      "DNS",
+      "DHCP"
+    ],
+    "rightChoices": [
+      "Web情報の転送",
+      "メールの送信",
+      "ファイルの転送",
+      "名前とIPの対応",
+      "IP設定の自動配布"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 133,
+    "type": "LINE_MATCHING",
+    "question": "次の通信プロトコルと一般的なポート番号の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "HTTP",
+      "HTTPS",
+      "DNS",
+      "SMTP",
+      "SSH"
+    ],
+    "rightChoices": [
+      "80",
+      "443",
+      "53",
+      "25",
+      "22"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 134,
+    "type": "LINE_MATCHING",
+    "question": "次のTCP/IPの階層と代表的なプロトコルの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "アプリケーション層",
+      "トランスポート層",
+      "インターネット層",
+      "リンク層"
+    ],
+    "rightChoices": [
+      "HTTP",
+      "TCP",
+      "IP",
+      "Ethernet"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 135,
+    "type": "LINE_MATCHING",
+    "question": "次の情報セキュリティの三要素とその説明の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "機密性",
+      "完全性",
+      "可用性"
+    ],
+    "rightChoices": [
+      "許可された者だけが閲覧",
+      "情報の正確さを維持",
+      "必要な時に利用可能"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 136,
+    "type": "LINE_MATCHING",
+    "question": "次の暗号技術とその特徴の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "共通鍵暗号",
+      "公開鍵暗号",
+      "ハッシュ関数"
+    ],
+    "rightChoices": [
+      "暗号化と復号に同じ鍵",
+      "公開鍵と秘密鍵を使用",
+      "固定長の値を生成"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 137,
+    "type": "LINE_MATCHING",
+    "question": "次の情報セキュリティ対策と主な目的の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "ファイアウォール",
+      "ウイルス対策ソフト",
+      "電子署名",
+      "多要素認証"
+    ],
+    "rightChoices": [
+      "通信の許可・遮断",
+      "悪意あるソフトの検出",
+      "改ざんや署名者の確認",
+      "異なる認証要素の併用"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 138,
+    "type": "LINE_MATCHING",
+    "question": "次のデータ型と代表的な値の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "整数型",
+      "浮動小数点型",
+      "文字列型",
+      "論理型"
+    ],
+    "rightChoices": [
+      "42",
+      "3.14",
+      "\"Hello\"",
+      "true"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 139,
+    "type": "LINE_MATCHING",
+    "question": "次のPythonの演算子とその働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "+",
+      "*",
+      "//",
+      "%",
+      "**"
+    ],
+    "rightChoices": [
+      "加算",
+      "乗算",
+      "切り捨て除算",
+      "剰余",
+      "累乗"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 140,
+    "type": "LINE_MATCHING",
+    "question": "次のPythonの関数と主な働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "print()",
+      "input()",
+      "len()",
+      "int()",
+      "str()"
+    ],
+    "rightChoices": [
+      "値を出力する",
+      "入力を受け取る",
+      "要素数などを取得",
+      "整数に変換する",
+      "文字列に変換する"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 141,
+    "type": "LINE_MATCHING",
+    "question": "次のPythonのキーワードと主な役割の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "if",
+      "for",
+      "def",
+      "return",
+      "break"
+    ],
+    "rightChoices": [
+      "条件分岐",
+      "要素を順に処理",
+      "関数の定義",
+      "関数の戻り値を指定",
+      "ループから抜ける"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 142,
+    "type": "LINE_MATCHING",
+    "question": "次のデータ構造とその特徴の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "スタック",
+      "キュー",
+      "木構造",
+      "配列"
+    ],
+    "rightChoices": [
+      "後入れ先出し",
+      "先入れ先出し",
+      "階層的な構造",
+      "添字で要素を参照"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 143,
+    "type": "LINE_MATCHING",
+    "question": "次のアルゴリズムとその処理方法の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "線形探索",
+      "二分探索",
+      "バブルソート",
+      "選択ソート"
+    ],
+    "rightChoices": [
+      "先頭から順に探す",
+      "探索範囲を半減する",
+      "隣接要素を交換する",
+      "最小値を順に選ぶ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 144,
+    "type": "LINE_MATCHING",
+    "question": "次のアルゴリズムと最悪時の時間計算量の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "線形探索",
+      "二分探索",
+      "バブルソート",
+      "マージソート"
+    ],
+    "rightChoices": [
+      "O(n)",
+      "O(log n)",
+      "O(n²)",
+      "O(n log n)"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 145,
+    "type": "LINE_MATCHING",
+    "question": "次のデータベース用語とその意味の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "テーブル",
+      "レコード",
+      "フィールド",
+      "主キー",
+      "外部キー"
+    ],
+    "rightChoices": [
+      "データを格納する表",
+      "表の1行分のデータ",
+      "データの項目",
+      "行を一意に識別する鍵",
+      "他の表を参照する鍵"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 146,
+    "type": "LINE_MATCHING",
+    "question": "次のSQLの命令と主な働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "SELECT",
+      "INSERT",
+      "UPDATE",
+      "DELETE",
+      "CREATE"
+    ],
+    "rightChoices": [
+      "データの取得",
+      "データの追加",
+      "データの更新",
+      "データの削除",
+      "表などの作成"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 147,
+    "type": "LINE_MATCHING",
+    "question": "次のSQLの句とその働きの\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "WHERE",
+      "ORDER BY",
+      "GROUP BY",
+      "HAVING"
+    ],
+    "rightChoices": [
+      "行の抽出条件",
+      "結果の並べ替え",
+      "データのグループ化",
+      "集計後の抽出条件"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 148,
+    "type": "LINE_MATCHING",
+    "question": "次のデータの尺度とその代表的な例の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "名義尺度",
+      "順序尺度",
+      "間隔尺度",
+      "比例尺度"
+    ],
+    "rightChoices": [
+      "血液型",
+      "競技の順位",
+      "摂氏温度",
+      "物体の質量"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 149,
+    "type": "LINE_MATCHING",
+    "question": "次のデータの可視化方法と主な用途の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "散布図",
+      "ヒストグラム",
+      "箱ひげ図",
+      "レーダーチャート"
+    ],
+    "rightChoices": [
+      "2変量の関係を見る",
+      "度数分布を見る",
+      "四分位数などを見る",
+      "複数項目の特徴を比較"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 150,
+    "type": "LINE_MATCHING",
+    "question": "次の機械学習の分類とその特徴の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "教師あり学習",
+      "教師なし学習",
+      "強化学習"
+    ],
+    "rightChoices": [
+      "正解付きデータで学習",
+      "データの構造を発見",
+      "報酬をもとに学習"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 151,
+    "type": "LINE_MATCHING",
+    "question": "次のWeb制作技術と主な役割の\n正しい組み合わせを選びなさい",
+    "leftChoices": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "SQL"
+    ],
+    "rightChoices": [
+      "文書の構造を記述",
+      "見た目を指定",
+      "動的な処理を実装",
+      "データベースを操作"
+    ],
+    "difficulty": "NORMAL"
   }
 ]

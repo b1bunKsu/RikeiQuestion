@@ -859,5 +859,19 @@
     "question": "統計学において、\n確率変数が取り得る値と\nその確率の対応関係を何という？",
     "answer": "確率分布",
     "difficulty": "HARD"
+  },
+  {
+    "id": 124,
+    "type": "REARRANGEMENT",
+    "question": "集合論において、和集合および共通部分と\n補集合の関係をあらわす法則といえば\n「何の法則」？",
+    "answer": "ド・モルガン",
+    "author": "Tsume"
+  },
+  {
+    "id": 125,
+    "type": "REARRANGEMENT",
+    "question": "ある複素数zをn乗したときの絶対値および偏角と、\n元の複素数の絶対値および偏角の間に成り立つ\n式といえば「何の法則」？",
+    "answer": "ド・モアブル",
+    "author": "Tsume"
   }
 ]

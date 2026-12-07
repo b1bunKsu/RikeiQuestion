@@ -1150,5 +1150,2261 @@
       "共分散"
     ],
     "difficulty": "NORMAL"
+  },
+  {
+    "id": 97,
+    "type": "CHOICE",
+    "question": "コンピューターの周辺機器のうち、\n文字や数字を入力するために使うものは？",
+    "choices": [
+      "キーボード",
+      "マウス",
+      "モニター",
+      "プリンター"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 98,
+    "type": "CHOICE",
+    "question": "コンピューターの周辺機器のうち、\n手で動かして画面上のポインターを操作するものは？",
+    "choices": [
+      "マウス",
+      "キーボード",
+      "モニター",
+      "プリンター"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 99,
+    "type": "CHOICE",
+    "question": "コンピューターの周辺機器のうち、\n文字や画像などを画面に表示するものは？",
+    "choices": [
+      "モニター",
+      "キーボード",
+      "マウス",
+      "プリンター"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 100,
+    "type": "CHOICE",
+    "question": "コンピューターの周辺機器のうち、\n文字や画像などを紙に印刷するものは？",
+    "choices": [
+      "プリンター",
+      "キーボード",
+      "マウス",
+      "モニター"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 101,
+    "type": "CHOICE",
+    "question": "インターネット上のサービスなどで、\n本人であることを確認するために使う\n秘密の文字列は？",
+    "choices": [
+      "パスワード",
+      "ユーザー名",
+      "メールアドレス",
+      "URL"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 102,
+    "type": "CHOICE",
+    "question": "インターネット上のサービスなどで、\n利用者を区別するために使われる名前は？",
+    "choices": [
+      "ユーザー名",
+      "パスワード",
+      "メールアドレス",
+      "URL"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 103,
+    "type": "CHOICE",
+    "question": "電子メールを送る際に、\n送り先を指定するために使うものは？",
+    "choices": [
+      "メールアドレス",
+      "パスワード",
+      "ユーザー名",
+      "URL"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 104,
+    "type": "CHOICE",
+    "question": "インターネット上のウェブページなどの場所を示す、\n住所のようなものは？",
+    "choices": [
+      "URL",
+      "パスワード",
+      "ユーザー名",
+      "メールアドレス"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 105,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\n命令を決められた順番に実行する処理を\n何という？",
+    "choices": [
+      "順次処理",
+      "分岐処理",
+      "反復処理",
+      "待機処理"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 106,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\n条件を満たすかどうかによって、\n実行する命令を切り替える処理は？",
+    "choices": [
+      "分岐処理",
+      "順次処理",
+      "反復処理",
+      "待機処理"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 107,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\n同じ命令を何度も繰り返して実行する処理は？",
+    "choices": [
+      "反復処理",
+      "順次処理",
+      "分岐処理",
+      "待機処理"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 108,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\n一定の時間が経過するまで次の命令の\n実行を待つ処理は？",
+    "choices": [
+      "待機処理",
+      "順次処理",
+      "分岐処理",
+      "反復処理"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 109,
+    "type": "CHOICE",
+    "question": "コンピューターの構成部品のうち、\n命令の解釈や演算、各装置の制御を\n行うものは？",
+    "choices": [
+      "CPU",
+      "RAM",
+      "SSD",
+      "GPU"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 110,
+    "type": "CHOICE",
+    "question": "コンピューターの構成部品のうち、\n実行中のプログラムやデータを一時的に記憶し、\n電源を切ると内容が失われる主記憶装置に\n使われるものは？",
+    "choices": [
+      "RAM",
+      "CPU",
+      "SSD",
+      "GPU"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 111,
+    "type": "CHOICE",
+    "question": "コンピューターの構成部品のうち、\nフラッシュメモリを利用してデータを\n長期的に保存する補助記憶装置は？",
+    "choices": [
+      "SSD",
+      "CPU",
+      "RAM",
+      "GPU"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 112,
+    "type": "CHOICE",
+    "question": "コンピューターの構成部品のうち、\n画像や映像の描画に必要な演算処理を\n得意とするものは？",
+    "choices": [
+      "GPU",
+      "CPU",
+      "RAM",
+      "SSD"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 113,
+    "type": "CHOICE",
+    "question": "学校や家庭など、限られた範囲内で\nコンピューターなどを接続する\nネットワークを何という？",
+    "choices": [
+      "LAN",
+      "WAN",
+      "IPアドレス",
+      "プロトコル"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 114,
+    "type": "CHOICE",
+    "question": "離れた場所にあるネットワーク同士を接続する、\n広い範囲にわたるネットワークを何という？",
+    "choices": [
+      "WAN",
+      "LAN",
+      "IPアドレス",
+      "プロトコル"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 115,
+    "type": "CHOICE",
+    "question": "IPを利用したネットワークにおいて、\n通信相手を識別するために使われる\n住所のようなものは？",
+    "choices": [
+      "IPアドレス",
+      "LAN",
+      "WAN",
+      "プロトコル"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 116,
+    "type": "CHOICE",
+    "question": "コンピューター同士が通信を行う際に守る、\nデータの送受信などに関する共通の\n取り決めを何という？",
+    "choices": [
+      "プロトコル",
+      "LAN",
+      "WAN",
+      "IPアドレス"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 117,
+    "type": "CHOICE",
+    "question": "実在する企業などを装った\n偽のメールやウェブサイトを使い、\nパスワードなどをだまし取る行為は？",
+    "choices": [
+      "フィッシング",
+      "暗号化",
+      "バックアップ",
+      "認証"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 118,
+    "type": "CHOICE",
+    "question": "第三者に情報の内容を読み取られないように、\n一定の規則に従ってデータを変換することは？",
+    "choices": [
+      "暗号化",
+      "フィッシング",
+      "バックアップ",
+      "認証"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 119,
+    "type": "CHOICE",
+    "question": "データの消失や機器の故障に備えて、\nデータの複製を別の場所などに\n保存しておくことを何という？",
+    "choices": [
+      "バックアップ",
+      "フィッシング",
+      "暗号化",
+      "認証"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 120,
+    "type": "CHOICE",
+    "question": "パスワードや指紋などを利用して、\n利用者が本人であることを確認する仕組みは？",
+    "choices": [
+      "認証",
+      "フィッシング",
+      "暗号化",
+      "バックアップ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 121,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\nある問題を解決するための手順や\n処理の方法を何という？",
+    "choices": [
+      "アルゴリズム",
+      "フローチャート",
+      "変数",
+      "デバッグ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 122,
+    "type": "CHOICE",
+    "question": "プログラムなどの処理の流れを、\n長方形やひし形などの記号と矢印を用いて\n表した図は？",
+    "choices": [
+      "フローチャート",
+      "アルゴリズム",
+      "変数",
+      "デバッグ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 123,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\n数値や文字列などのデータを保持し、\nその値を変更できる名前付きの入れ物を何という？",
+    "choices": [
+      "変数",
+      "アルゴリズム",
+      "フローチャート",
+      "デバッグ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 124,
+    "type": "CHOICE",
+    "question": "プログラミングにおいて、\nプログラムの誤りや不具合を発見し、\n取り除く作業を何という？",
+    "choices": [
+      "デバッグ",
+      "アルゴリズム",
+      "フローチャート",
+      "変数"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 125,
+    "type": "CHOICE",
+    "question": "2入力の論理演算において、\n両方の入力が1である場合にのみ、\n出力が1になる演算は？",
+    "choices": [
+      "AND",
+      "OR",
+      "XOR",
+      "NAND"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 126,
+    "type": "CHOICE",
+    "question": "2入力の論理演算において、\n少なくとも一方の入力が1であれば、\n出力が1になる演算は？",
+    "choices": [
+      "OR",
+      "AND",
+      "XOR",
+      "NAND"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 127,
+    "type": "CHOICE",
+    "question": "2入力の論理演算において、\n2つの入力が異なる場合にのみ、\n出力が1になる演算は？",
+    "choices": [
+      "XOR",
+      "AND",
+      "OR",
+      "NAND"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 128,
+    "type": "CHOICE",
+    "question": "2入力の論理演算において、\n両方の入力が1である場合にのみ、\n出力が0になる演算は？",
+    "choices": [
+      "NAND",
+      "AND",
+      "OR",
+      "XOR"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 129,
+    "type": "CHOICE",
+    "question": "音声のデジタル化において、\nアナログ信号の値を一定の時間間隔で\n取り出す操作を何という？",
+    "choices": [
+      "標本化",
+      "量子化",
+      "符号化",
+      "圧縮"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 130,
+    "type": "CHOICE",
+    "question": "音声のデジタル化において、\n取り出した信号の値を、あらかじめ定められた\n段階の値に置き換える操作は？",
+    "choices": [
+      "量子化",
+      "標本化",
+      "符号化",
+      "圧縮"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 131,
+    "type": "CHOICE",
+    "question": "音声のデジタル化において、\n量子化された値を0と1の組み合わせなどで\n表す操作は？",
+    "choices": [
+      "符号化",
+      "標本化",
+      "量子化",
+      "圧縮"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 132,
+    "type": "CHOICE",
+    "question": "デジタルデータの表現方法を工夫するなどして、\n保存や通信に必要なデータ量を減らすことは？",
+    "choices": [
+      "圧縮",
+      "標本化",
+      "量子化",
+      "符号化"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 133,
+    "type": "CHOICE",
+    "question": "データの探索アルゴリズムのうち、\n先頭から順番に目的のデータと\n一致するかを調べる方法は？",
+    "choices": [
+      "線形探索",
+      "二分探索",
+      "バブルソート",
+      "選択ソート"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 134,
+    "type": "CHOICE",
+    "question": "整列済みのデータの中央の値と\n目的の値を比較し、探索範囲を半分ずつ\n狭めていく方法は？",
+    "choices": [
+      "二分探索",
+      "線形探索",
+      "バブルソート",
+      "選択ソート"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 135,
+    "type": "CHOICE",
+    "question": "隣り合うデータを比較し、\n順序が逆であれば交換する操作を繰り返して\n整列するアルゴリズムは？",
+    "choices": [
+      "バブルソート",
+      "線形探索",
+      "二分探索",
+      "選択ソート"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 136,
+    "type": "CHOICE",
+    "question": "未整列のデータから最小値などを選び出し、\n未整列部分の先頭に移す操作を繰り返す\n整列アルゴリズムは？",
+    "choices": [
+      "選択ソート",
+      "線形探索",
+      "二分探索",
+      "バブルソート"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 137,
+    "type": "CHOICE",
+    "question": "ウェブブラウザーとウェブサーバーの間で、\nウェブページなどのデータを送受信するための\nプロトコルは？",
+    "choices": [
+      "HTTP",
+      "SMTP",
+      "POP3",
+      "FTP"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 138,
+    "type": "CHOICE",
+    "question": "電子メールの送信や、メールサーバー間での\n電子メールの転送に用いられるプロトコルは？",
+    "choices": [
+      "SMTP",
+      "HTTP",
+      "POP3",
+      "FTP"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 139,
+    "type": "CHOICE",
+    "question": "メールサーバーに保存されている電子メールを、\n利用者の端末に取り込むために用いられる\nプロトコルは？",
+    "choices": [
+      "POP3",
+      "HTTP",
+      "SMTP",
+      "FTP"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 140,
+    "type": "CHOICE",
+    "question": "ネットワークを通じて、コンピューター間で\nファイルを転送するために設計された\nプロトコルは？",
+    "choices": [
+      "FTP",
+      "HTTP",
+      "SMTP",
+      "POP3"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 141,
+    "type": "CHOICE",
+    "question": "方位磁針の北を指す端の極は？",
+    "choices": [
+      "N極",
+      "S極",
+      "鉄",
+      "アルミニウム"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 142,
+    "type": "CHOICE",
+    "question": "N極と引き合う磁石の極は？",
+    "choices": [
+      "S極",
+      "N極",
+      "鉄",
+      "アルミニウム"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 143,
+    "type": "CHOICE",
+    "question": "次の金属のうち普通の磁石に引き付けられるものは？",
+    "choices": [
+      "鉄",
+      "N極",
+      "S極",
+      "アルミニウム"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 144,
+    "type": "CHOICE",
+    "question": "次の金属のうち普通の磁石に引き付けられないものは？",
+    "choices": [
+      "アルミニウム",
+      "N極",
+      "S極",
+      "鉄"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 145,
+    "type": "CHOICE",
+    "question": "豆電球を光らせる回路で電気を供給するものは？",
+    "choices": [
+      "乾電池",
+      "導線",
+      "豆電球",
+      "スイッチ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 146,
+    "type": "CHOICE",
+    "question": "回路の部品同士をつなぎ電気を通す線は？",
+    "choices": [
+      "導線",
+      "乾電池",
+      "豆電球",
+      "スイッチ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 147,
+    "type": "CHOICE",
+    "question": "電気を利用して光を出す小さな電球は？",
+    "choices": [
+      "豆電球",
+      "乾電池",
+      "導線",
+      "スイッチ"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 148,
+    "type": "CHOICE",
+    "question": "回路をつないだり切ったりする部品は？",
+    "choices": [
+      "スイッチ",
+      "乾電池",
+      "導線",
+      "豆電球"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 149,
+    "type": "CHOICE",
+    "question": "てこを支える位置は？",
+    "choices": [
+      "支点",
+      "力点",
+      "作用点",
+      "おもり"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 150,
+    "type": "CHOICE",
+    "question": "てこに人が力を加える位置は？",
+    "choices": [
+      "力点",
+      "支点",
+      "作用点",
+      "おもり"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 151,
+    "type": "CHOICE",
+    "question": "てこが持ち上げる物体に力を加える位置は？",
+    "choices": [
+      "作用点",
+      "支点",
+      "力点",
+      "おもり"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 152,
+    "type": "CHOICE",
+    "question": "てこのつり合い実験で\n棒につるす重さの分かった物体は？",
+    "choices": [
+      "おもり",
+      "支点",
+      "力点",
+      "作用点"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 153,
+    "type": "CHOICE",
+    "question": "日光をはね返す実験で使う平らな反射器具は？",
+    "choices": [
+      "鏡",
+      "虫眼鏡",
+      "温度計",
+      "輪ゴム"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 154,
+    "type": "CHOICE",
+    "question": "日光を小さな範囲に集める実験で\n使う凸レンズのついた道具は？",
+    "choices": [
+      "虫眼鏡",
+      "鏡",
+      "温度計",
+      "輪ゴム"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 155,
+    "type": "CHOICE",
+    "question": "日光で暖められた場所の温度を測る器具は？",
+    "choices": [
+      "温度計",
+      "鏡",
+      "虫眼鏡",
+      "輪ゴム"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 156,
+    "type": "CHOICE",
+    "question": "張ってはじくと振動して音を出すゴム製の輪は？",
+    "choices": [
+      "輪ゴム",
+      "鏡",
+      "虫眼鏡",
+      "温度計"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 157,
+    "type": "CHOICE",
+    "question": "水が凍ってできる固体は？",
+    "choices": [
+      "氷",
+      "水",
+      "水蒸気",
+      "湯気"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 158,
+    "type": "CHOICE",
+    "question": "氷がとけてできる液体は？",
+    "choices": [
+      "水",
+      "氷",
+      "水蒸気",
+      "湯気"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 159,
+    "type": "CHOICE",
+    "question": "水が気体になったものは？",
+    "choices": [
+      "水蒸気",
+      "氷",
+      "水",
+      "湯気"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 160,
+    "type": "CHOICE",
+    "question": "やかんの口の少し先に見える細かい水滴の集まりは？",
+    "choices": [
+      "湯気",
+      "氷",
+      "水",
+      "水蒸気"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 161,
+    "type": "CHOICE",
+    "question": "食塩を水に溶かした液体は？",
+    "choices": [
+      "食塩水",
+      "砂糖水",
+      "炭酸水",
+      "石灰水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 162,
+    "type": "CHOICE",
+    "question": "砂糖を水に溶かした液体は？",
+    "choices": [
+      "砂糖水",
+      "食塩水",
+      "炭酸水",
+      "石灰水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 163,
+    "type": "CHOICE",
+    "question": "二酸化炭素が溶けていて泡が出る飲み物は？",
+    "choices": [
+      "炭酸水",
+      "食塩水",
+      "砂糖水",
+      "石灰水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 164,
+    "type": "CHOICE",
+    "question": "二酸化炭素を通すと白くにごる水溶液は？",
+    "choices": [
+      "石灰水",
+      "食塩水",
+      "砂糖水",
+      "炭酸水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 165,
+    "type": "CHOICE",
+    "question": "塩化水素が水に溶けた酸性の水溶液は？",
+    "choices": [
+      "塩酸",
+      "アンモニア水",
+      "食塩水",
+      "炭酸水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 166,
+    "type": "CHOICE",
+    "question": "刺激臭がありアルカリ性を示す水溶液は？",
+    "choices": [
+      "アンモニア水",
+      "塩酸",
+      "食塩水",
+      "炭酸水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 167,
+    "type": "CHOICE",
+    "question": "食塩を純粋な水に溶かしてできるほぼ中性の水溶液は？",
+    "choices": [
+      "食塩水",
+      "塩酸",
+      "アンモニア水",
+      "炭酸水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 168,
+    "type": "CHOICE",
+    "question": "二酸化炭素が水に溶けた酸性の水溶液は？",
+    "choices": [
+      "炭酸水",
+      "塩酸",
+      "アンモニア水",
+      "食塩水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 169,
+    "type": "CHOICE",
+    "question": "花粉をつくる花の部分は？",
+    "choices": [
+      "おしべ",
+      "めしべ",
+      "花びら",
+      "がく"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 170,
+    "type": "CHOICE",
+    "question": "先端に花粉がつき種子ができるもとを含む花の部分は？",
+    "choices": [
+      "めしべ",
+      "おしべ",
+      "花びら",
+      "がく"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 171,
+    "type": "CHOICE",
+    "question": "花の中で色鮮やかなことが多いひらひらした部分は？",
+    "choices": [
+      "花びら",
+      "おしべ",
+      "めしべ",
+      "がく"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 172,
+    "type": "CHOICE",
+    "question": "花びらの外側にありつぼみを包む部分は？",
+    "choices": [
+      "がく",
+      "おしべ",
+      "めしべ",
+      "花びら"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 173,
+    "type": "CHOICE",
+    "question": "月の明るい側がほぼ地球から見えないときの月は？",
+    "choices": [
+      "新月",
+      "上弦の月",
+      "満月",
+      "下弦の月"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 174,
+    "type": "CHOICE",
+    "question": "新月から満月になる途中の半月は？",
+    "choices": [
+      "上弦の月",
+      "新月",
+      "満月",
+      "下弦の月"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 175,
+    "type": "CHOICE",
+    "question": "月の明るい面がほぼ円形に見えるときの月は？",
+    "choices": [
+      "満月",
+      "新月",
+      "上弦の月",
+      "下弦の月"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 176,
+    "type": "CHOICE",
+    "question": "満月から新月になる途中の半月は？",
+    "choices": [
+      "下弦の月",
+      "新月",
+      "上弦の月",
+      "満月"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 177,
+    "type": "CHOICE",
+    "question": "自ら光を出し昼間の地上を照らす身近な恒星は？",
+    "choices": [
+      "太陽",
+      "月",
+      "地球",
+      "北極星"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 178,
+    "type": "CHOICE",
+    "question": "地球の周りを回る天然の衛星は？",
+    "choices": [
+      "月",
+      "太陽",
+      "地球",
+      "北極星"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 179,
+    "type": "CHOICE",
+    "question": "私たちが住む太陽系の惑星は？",
+    "choices": [
+      "地球",
+      "太陽",
+      "月",
+      "北極星"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 180,
+    "type": "CHOICE",
+    "question": "北の空でほとんど位置が変わらないように見える星は？",
+    "choices": [
+      "北極星",
+      "太陽",
+      "月",
+      "地球"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 181,
+    "type": "CHOICE",
+    "question": "流れる水が地面を削る働きは？",
+    "choices": [
+      "侵食",
+      "運搬",
+      "堆積",
+      "洪水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 182,
+    "type": "CHOICE",
+    "question": "流れる水が土や石を運ぶ働きは？",
+    "choices": [
+      "運搬",
+      "侵食",
+      "堆積",
+      "洪水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 183,
+    "type": "CHOICE",
+    "question": "流れる水が運んだ土や石を積もらせる働きは？",
+    "choices": [
+      "堆積",
+      "侵食",
+      "運搬",
+      "洪水"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 184,
+    "type": "CHOICE",
+    "question": "大雨などで川の水があふれる現象は？",
+    "choices": [
+      "洪水",
+      "侵食",
+      "運搬",
+      "堆積"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 185,
+    "type": "CHOICE",
+    "question": "川が運ぶ粒のうち砂より大きな小石は？",
+    "choices": [
+      "れき",
+      "砂",
+      "泥",
+      "火山灰"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 186,
+    "type": "CHOICE",
+    "question": "れきより細かく泥より粗い粒は？",
+    "choices": [
+      "砂",
+      "れき",
+      "泥",
+      "火山灰"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 187,
+    "type": "CHOICE",
+    "question": "砂より細かい土の粒の集まりは？",
+    "choices": [
+      "泥",
+      "れき",
+      "砂",
+      "火山灰"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 188,
+    "type": "CHOICE",
+    "question": "火山の噴火で放出される細かい粒は？",
+    "choices": [
+      "火山灰",
+      "れき",
+      "砂",
+      "泥"
+    ],
+    "difficulty": "EASY"
+  },
+  {
+    "id": 189,
+    "type": "CHOICE",
+    "question": "単位がAで表される電気の流れの大きさは？",
+    "choices": [
+      "電流",
+      "電圧",
+      "抵抗",
+      "電力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 190,
+    "type": "CHOICE",
+    "question": "単位がVで表される\n電流を流そうとする働きの大きさは？",
+    "choices": [
+      "電圧",
+      "電流",
+      "抵抗",
+      "電力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 191,
+    "type": "CHOICE",
+    "question": "単位がΩで表される電流の流れにくさは？",
+    "choices": [
+      "抵抗",
+      "電流",
+      "電圧",
+      "電力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 192,
+    "type": "CHOICE",
+    "question": "単位がWで表される\n単位時間当たりの電気エネルギーは？",
+    "choices": [
+      "電力",
+      "電流",
+      "電圧",
+      "抵抗"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 193,
+    "type": "CHOICE",
+    "question": "地球が地表付近の物体を引く力は？",
+    "choices": [
+      "重力",
+      "摩擦力",
+      "弾性力",
+      "浮力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 194,
+    "type": "CHOICE",
+    "question": "接触面で物体の相対的な運動を妨げる力は？",
+    "choices": [
+      "摩擦力",
+      "重力",
+      "弾性力",
+      "浮力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 195,
+    "type": "CHOICE",
+    "question": "変形したばねが元に戻ろうとする力は？",
+    "choices": [
+      "弾性力",
+      "重力",
+      "摩擦力",
+      "浮力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 196,
+    "type": "CHOICE",
+    "question": "水中の物体が水から受ける上向きの力は？",
+    "choices": [
+      "浮力",
+      "重力",
+      "摩擦力",
+      "弾性力"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 197,
+    "type": "CHOICE",
+    "question": "動いている物体が運動によって持つエネルギーは？",
+    "choices": [
+      "運動エネルギー",
+      "位置エネルギー",
+      "化学エネルギー",
+      "電気エネルギー"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 198,
+    "type": "CHOICE",
+    "question": "高い所にある物体が\n重力に逆らった位置によって持つエネルギーは？",
+    "choices": [
+      "位置エネルギー",
+      "運動エネルギー",
+      "化学エネルギー",
+      "電気エネルギー"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 199,
+    "type": "CHOICE",
+    "question": "燃料などに蓄えられ\n化学反応で取り出せるエネルギーは？",
+    "choices": [
+      "化学エネルギー",
+      "運動エネルギー",
+      "位置エネルギー",
+      "電気エネルギー"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 200,
+    "type": "CHOICE",
+    "question": "電流によって電熱線などに供給されるエネルギーは？",
+    "choices": [
+      "電気エネルギー",
+      "運動エネルギー",
+      "位置エネルギー",
+      "化学エネルギー"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 201,
+    "type": "CHOICE",
+    "question": "1種類の元素だけからなる純物質は？",
+    "choices": [
+      "単体",
+      "化合物",
+      "混合物",
+      "純物質"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 202,
+    "type": "CHOICE",
+    "question": "2種類以上の元素が化学的に結び付いた純物質は？",
+    "choices": [
+      "化合物",
+      "単体",
+      "混合物",
+      "純物質"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 203,
+    "type": "CHOICE",
+    "question": "複数の純物質が混ざったものは？",
+    "choices": [
+      "混合物",
+      "単体",
+      "化合物",
+      "純物質"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 204,
+    "type": "CHOICE",
+    "question": "単体と化合物をまとめた分類名は？",
+    "choices": [
+      "純物質",
+      "単体",
+      "化合物",
+      "混合物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 205,
+    "type": "CHOICE",
+    "question": "ろ紙を使って液体と溶けていない固体を分ける操作は？",
+    "choices": [
+      "ろ過",
+      "蒸留",
+      "再結晶",
+      "蒸発"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 206,
+    "type": "CHOICE",
+    "question": "液体を沸騰させて生じた蒸気を\n冷やして集める分離操作は？",
+    "choices": [
+      "蒸留",
+      "ろ過",
+      "再結晶",
+      "蒸発"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 207,
+    "type": "CHOICE",
+    "question": "溶解度の違いなどを利用して\n溶質を結晶として取り出し精製する操作は？",
+    "choices": [
+      "再結晶",
+      "ろ過",
+      "蒸留",
+      "蒸発"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 208,
+    "type": "CHOICE",
+    "question": "液体の表面から気体になる現象は？",
+    "choices": [
+      "蒸発",
+      "ろ過",
+      "蒸留",
+      "再結晶"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 209,
+    "type": "CHOICE",
+    "question": "物質が酸素と結び付く化学変化は？",
+    "choices": [
+      "酸化",
+      "還元",
+      "中和",
+      "分解"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 210,
+    "type": "CHOICE",
+    "question": "酸化物から酸素が取り除かれる化学変化は？",
+    "choices": [
+      "還元",
+      "酸化",
+      "中和",
+      "分解"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 211,
+    "type": "CHOICE",
+    "question": "酸とアルカリが互いの性質を打ち消す反応は？",
+    "choices": [
+      "中和",
+      "酸化",
+      "還元",
+      "分解"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 212,
+    "type": "CHOICE",
+    "question": "1種類の物質が2種類以上の物質に変わる化学変化は？",
+    "choices": [
+      "分解",
+      "酸化",
+      "還元",
+      "中和"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 213,
+    "type": "CHOICE",
+    "question": "胚珠が子房に包まれている種子植物は？",
+    "choices": [
+      "被子植物",
+      "裸子植物",
+      "シダ植物",
+      "コケ植物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 214,
+    "type": "CHOICE",
+    "question": "胚珠がむき出しになっている種子植物は？",
+    "choices": [
+      "裸子植物",
+      "被子植物",
+      "シダ植物",
+      "コケ植物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 215,
+    "type": "CHOICE",
+    "question": "維管束があり胞子で増えるワラビなどの植物の分類は？",
+    "choices": [
+      "シダ植物",
+      "被子植物",
+      "裸子植物",
+      "コケ植物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 216,
+    "type": "CHOICE",
+    "question": "維管束を持たず胞子で増える\nゼニゴケなどの植物の分類は？",
+    "choices": [
+      "コケ植物",
+      "被子植物",
+      "裸子植物",
+      "シダ植物"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 217,
+    "type": "CHOICE",
+    "question": "だ液に含まれデンプンを分解する酵素は？",
+    "choices": [
+      "アミラーゼ",
+      "ペプシン",
+      "トリプシン",
+      "リパーゼ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 218,
+    "type": "CHOICE",
+    "question": "胃液に含まれタンパク質を分解する酵素は？",
+    "choices": [
+      "ペプシン",
+      "アミラーゼ",
+      "トリプシン",
+      "リパーゼ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 219,
+    "type": "CHOICE",
+    "question": "すい液に含まれタンパク質を分解する酵素は？",
+    "choices": [
+      "トリプシン",
+      "アミラーゼ",
+      "ペプシン",
+      "リパーゼ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 220,
+    "type": "CHOICE",
+    "question": "脂肪を分解する消化酵素は？",
+    "choices": [
+      "リパーゼ",
+      "アミラーゼ",
+      "ペプシン",
+      "トリプシン"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 221,
+    "type": "CHOICE",
+    "question": "雌雄の生殖細胞の合体を伴う生殖方法は？",
+    "choices": [
+      "有性生殖",
+      "無性生殖",
+      "受精",
+      "減数分裂"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 222,
+    "type": "CHOICE",
+    "question": "生殖細胞の合体を伴わない生殖方法は？",
+    "choices": [
+      "無性生殖",
+      "有性生殖",
+      "受精",
+      "減数分裂"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 223,
+    "type": "CHOICE",
+    "question": "卵と精子などの生殖細胞が合体することは？",
+    "choices": [
+      "受精",
+      "有性生殖",
+      "無性生殖",
+      "減数分裂"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 224,
+    "type": "CHOICE",
+    "question": "染色体数が半分になる生殖細胞形成時の細胞分裂は？",
+    "choices": [
+      "減数分裂",
+      "有性生殖",
+      "無性生殖",
+      "受精"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 225,
+    "type": "CHOICE",
+    "question": "白っぽい深成岩で\n石英や長石を多く含む代表的な岩石は？",
+    "choices": [
+      "花こう岩",
+      "せん緑岩",
+      "流紋岩",
+      "玄武岩"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 226,
+    "type": "CHOICE",
+    "question": "花こう岩とはんれい岩の中間的な組成を持つ深成岩は？",
+    "choices": [
+      "せん緑岩",
+      "花こう岩",
+      "流紋岩",
+      "玄武岩"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 227,
+    "type": "CHOICE",
+    "question": "花こう岩と同程度の組成を持つ白っぽい火山岩は？",
+    "choices": [
+      "流紋岩",
+      "花こう岩",
+      "せん緑岩",
+      "玄武岩"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 228,
+    "type": "CHOICE",
+    "question": "はんれい岩と同程度の組成を持つ黒っぽい火山岩は？",
+    "choices": [
+      "玄武岩",
+      "花こう岩",
+      "せん緑岩",
+      "流紋岩"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 229,
+    "type": "CHOICE",
+    "question": "地下で地震の破壊が始まった場所は？",
+    "choices": [
+      "震源",
+      "震央",
+      "P波",
+      "S波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 230,
+    "type": "CHOICE",
+    "question": "震源の真上にあたる地表の地点は？",
+    "choices": [
+      "震央",
+      "震源",
+      "P波",
+      "S波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 231,
+    "type": "CHOICE",
+    "question": "地震波のうちS波より速く伝わる縦波は？",
+    "choices": [
+      "P波",
+      "震源",
+      "震央",
+      "S波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 232,
+    "type": "CHOICE",
+    "question": "地震波のうちP波より遅く伝わる横波は？",
+    "choices": [
+      "S波",
+      "震源",
+      "震央",
+      "P波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 233,
+    "type": "CHOICE",
+    "question": "地球が地軸を中心に回転する運動は？",
+    "choices": [
+      "自転",
+      "公転",
+      "日食",
+      "月食"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 234,
+    "type": "CHOICE",
+    "question": "地球が太陽の周りを回る運動は？",
+    "choices": [
+      "公転",
+      "自転",
+      "日食",
+      "月食"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 235,
+    "type": "CHOICE",
+    "question": "月が太陽を隠す現象は？",
+    "choices": [
+      "日食",
+      "自転",
+      "公転",
+      "月食"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 236,
+    "type": "CHOICE",
+    "question": "月が地球の影に入る現象は？",
+    "choices": [
+      "月食",
+      "自転",
+      "公転",
+      "日食"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 237,
+    "type": "CHOICE",
+    "question": "波の隣り合う山と山の間の距離は？",
+    "choices": [
+      "波長",
+      "周期",
+      "振動数",
+      "振幅"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 238,
+    "type": "CHOICE",
+    "question": "波の媒質の一点が1回振動するのにかかる時間は？",
+    "choices": [
+      "周期",
+      "波長",
+      "振動数",
+      "振幅"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 239,
+    "type": "CHOICE",
+    "question": "波の媒質の一点が1秒間に振動する回数は？",
+    "choices": [
+      "振動数",
+      "波長",
+      "周期",
+      "振幅"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 240,
+    "type": "CHOICE",
+    "question": "波の媒質の変位の最大の大きさは？",
+    "choices": [
+      "振幅",
+      "波長",
+      "周期",
+      "振動数"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 241,
+    "type": "CHOICE",
+    "question": "複数の波が重なって\n強め合ったり弱め合ったりする現象は？",
+    "choices": [
+      "干渉",
+      "回折",
+      "ドップラー効果",
+      "定常波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 242,
+    "type": "CHOICE",
+    "question": "波が障害物の背後に回り込む現象は？",
+    "choices": [
+      "回折",
+      "干渉",
+      "ドップラー効果",
+      "定常波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 243,
+    "type": "CHOICE",
+    "question": "波源と観測者の相対運動で\n観測される振動数が変化する現象は？",
+    "choices": [
+      "ドップラー効果",
+      "干渉",
+      "回折",
+      "定常波"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 244,
+    "type": "CHOICE",
+    "question": "逆向きに進む同じ振幅と振動数の波が重なり\n節と腹の位置が動かない波は？",
+    "choices": [
+      "定常波",
+      "干渉",
+      "回折",
+      "ドップラー効果"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 245,
+    "type": "CHOICE",
+    "question": "点電荷間の静電気力が電荷の積に比例し\n距離の2乗に反比例する法則は？",
+    "choices": [
+      "クーロンの法則",
+      "オームの法則",
+      "ファラデーの法則",
+      "レンツの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 246,
+    "type": "CHOICE",
+    "question": "抵抗が一定なら電流が電圧に比例する法則は？",
+    "choices": [
+      "オームの法則",
+      "クーロンの法則",
+      "ファラデーの法則",
+      "レンツの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 247,
+    "type": "CHOICE",
+    "question": "誘導起電力の大きさが\n磁束の時間変化率に比例する法則は？",
+    "choices": [
+      "ファラデーの法則",
+      "クーロンの法則",
+      "オームの法則",
+      "レンツの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 248,
+    "type": "CHOICE",
+    "question": "誘導電流が磁束の変化を妨げる向きに\n流れることを示す法則は？",
+    "choices": [
+      "レンツの法則",
+      "クーロンの法則",
+      "オームの法則",
+      "ファラデーの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 249,
+    "type": "CHOICE",
+    "question": "原子核を構成する粒子のうち正の電荷を持つものは？",
+    "choices": [
+      "陽子",
+      "中性子",
+      "電子",
+      "原子核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 250,
+    "type": "CHOICE",
+    "question": "原子核を構成する粒子のうち電荷を持たないものは？",
+    "choices": [
+      "中性子",
+      "陽子",
+      "電子",
+      "原子核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 251,
+    "type": "CHOICE",
+    "question": "原子を構成する粒子のうち負の電荷を持つものは？",
+    "choices": [
+      "電子",
+      "陽子",
+      "中性子",
+      "原子核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 252,
+    "type": "CHOICE",
+    "question": "原子の中心にあり質量の大部分を占める部分は？",
+    "choices": [
+      "原子核",
+      "陽子",
+      "中性子",
+      "電子"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 253,
+    "type": "CHOICE",
+    "question": "アルコールに含まれる-OHで表される官能基は？",
+    "choices": [
+      "ヒドロキシ基",
+      "カルボキシ基",
+      "アミノ基",
+      "アルデヒド基"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 254,
+    "type": "CHOICE",
+    "question": "-COOHで表される官能基は？",
+    "choices": [
+      "カルボキシ基",
+      "ヒドロキシ基",
+      "アミノ基",
+      "アルデヒド基"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 255,
+    "type": "CHOICE",
+    "question": "-NH₂で表される官能基は？",
+    "choices": [
+      "アミノ基",
+      "ヒドロキシ基",
+      "カルボキシ基",
+      "アルデヒド基"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 256,
+    "type": "CHOICE",
+    "question": "-CHOで表される官能基は？",
+    "choices": [
+      "アルデヒド基",
+      "ヒドロキシ基",
+      "カルボキシ基",
+      "アミノ基"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 257,
+    "type": "CHOICE",
+    "question": "一定温度で一定量の気体の体積が\n圧力に反比例する法則は？",
+    "choices": [
+      "ボイルの法則",
+      "シャルルの法則",
+      "ヘンリーの法則",
+      "アボガドロの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 258,
+    "type": "CHOICE",
+    "question": "一定圧力で一定量の気体の体積が\n絶対温度に比例する法則は？",
+    "choices": [
+      "シャルルの法則",
+      "ボイルの法則",
+      "ヘンリーの法則",
+      "アボガドロの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 259,
+    "type": "CHOICE",
+    "question": "一定温度で希薄な溶液に溶ける気体の物質量が\nその気体の分圧に比例する法則は？",
+    "choices": [
+      "ヘンリーの法則",
+      "ボイルの法則",
+      "シャルルの法則",
+      "アボガドロの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 260,
+    "type": "CHOICE",
+    "question": "同温同圧で同体積の気体に\n同数の分子が含まれるという法則は？",
+    "choices": [
+      "アボガドロの法則",
+      "ボイルの法則",
+      "シャルルの法則",
+      "ヘンリーの法則"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 261,
+    "type": "CHOICE",
+    "question": "グルコースをピルビン酸に分解する\n細胞質基質での反応経路は？",
+    "choices": [
+      "解糖系",
+      "クエン酸回路",
+      "電子伝達系",
+      "カルビン回路"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 262,
+    "type": "CHOICE",
+    "question": "アセチルCoAを酸化し二酸化炭素を放出する\nミトコンドリア内の反応経路は？",
+    "choices": [
+      "クエン酸回路",
+      "解糖系",
+      "電子伝達系",
+      "カルビン回路"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 263,
+    "type": "CHOICE",
+    "question": "ミトコンドリア内膜で電子を受け渡し\nプロトン濃度勾配の形成に関わる仕組みは？",
+    "choices": [
+      "電子伝達系",
+      "解糖系",
+      "クエン酸回路",
+      "カルビン回路"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 264,
+    "type": "CHOICE",
+    "question": "葉緑体で二酸化炭素を固定し\n有機物の合成につなげる反応経路は？",
+    "choices": [
+      "カルビン回路",
+      "解糖系",
+      "クエン酸回路",
+      "電子伝達系"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 265,
+    "type": "CHOICE",
+    "question": "すい臓のB細胞から分泌され\n血糖値を下げるホルモンは？",
+    "choices": [
+      "インスリン",
+      "グルカゴン",
+      "アドレナリン",
+      "チロキシン"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 266,
+    "type": "CHOICE",
+    "question": "すい臓のA細胞から分泌され\n血糖値を上げるホルモンは？",
+    "choices": [
+      "グルカゴン",
+      "インスリン",
+      "アドレナリン",
+      "チロキシン"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 267,
+    "type": "CHOICE",
+    "question": "副腎髄質から分泌され\n心拍数の増加などを引き起こすホルモンは？",
+    "choices": [
+      "アドレナリン",
+      "インスリン",
+      "グルカゴン",
+      "チロキシン"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 268,
+    "type": "CHOICE",
+    "question": "甲状腺から分泌され\n代謝を促進するヨウ素を含むホルモンは？",
+    "choices": [
+      "チロキシン",
+      "インスリン",
+      "グルカゴン",
+      "アドレナリン"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 269,
+    "type": "CHOICE",
+    "question": "白血球のうち\n細菌などを食作用で取り込む顆粒球の代表は？",
+    "choices": [
+      "好中球",
+      "B細胞",
+      "ヘルパーT細胞",
+      "キラーT細胞"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 270,
+    "type": "CHOICE",
+    "question": "形質細胞に分化して抗体産生を担うリンパ球は？",
+    "choices": [
+      "B細胞",
+      "好中球",
+      "ヘルパーT細胞",
+      "キラーT細胞"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 271,
+    "type": "CHOICE",
+    "question": "サイトカインなどによって\nB細胞の活性化を助けるT細胞は？",
+    "choices": [
+      "ヘルパーT細胞",
+      "好中球",
+      "B細胞",
+      "キラーT細胞"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 272,
+    "type": "CHOICE",
+    "question": "ウイルスに感染した細胞などを直接攻撃するT細胞は？",
+    "choices": [
+      "キラーT細胞",
+      "好中球",
+      "B細胞",
+      "ヘルパーT細胞"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 273,
+    "type": "CHOICE",
+    "question": "モホロビチッチ不連続面より上にある地球の最外層は？",
+    "choices": [
+      "地殻",
+      "マントル",
+      "外核",
+      "内核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 274,
+    "type": "CHOICE",
+    "question": "地殻と核の間にある主に固体の岩石からなる層は？",
+    "choices": [
+      "マントル",
+      "地殻",
+      "外核",
+      "内核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 275,
+    "type": "CHOICE",
+    "question": "地球の核のうち液体の鉄を主成分とする層は？",
+    "choices": [
+      "外核",
+      "地殻",
+      "マントル",
+      "内核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 276,
+    "type": "CHOICE",
+    "question": "地球の中心にある固体の鉄を主成分とする層は？",
+    "choices": [
+      "内核",
+      "地殻",
+      "マントル",
+      "外核"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 277,
+    "type": "CHOICE",
+    "question": "地球誕生からカンブリア紀の開始までの時代の総称は？",
+    "choices": [
+      "先カンブリア時代",
+      "古生代",
+      "中生代",
+      "新生代"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 278,
+    "type": "CHOICE",
+    "question": "カンブリア紀からペルム紀までを含む地質時代は？",
+    "choices": [
+      "古生代",
+      "先カンブリア時代",
+      "中生代",
+      "新生代"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 279,
+    "type": "CHOICE",
+    "question": "三畳紀・ジュラ紀・白亜紀を含む地質時代は？",
+    "choices": [
+      "中生代",
+      "先カンブリア時代",
+      "古生代",
+      "新生代"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 280,
+    "type": "CHOICE",
+    "question": "古第三紀・新第三紀・第四紀を含む地質時代は？",
+    "choices": [
+      "新生代",
+      "先カンブリア時代",
+      "古生代",
+      "中生代"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 281,
+    "type": "CHOICE",
+    "question": "中心部で水素の核融合を行う恒星の分類は？",
+    "choices": [
+      "主系列星",
+      "赤色巨星",
+      "白色矮星",
+      "中性子星"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 282,
+    "type": "CHOICE",
+    "question": "太陽程度の質量の恒星が\n主系列段階を終え膨張してなる星は？",
+    "choices": [
+      "赤色巨星",
+      "主系列星",
+      "白色矮星",
+      "中性子星"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 283,
+    "type": "CHOICE",
+    "question": "太陽程度の質量の恒星が外層を放出した後に\n残す高密度の天体は？",
+    "choices": [
+      "白色矮星",
+      "主系列星",
+      "赤色巨星",
+      "中性子星"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 284,
+    "type": "CHOICE",
+    "question": "大質量星の超新星爆発後に残ることがある\n中性子を主成分とする天体は？",
+    "choices": [
+      "中性子星",
+      "主系列星",
+      "赤色巨星",
+      "白色矮星"
+    ],
+    "difficulty": "NORMAL"
   }
 ]

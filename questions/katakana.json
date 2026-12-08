@@ -26,6 +26,6 @@
     "question": "この公式の名前は「〇〇〇〇の公式」？",
     "answer": "オイラー",
     "difficulty": "NORMAL",
-    "image": "../images/math/formula_euler.png"
+    "image": "../images/math/euler_formula.png"
   }
 ]

@@ -47,5 +47,21 @@
     "question": "7の階乗を計算するといくつになる？\n数字で答えなさい",
     "answer": "5040",
     "difficulty": "HARD"
+  },
+  {
+    "id": 8,
+    "type": "NUMBER",
+    "question": "これを計算するといくつ？\n数字で答えなさい",
+    "answer": "3",
+    "image": "../images/math/log_1.png",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 9,
+    "type": "NUMBER",
+    "question": "これを計算するといくつ？\n数字で答えなさい",
+    "answer": "6",
+    "image": "../images/math/log_2.png",
+    "difficulty": "HARD"
   }
 ]

@@ -19,5 +19,13 @@
     "question": "細胞内でタンパク質の合成を行い\nメッセンジャーRNAの情報をもとに\nアミノ酸をつなぎ合わせる構造体は何？",
     "answer": "リボソーム",
     "difficulty": "NORMAL"
+  },
+  {
+    "id": 4,
+    "type": "KATAKANA",
+    "question": "この公式の名前は「〇〇〇〇の公式」？",
+    "answer": "オイラー",
+    "difficulty": "NORMAL",
+    "image": "images/math/euler_formula.png"
   }
 ]

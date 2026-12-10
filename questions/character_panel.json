@@ -1005,5 +1005,45 @@
       "抗"
     ],
     "difficulty": "HARD"
+  },
+  {
+    "id": 54,
+    "type": "CHARACTER_PANEL",
+    "question": "英語ではprimitive functionとも\n呼ばれる、微分するとf(x)になる\n関数F(x)を、元の関数f(x)に対して\n何という？",
+    "answer": "原始関数",
+    "choices": [
+      "原",
+      "始",
+      "関",
+      "数",
+      "積",
+      "分",
+      "微",
+      "元",
+      "上",
+      "逆"
+    ],
+    "difficulty": "NORMAL",
+    "author": "Tsume"
+  },
+  {
+    "id": 55,
+    "type": "CHARACTER_PANEL",
+    "question": "英語ではcoprimeとも呼ばれる、\n8と9、15と16のように、2つの整数が\n1以外の整数を公約数に\n持っていないことをなんと言う？",
+    "answer": "互いに素",
+    "choices": [
+      "互",
+      "い",
+      "に",
+      "素",
+      "公",
+      "約",
+      "数",
+      "う",
+      "な",
+      "除"
+    ],
+    "difficulty": "NORMAL",
+    "author": "Tsume"
   }
 ]

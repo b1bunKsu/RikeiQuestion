@@ -1048,5 +1048,19 @@
     "question": "機械学習において、\n正解ラベルの付いたデータを用いて\n学習する方法を\\w教師なし学習という",
     "answer": "X",
     "difficulty": "HARD"
+  },
+  {
+    "id": 151,
+    "type": "OX",
+    "question": "自然数Nが素数であるかを約数の存在で\n調べるとき、\\wNの平方根まで調べれば\n十分である",
+    "answer": "O",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 152,
+    "type": "OX",
+    "question": "自然数Nが素数であるかを約数の存在で\n調べるとき、\\wN-1まで調べれば\n十分である",
+    "answer": "X",
+    "difficulty": "EASY"
   }
 ]

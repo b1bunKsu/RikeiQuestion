@@ -77,9 +77,9 @@
     "question": "振動数や周波数の単位は？",
     "choices": [
       "ヘルツ",
-      "タンイ",
-      "ハイト",
-      "ブラー"
+      "ワット",
+      "センチ",
+      "アール"
     ],
     "difficulty": "NORMAL"
   },
@@ -358,5 +358,149 @@
       "本人"
     ],
     "difficulty": "HARD"
+  },
+  {
+    "id": 31,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の-2乗倍を表す接頭辞は？",
+    "choices": [
+      "センチ",
+      "ワット",
+      "ヘルツ",
+      "アール"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 32,
+    "type": "SLOT",
+    "question": "100㎡を1とする面積の単位は？",
+    "choices": [
+      "アール",
+      "ワット",
+      "ヘルツ",
+      "センチ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 33,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の3乗倍を表す接頭辞は？",
+    "choices": [
+      "キロ",
+      "メガ",
+      "ギリ",
+      "テラ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 34,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の6乗倍を表す接頭辞は？",
+    "choices": [
+      "メガ",
+      "キロ",
+      "ギリ",
+      "テラ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 35,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の9乗倍を表す接頭辞は？",
+    "choices": [
+      "ギガ",
+      "キロ",
+      "メリ",
+      "テラ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 36,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の12乗倍を表す接頭辞は？",
+    "choices": [
+      "テラ",
+      "キロ",
+      "メリ",
+      "ギガ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 37,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の-1乗倍を表す接頭辞は？",
+    "choices": [
+      "デシ",
+      "ミリ",
+      "ナノ",
+      "ヨタ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 38,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の-3乗倍を表す接頭辞は？",
+    "choices": [
+      "ミリ",
+      "デシ",
+      "ナノ",
+      "ヨタ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 39,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の-9乗倍を表す接頭辞は？",
+    "choices": [
+      "ナノ",
+      "デシ",
+      "ミリ",
+      "ヨタ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 40,
+    "type": "SLOT",
+    "question": "国際単位系(SI)において\n10の24乗倍を表す接頭辞は？",
+    "choices": [
+      "ヨタ",
+      "デシ",
+      "ミリ",
+      "ナノ"
+    ],
+    "difficulty": "HARD"
+  },
+  {
+    "id": 41,
+    "type": "SLOT",
+    "question": "物質量の単位は？",
+    "choices": [
+      "モル",
+      "ミラ",
+      "ムリ",
+      "メレ"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 42,
+    "type": "SLOT",
+    "question": "仕事率の単位は？",
+    "choices": [
+      "ワット",
+      "アール",
+      "ヘルツ",
+      "センチ"
+    ],
+    "difficulty": "NORMAL"
   }
 ]

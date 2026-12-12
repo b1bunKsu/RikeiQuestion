@@ -1023,8 +1023,7 @@
       "上",
       "逆"
     ],
-    "difficulty": "NORMAL",
-    "author": "Tsume"
+    "difficulty": "NORMAL"
   },
   {
     "id": 55,
@@ -1043,7 +1042,63 @@
       "な",
       "除"
     ],
-    "difficulty": "NORMAL",
-    "author": "Tsume"
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 56,
+    "type": "CHARACTER_PANEL",
+    "question": "円の半径と同じ長さの弧に対する\n中心角を1とする角度の単位といえば？",
+    "answer": "ラジアン",
+    "choices": [
+      "ラ",
+      "ジ",
+      "ア",
+      "ン",
+      "リ",
+      "ズ",
+      "イ",
+      "ハ",
+      "ス",
+      "ト"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 57,
+    "type": "CHARACTER_PANEL",
+    "question": "円の1周を360等分した角を1度とする\n角度の表し方を何という？",
+    "answer": "度数法",
+    "choices": [
+      "度",
+      "数",
+      "法",
+      "弧",
+      "円",
+      "周",
+      "率",
+      "角",
+      "中",
+      "心"
+    ],
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 58,
+    "type": "CHARACTER_PANEL",
+    "question": "円の半径と同じ長さの弧に対する中心角を\n「1ラジアン」とする角度の表し方を何という？",
+    "answer": "弧度法",
+    "choices": [
+      "度",
+      "数",
+      "法",
+      "弧",
+      "円",
+      "周",
+      "率",
+      "角",
+      "中",
+      "心"
+    ],
+    "difficulty": "HARD"
   }
 ]

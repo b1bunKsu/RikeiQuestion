@@ -8,7 +8,8 @@
       "幼虫",
       "成虫"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
@@ -19,7 +20,8 @@
       "液体の水",
       "水蒸気"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
@@ -31,7 +33,8 @@
       "南",
       "西"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -44,7 +47,8 @@
       "土星",
       "海王星"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
@@ -55,7 +59,8 @@
       "南",
       "西"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
@@ -67,7 +72,8 @@
       "8時",
       "7時"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
@@ -78,7 +84,8 @@
       "酸素",
       "二酸化炭素"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -90,7 +97,8 @@
       "カエル",
       "ヘビ"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -102,7 +110,8 @@
       "小腸",
       "大腸"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
@@ -115,7 +124,8 @@
       "雨が降る",
       "川の水が海へ流れる"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 11,
@@ -128,7 +138,8 @@
       "つぼみができる",
       "花が咲く"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 12,
@@ -139,7 +150,8 @@
       "下弦の月",
       "新月"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 13,
@@ -151,7 +163,8 @@
       "長さ40cm",
       "長さ80cm"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 14,
@@ -162,7 +175,8 @@
       "砂",
       "れき"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 15,
@@ -174,7 +188,8 @@
       "乾電池3個の直列つなぎ",
       "乾電池4個の直列つなぎ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 16,
@@ -187,7 +202,8 @@
       "1m",
       "2km"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 17,
@@ -200,7 +216,8 @@
       "1200g",
       "2kg"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 18,
@@ -213,7 +230,8 @@
       "5dL",
       "1L"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 19,
@@ -226,7 +244,8 @@
       "ヘクタール",
       "平方キロメートル"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 20,
@@ -239,7 +258,8 @@
       "0.5時間",
       "45分"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 21,
@@ -252,7 +272,8 @@
       "4/5",
       "6/5"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 22,
@@ -265,7 +286,8 @@
       "3/5",
       "3/4"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 23,
@@ -278,7 +300,8 @@
       "0.909",
       "0.09"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 24,
@@ -291,7 +314,8 @@
       "2/5",
       "15%"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 25,
@@ -303,7 +327,8 @@
       "五角形",
       "六角形"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 26,
@@ -316,7 +341,8 @@
       "正六角形",
       "正八角形"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 27,
@@ -328,7 +354,8 @@
       "五角柱",
       "六角柱"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 28,
@@ -341,7 +368,8 @@
       "分速180m",
       "秒速5m"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 29,
@@ -355,7 +383,8 @@
       "16",
       "12"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 30,
@@ -368,7 +397,8 @@
       "8×4－6",
       "6×(2＋3)"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 31,
@@ -381,7 +411,8 @@
       "銅",
       "金"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 32,
@@ -393,7 +424,8 @@
       "エタノール",
       "水"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 33,
@@ -407,7 +439,8 @@
       "ナトリウム",
       "塩素"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 34,
@@ -420,7 +453,8 @@
       "銅",
       "銀"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 35,
@@ -433,7 +467,8 @@
       "肺静脈",
       "左心房"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 36,
@@ -446,7 +481,8 @@
       "運動神経",
       "腕の筋肉"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 37,
@@ -457,7 +493,8 @@
       "茎",
       "葉"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 38,
@@ -469,7 +506,8 @@
       "染色体が両極に移動する",
       "2つの核ができる"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 39,
@@ -480,7 +518,8 @@
       "安山岩",
       "流紋岩"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 40,
@@ -492,7 +531,8 @@
       "中生代",
       "新生代"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 41,
@@ -503,7 +543,8 @@
       "P波が到達",
       "S波が到達"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 42,
@@ -516,7 +557,8 @@
       "青",
       "紫"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 43,
@@ -528,7 +570,8 @@
       "質量200g",
       "質量100g"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 44,
@@ -541,7 +584,8 @@
       "20Ω",
       "50Ω"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 45,
@@ -554,7 +598,8 @@
       "-5",
       "8"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 46,
@@ -567,7 +612,8 @@
       "(-3)×(-2)",
       "12－3"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 47,
@@ -581,7 +627,8 @@
       "√3",
       "2"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 48,
@@ -594,7 +641,8 @@
       "2√3",
       "3√2"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 49,
@@ -607,7 +655,8 @@
       "3x",
       "5x－1"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 50,
@@ -620,7 +669,8 @@
       "2x－1＝7",
       "x－5＝2"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 51,
@@ -633,7 +683,8 @@
       "y＝2x＋1",
       "y＝5x－2"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 52,
@@ -646,7 +697,8 @@
       "y＝-x＋3",
       "y＝x＋7"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 53,
@@ -659,7 +711,8 @@
       "y＝20/x",
       "y＝32/x"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 54,
@@ -672,7 +725,8 @@
       "y＝2x²",
       "y＝4x²"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 55,
@@ -685,7 +739,8 @@
       "x²＝16",
       "x²＝25"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 56,
@@ -699,7 +754,8 @@
       "正八角形",
       "正十二角形"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 57,
@@ -712,7 +768,8 @@
       "5cmと12cm",
       "9cmと12cm"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 58,
@@ -726,7 +783,8 @@
       "目の和が6になる",
       "目の和が7になる"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 59,
@@ -739,7 +797,8 @@
       "2、5、10",
       "1、6、11"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 60,
@@ -752,7 +811,8 @@
       "紫外線",
       "X線"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 61,
@@ -765,7 +825,8 @@
       "秒速3m",
       "秒速1m"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 62,
@@ -779,7 +840,8 @@
       "300K",
       "100℃"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 63,
@@ -792,7 +854,8 @@
       "青色光",
       "紫色光"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 64,
@@ -805,7 +868,8 @@
       "N殻",
       "O殻"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 65,
@@ -819,7 +883,8 @@
       "塩素",
       "フッ素"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 66,
@@ -832,7 +897,8 @@
       "NO2",
       "HNO3"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 67,
@@ -844,7 +910,8 @@
       "臭素",
       "ヨウ素"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 68,
@@ -857,7 +924,8 @@
       "エタン",
       "プロパン"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 69,
@@ -871,7 +939,8 @@
       "酢酸",
       "グルコース"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 70,
@@ -883,7 +952,8 @@
       "G2期",
       "M期"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 71,
@@ -895,7 +965,8 @@
       "クエン酸回路",
       "電子伝達系"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 72,
@@ -907,7 +978,8 @@
       "分泌小胞",
       "細胞膜"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 73,
@@ -922,7 +994,8 @@
       "B型",
       "O型"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 74,
@@ -937,7 +1010,8 @@
       "鋼玉",
       "ダイヤモンド"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 75,
@@ -950,7 +1024,8 @@
       "sin60°",
       "sin90°"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 76,
@@ -964,7 +1039,8 @@
       "cos120°",
       "cos180°"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 77,
@@ -977,7 +1053,8 @@
       "2¹",
       "2³"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 78,
@@ -990,7 +1067,8 @@
       "log₂4",
       "log₂8"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 79,
@@ -1003,7 +1081,8 @@
       "ネイピア数",
       "円周率"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 80,
@@ -1017,7 +1096,8 @@
       "2π/3",
       "π"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 81,
@@ -1030,7 +1110,8 @@
       "y＝x²－4x",
       "y＝x²－8x"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 82,
@@ -1044,7 +1125,8 @@
       "6!",
       "7!"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 83,
@@ -1057,7 +1139,8 @@
       "₄P₃",
       "₅P₃"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 84,
@@ -1070,7 +1153,8 @@
       "₆C₃",
       "₇C₃"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 85,
@@ -1083,7 +1167,8 @@
       "y＝x³",
       "y＝x⁴"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 86,
@@ -1096,7 +1181,8 @@
       "y＝x",
       "y＝1"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 87,
@@ -1109,7 +1195,8 @@
       "3＋2i",
       "3＋4i"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 88,
@@ -1122,7 +1209,8 @@
       "aₙ＝2ⁿ",
       "aₙ＝3ⁿ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 89,
@@ -1135,7 +1223,8 @@
       "1、5、9",
       "0、5、10"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 90,
@@ -1149,7 +1238,8 @@
       "ギガバイト",
       "テラバイト"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 91,
@@ -1163,7 +1253,8 @@
       "101",
       "110"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 92,
@@ -1174,7 +1265,8 @@
       "処理",
       "出力"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 93,
@@ -1186,7 +1278,8 @@
       "入力内容を確認する",
       "送信ボタンを押す"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 94,
@@ -1199,7 +1292,8 @@
       "画像データを読み出す",
       "画面に表示する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 95,
@@ -1212,7 +1306,8 @@
       "1920×1080",
       "3840×2160"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 96,
@@ -1225,7 +1320,8 @@
       "100Mbps",
       "1Gbps"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 97,
@@ -1237,7 +1333,8 @@
       "サーバーからデータを受け取る",
       "Webページを表示する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 98,
@@ -1250,7 +1347,8 @@
       "12文字",
       "16文字"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 99,
@@ -1263,7 +1361,8 @@
       "1GB",
       "2TB"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 100,
@@ -1276,7 +1375,8 @@
       "照明に点灯命令を送る",
       "照明が点灯する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 101,
@@ -1288,7 +1388,8 @@
       "動作命令を出す",
       "モーターが回転する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 102,
@@ -1300,7 +1401,8 @@
       "プログラムを作成する",
       "動作を確認する"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 103,
@@ -1312,7 +1414,8 @@
       "計算結果をxに代入する",
       "xの値を表示する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 104,
@@ -1324,7 +1427,8 @@
       "iの値を表示する",
       "iに1を加える"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 105,
@@ -1336,7 +1440,8 @@
       "余りが0か判定する",
       "判定結果を表示する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 106,
@@ -1349,7 +1454,8 @@
       "8ビット",
       "16ビット"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 107,
@@ -1362,7 +1468,8 @@
       "1001",
       "1110"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 108,
@@ -1375,7 +1482,8 @@
       "4B",
       "64bit"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 109,
@@ -1388,7 +1496,8 @@
       "65536色",
       "約1677万色"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 110,
@@ -1400,7 +1509,8 @@
       "保存したファイルをコピーする",
       "別の記憶装置に貼り付ける"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 111,
@@ -1412,7 +1522,8 @@
       "停止命令を出す",
       "モーターが停止する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 112,
@@ -1424,7 +1535,8 @@
       "10Mbpsで送信",
       "1Mbpsで送信"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 113,
@@ -1437,7 +1549,8 @@
       "ファイルを受信する",
       "ファイルを展開する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 114,
@@ -1450,7 +1563,8 @@
       "B10",
       "B20"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 115,
@@ -1463,7 +1577,8 @@
       "H3",
       "K3"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 116,
@@ -1475,7 +1590,8 @@
       "利用許可を得る",
       "画像を作品に組み込む"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 117,
@@ -1488,7 +1604,8 @@
       "400×200画素",
       "400×400画素"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 118,
@@ -1501,7 +1618,8 @@
       "16",
       "32"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 119,
@@ -1514,7 +1632,8 @@
       "認証成功の応答を受け取る",
       "ログイン後の画面を表示する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 120,
@@ -1528,7 +1647,8 @@
       "1A",
       "FF"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 121,
@@ -1541,7 +1661,8 @@
       "1111(2進数)",
       "12(16進数)"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 122,
@@ -1552,7 +1673,8 @@
       "量子化",
       "符号化"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 123,
@@ -1566,7 +1688,8 @@
       "48kHz",
       "96kHz"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 124,
@@ -1579,7 +1702,8 @@
       "16ビット",
       "24ビット"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 125,
@@ -1592,7 +1716,8 @@
       "44.1kHz・16bit",
       "48kHz・24bit"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 126,
@@ -1605,7 +1730,8 @@
       "200×200・24bit",
       "400×400・24bit"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 127,
@@ -1618,7 +1744,8 @@
       "16ビット",
       "32ビット"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 128,
@@ -1632,7 +1759,8 @@
       "00000001",
       "01111111"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 129,
@@ -1643,7 +1771,8 @@
       "AND",
       "OR"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 130,
@@ -1654,7 +1783,8 @@
       "XOR",
       "OR"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 131,
@@ -1666,7 +1796,8 @@
       "主記憶装置",
       "補助記憶装置"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 132,
@@ -1677,7 +1808,8 @@
       "命令の解読",
       "命令の実行"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 133,
@@ -1690,7 +1822,8 @@
       "4番目の要素を調べる",
       "5番目の要素を調べる"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 134,
@@ -1703,7 +1836,8 @@
       "22",
       "23"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 135,
@@ -1714,7 +1848,8 @@
       "5と1",
       "5と4"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 136,
@@ -1728,7 +1863,8 @@
       "O(n²)",
       "O(2ⁿ)"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 137,
@@ -1740,7 +1876,8 @@
       "B",
       "A"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 138,
@@ -1752,7 +1889,8 @@
       "C",
       "D"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 139,
@@ -1764,7 +1902,8 @@
       "トランスポート層",
       "アプリケーション層"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 140,
@@ -1779,7 +1918,8 @@
       "プレゼンテーション層",
       "アプリケーション層"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 141,
@@ -1791,7 +1931,8 @@
       "IPアドレスを取得する",
       "取得したIPアドレスに接続する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 142,
@@ -1804,7 +1945,8 @@
       "受信者が暗号文を受け取る",
       "受信者の秘密鍵で復号する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 143,
@@ -1817,7 +1959,8 @@
       "データと署名を受信する",
       "公開鍵を用いて署名を検証する"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 144,
@@ -1830,7 +1973,8 @@
       "0.5Gbps",
       "2Gbps"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 145,
@@ -1843,7 +1987,8 @@
       "100MBから50MB",
       "200MBから160MB"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 146,
@@ -1856,7 +2001,8 @@
       "-0.7",
       "0.9"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 147,
@@ -1869,7 +2015,8 @@
       "Analysis",
       "Conclusion"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 148,
@@ -1881,7 +2028,8 @@
       "内部の点の割合を求める",
       "割合を4倍して円周率を推定する"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 149,
@@ -1894,7 +2042,8 @@
       "2、5、8",
       "0、5、10"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 150,
@@ -1908,7 +2057,8 @@
       "n²",
       "2ⁿ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 151,
@@ -1921,6 +2071,7 @@
       "実数",
       "複素数"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   }
 ]

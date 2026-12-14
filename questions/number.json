@@ -72,5 +72,189 @@
     "image": "../images/math/log_2.png",
     "difficulty": "HARD",
     "author": "びぶ*´"
+  },
+  {
+    "id": 10,
+    "type": "NUMBER",
+    "question": "1気圧のもとで水が氷にとけ始める温度は何℃？\n数字で答えなさい",
+    "answer": "0",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 11,
+    "type": "NUMBER",
+    "question": "太陽系の惑星の数は全部でいくつ？\n数字で答えなさい",
+    "answer": "8",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 12,
+    "type": "NUMBER",
+    "question": "うるう年でない1年は何日？\n数字で答えなさい",
+    "answer": "365",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 13,
+    "type": "NUMBER",
+    "question": "うるう年である1年は何日？\n数字で答えなさい",
+    "answer": "366",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 14,
+    "type": "NUMBER",
+    "question": "昆虫のあしは全部で何本？\n数字で答えなさい",
+    "answer": "6",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 15,
+    "type": "NUMBER",
+    "question": "小学校理科において、植物の葉にある\n気孔が開閉するのを助ける「孔辺細胞」\nは、1つの気孔につき何個ある？\n数字で答えなさい",
+    "answer": "2",
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 16,
+    "type": "NUMBER",
+    "question": "1気圧のもとで水が沸騰する温度は何℃？\n数字で答えなさい",
+    "answer": "100",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 17,
+    "type": "NUMBER",
+    "question": "1リットルは何ミリリットル？\n数字で答えなさい",
+    "answer": "1000",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 18,
+    "type": "NUMBER",
+    "question": "物理において、電流の単位である\nアンペアを表す単位記号は何？",
+    "answer": "A",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 19,
+    "type": "NUMBER",
+    "question": "物理において、電圧の単位である\nボルトを表す単位記号は何？",
+    "answer": "V",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 20,
+    "type": "NUMBER",
+    "question": "日本の気象庁が定める震度階級は全部で\n何段階？数字で答えなさい",
+    "answer": "10",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 21,
+    "type": "NUMBER",
+    "question": "ヒトの体細胞の染色体の数は全部で何本？\n数字で答えなさい",
+    "answer": "46",
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 22,
+    "type": "NUMBER",
+    "question": "物理において、10Vの電圧を加えたとき\n2Aの電流が流れる抵抗は何Ω？\n数字で答えなさい",
+    "answer": "5",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 23,
+    "type": "NUMBER",
+    "question": "2進数の10110を10進数に変換するといくつ？\n数字で答えなさい",
+    "answer": "22",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 24,
+    "type": "NUMBER",
+    "question": "10進数の13を2進数で表すとどうなる？\n半角数字のみで答えなさい",
+    "answer": "1101",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 25,
+    "type": "NUMBER",
+    "question": "16進数の3Aを10進数に変換するといくつ？\n数字で答えなさい",
+    "answer": "58",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 26,
+    "type": "NUMBER",
+    "question": "6ビットのデジタル信号で\n区別できる状態は最大で何通り？\n数字で答えなさい",
+    "answer": "64",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 27,
+    "type": "NUMBER",
+    "question": "1枚の画像に256色の色を使う場合、1画素あたり\n最低何ビットの情報が要る？\n数字で答えなさい",
+    "answer": "8",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 28,
+    "type": "NUMBER",
+    "question": "1秒間に8000回サンプリングし、1回あたり\n8ビットで量子化する音声データは\n1秒あたり何ビットになる？\n数字で答えなさい",
+    "answer": "64000",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 29,
+    "type": "NUMBER",
+    "question": "2つの入力A、Bの排他的論理和（XOR）で、\nA=1、B=1のとき出力は何になる？\n数字で答えなさい",
+    "answer": "0",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 30,
+    "type": "NUMBER",
+    "question": "要素数が10の配列で添字が0から始まるとき、\n最後の要素の添字はいくつ？\n数字で答えなさい",
+    "answer": "9",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 31,
+    "type": "NUMBER",
+    "question": "16段階の明るさを表す階調表現をする場合、\n1画素あたり最低何ビット必要になる？\n数字で答えなさい",
+    "answer": "4",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 32,
+    "type": "NUMBER",
+    "question": "2行3列の2次元配列に格納されている\n要素の総数はいくつ？数字で答えなさい",
+    "answer": "6",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   }
 ]

@@ -9,7 +9,8 @@
       "七七",
       "六六"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
@@ -21,7 +22,8 @@
       "円接",
       "関割"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
@@ -33,7 +35,8 @@
       "円接",
       "関割"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -45,7 +48,8 @@
       "円弦",
       "関割"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
@@ -57,7 +61,8 @@
       "ソラテキフム",
       "ネリワコサド"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
@@ -69,7 +74,8 @@
       "542",
       "897"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
@@ -81,7 +87,8 @@
       "センチ",
       "アール"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -93,7 +100,8 @@
       "GCA",
       "CAU"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -105,7 +113,8 @@
       "燃焼",
       "中和"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
@@ -117,7 +126,8 @@
       "燃焼",
       "中和"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 11,
@@ -129,7 +139,8 @@
       "燃焼",
       "還元"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 12,
@@ -141,7 +152,8 @@
       "還元",
       "中和"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 13,
@@ -153,7 +165,8 @@
       "融解",
       "蒸発"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 14,
@@ -165,7 +178,8 @@
       "融解",
       "蒸発"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 15,
@@ -177,7 +191,8 @@
       "凝固",
       "昇華"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 16,
@@ -189,7 +204,8 @@
       "凝固",
       "昇華"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 17,
@@ -201,7 +217,8 @@
       "屈曲",
       "反射"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 18,
@@ -213,7 +230,8 @@
       "屈曲",
       "反射"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 19,
@@ -225,7 +243,8 @@
       "屈曲",
       "干渉"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 20,
@@ -237,7 +256,8 @@
       "反射",
       "干渉"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 21,
@@ -249,7 +269,8 @@
       "電磁石",
       "半導体"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 22,
@@ -261,7 +282,8 @@
       "半導体",
       "真空管"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 23,
@@ -273,7 +295,8 @@
       "電磁石",
       "真空管"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 24,
@@ -285,7 +308,8 @@
       "電磁石",
       "真空管"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 25,
@@ -297,7 +321,8 @@
       "可用",
       "脆弱"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 26,
@@ -309,7 +334,8 @@
       "可用",
       "脆弱"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 27,
@@ -321,7 +347,8 @@
       "完全",
       "脆弱"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 28,
@@ -333,7 +360,8 @@
       "知識",
       "本人"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 29,
@@ -345,7 +373,8 @@
       "所持",
       "本人"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 30,
@@ -357,7 +386,8 @@
       "所持",
       "本人"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 31,
@@ -369,7 +399,8 @@
       "ヘルツ",
       "アール"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 32,
@@ -381,7 +412,8 @@
       "ヘルツ",
       "センチ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 33,
@@ -393,7 +425,8 @@
       "ギリ",
       "テラ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 34,
@@ -405,7 +438,8 @@
       "ギリ",
       "テラ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 35,
@@ -417,7 +451,8 @@
       "メリ",
       "テラ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 36,
@@ -429,7 +464,8 @@
       "メリ",
       "ギガ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 37,
@@ -441,7 +477,8 @@
       "ナノ",
       "ヨタ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 38,
@@ -453,7 +490,8 @@
       "ナノ",
       "ヨタ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 39,
@@ -465,7 +503,8 @@
       "ミリ",
       "ヨタ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 40,
@@ -477,7 +516,8 @@
       "ミリ",
       "ナノ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 41,
@@ -489,7 +529,8 @@
       "ムリ",
       "メレ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 42,
@@ -501,6 +542,7 @@
       "ヘルツ",
       "センチ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   }
 ]

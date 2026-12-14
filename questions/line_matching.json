@@ -13,7 +13,8 @@
       "ボウフラ",
       "ウジ"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
@@ -31,7 +32,8 @@
       "秋",
       "冬"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
@@ -51,7 +53,8 @@
       "舌",
       "皮膚"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -69,7 +72,8 @@
       "光を受けて養分を作る",
       "受粉に関わる"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
@@ -87,7 +91,8 @@
       "秋",
       "冬"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
@@ -107,7 +112,8 @@
       "おおいぬ座",
       "オリオン座"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
@@ -123,7 +129,8 @@
       "空気中に最も多い",
       "石灰水を白く濁らせる"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -139,7 +146,8 @@
       "酸性",
       "アルカリ性"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -155,7 +163,8 @@
       "力を加える点",
       "物体に力が働く点"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
@@ -171,7 +180,8 @@
       "土や石を運ぶ",
       "土や石を積もらせる"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 11,
@@ -189,7 +199,8 @@
       "右半分が明るい半月",
       "左半分が明るい半月"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 12,
@@ -207,7 +218,8 @@
       "アルカリ性の確認",
       "酸性の確認"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 13,
@@ -223,7 +235,8 @@
       "約0.06〜2mm",
       "約0.06mm未満"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 14,
@@ -243,7 +256,8 @@
       "アンモニア",
       "塩化水素"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 15,
@@ -261,7 +275,8 @@
       "熱",
       "音"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 16,
@@ -279,7 +294,8 @@
       "乗法",
       "除法"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 17,
@@ -297,7 +313,8 @@
       "10mm",
       "0.1cm"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 18,
@@ -315,7 +332,8 @@
       "24時間",
       "7日"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 19,
@@ -335,7 +353,8 @@
       "0.2",
       "0.6"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 20,
@@ -355,7 +374,8 @@
       "100%",
       "150%"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 21,
@@ -375,7 +395,8 @@
       "2割5分",
       "8割2分"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 22,
@@ -395,7 +416,8 @@
       "720度",
       "1080度"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 23,
@@ -413,7 +435,8 @@
       "10個",
       "12個"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 24,
@@ -431,7 +454,8 @@
       "15本",
       "18本"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 25,
@@ -451,7 +475,8 @@
       "6本",
       "8本"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 26,
@@ -469,7 +494,8 @@
       "共通する約数",
       "共通する倍数"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 27,
@@ -489,7 +515,8 @@
       "7",
       "3"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 28,
@@ -509,7 +536,8 @@
       "30",
       "56"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 29,
@@ -529,7 +557,8 @@
       "100m²",
       "100mm²"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 30,
@@ -545,7 +574,8 @@
       "速さ×時間",
       "道のり÷速さ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 31,
@@ -565,7 +595,8 @@
       "S",
       "Mg"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 32,
@@ -585,7 +616,8 @@
       "HCl",
       "NaHCO3"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 33,
@@ -605,7 +637,8 @@
       "OH⁻",
       "SO₄²⁻"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 34,
@@ -621,7 +654,8 @@
       "電荷を持たない",
       "負の電荷を持つ"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 35,
@@ -637,7 +671,8 @@
       "水の電気分解",
       "塩酸と水酸化Naの反応"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 36,
@@ -653,7 +688,8 @@
       "閃緑岩",
       "斑れい岩"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 37,
@@ -669,7 +705,8 @@
       "白色や桃色の柱状",
       "黒色で薄くはがれる"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 38,
@@ -687,7 +724,8 @@
       "各地点の揺れの強さ",
       "地震そのものの規模"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 39,
@@ -705,7 +743,8 @@
       "前線がほぼ移動しない",
       "寒冷前線が追いつく"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 40,
@@ -723,7 +762,8 @@
       "血液の凝固に関わる",
       "養分や不要物を運ぶ"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 41,
@@ -741,7 +781,8 @@
       "肝臓",
       "すい臓"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 42,
@@ -759,7 +800,8 @@
       "ヘテロ接合で現れる形質",
       "ヘテロ接合で隠れる形質"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 43,
@@ -777,7 +819,8 @@
       "ジャガイモの増殖",
       "酵母の増殖"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 44,
@@ -795,7 +838,8 @@
       "電圧×電流",
       "電圧÷電流"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 45,
@@ -815,7 +859,8 @@
       "太陽から届く光",
       "高温の物体が持つ熱"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 46,
@@ -835,7 +880,8 @@
       "9",
       "0"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 47,
@@ -855,7 +901,8 @@
       "6",
       "-14"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 48,
@@ -875,7 +922,8 @@
       "12",
       "15"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 49,
@@ -895,7 +943,8 @@
       "2√5",
       "3√5"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 50,
@@ -915,7 +964,8 @@
       "x=6",
       "x=-1"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 51,
@@ -935,7 +985,8 @@
       "4",
       "-1"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 52,
@@ -955,7 +1006,8 @@
       "-1",
       "0"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 53,
@@ -975,7 +1027,8 @@
       "-8",
       "3"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 54,
@@ -993,7 +1046,8 @@
       "x²-16",
       "x²+6x+5"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 55,
@@ -1013,7 +1067,8 @@
       "(x+3)(x+4)",
       "(x+1)²"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 56,
@@ -1031,7 +1086,8 @@
       "x=3",
       "x=-1,-2"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 57,
@@ -1049,7 +1105,8 @@
       "同一平面上で交わらない",
       "直角に交わる"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 58,
@@ -1069,7 +1126,8 @@
       "中心を頂点とする角",
       "円周上に頂点を持つ角"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 59,
@@ -1089,7 +1147,8 @@
       "25",
       "10"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 60,
@@ -1109,7 +1168,8 @@
       "5/6",
       "2/3"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 61,
@@ -1129,7 +1189,8 @@
       "Pa",
       "F"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 62,
@@ -1149,7 +1210,8 @@
       "e",
       "R"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 63,
@@ -1169,7 +1231,8 @@
       "v²/r",
       "2π/T"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 64,
@@ -1187,7 +1250,8 @@
       "全圧=分圧の和",
       "PV=nRT"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 65,
@@ -1207,7 +1271,8 @@
       "橙赤色",
       "黄緑色"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 66,
@@ -1227,7 +1292,8 @@
       "-CO-",
       "-O-"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 67,
@@ -1247,7 +1313,8 @@
       "C6H6",
       "C7H8"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 68,
@@ -1265,7 +1332,8 @@
       "硫酸",
       "炭酸ナトリウム"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 69,
@@ -1285,7 +1353,8 @@
       "プロピレン",
       "イソプレン"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 70,
@@ -1303,7 +1372,8 @@
       "デオキシヌクレオチド",
       "リボヌクレオチド"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 71,
@@ -1321,7 +1391,8 @@
       "RNA→タンパク質",
       "RNA→DNA"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 72,
@@ -1341,7 +1412,8 @@
       "気孔の閉鎖",
       "果実の成熟促進"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 73,
@@ -1361,7 +1433,8 @@
       "トウヒ",
       "アカシア"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 74,
@@ -1379,7 +1452,8 @@
       "アンモナイト",
       "マンモス"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 75,
@@ -1397,7 +1471,8 @@
       "主に液体の鉄合金",
       "主に固体の鉄合金"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 76,
@@ -1417,7 +1492,8 @@
       "π/2",
       "π"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 77,
@@ -1437,7 +1513,8 @@
       "1",
       "√3"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 78,
@@ -1457,7 +1534,8 @@
       "0",
       "-1"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 79,
@@ -1477,7 +1555,8 @@
       "8",
       "1"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 80,
@@ -1497,7 +1576,8 @@
       "(1,0)",
       "(0,-5)"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 81,
@@ -1517,7 +1597,8 @@
       "-8",
       "9"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 82,
@@ -1537,7 +1618,8 @@
       "2i",
       "-2i"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 83,
@@ -1557,7 +1639,8 @@
       "15",
       "24"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 84,
@@ -1577,7 +1660,8 @@
       "3n",
       "n³"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 85,
@@ -1597,7 +1681,8 @@
       "eˣ",
       "1/x"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 86,
@@ -1617,7 +1702,8 @@
       "-cos x",
       "eˣ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 87,
@@ -1637,7 +1723,8 @@
       "0",
       "4"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 88,
@@ -1655,7 +1742,8 @@
       "双曲線",
       "放物線"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 89,
@@ -1675,7 +1763,8 @@
       "第3と第1四分位数の差",
       "分散の正の平方根"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 90,
@@ -1695,7 +1784,8 @@
       "3",
       "7"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 91,
@@ -1713,7 +1803,8 @@
       "-",
       "_"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 92,
@@ -1733,7 +1824,8 @@
       "計算や判断を行う",
       "各装置に指示を出す"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 93,
@@ -1751,7 +1843,8 @@
       "データの長期保存",
       "画像処理の高速化"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 94,
@@ -1769,7 +1862,8 @@
       "プレゼンソフト",
       "Webブラウザー"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 95,
@@ -1789,7 +1883,8 @@
       "動画",
       "圧縮ファイル"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 96,
@@ -1805,7 +1900,8 @@
       "光学記録",
       "半導体記録"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 97,
@@ -1821,7 +1917,8 @@
       "LAN内の機器を接続",
       "通信信号の変換"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 98,
@@ -1839,7 +1936,8 @@
       "無線LANの規格",
       "近距離無線通信規格"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 99,
@@ -1857,7 +1955,8 @@
       "通信機器の論理的住所",
       "Web資源の所在"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 100,
@@ -1875,7 +1974,8 @@
       "予備データの保存",
       "利用権限の制限"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 101,
@@ -1891,7 +1991,8 @@
       "データを人質にする",
       "利用者の情報を収集"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 102,
@@ -1909,7 +2010,8 @@
       "顔の特徴",
       "血管の模様"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 103,
@@ -1927,7 +2029,8 @@
       "商品などの目印",
       "物品などのデザイン"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 104,
@@ -1945,7 +2048,8 @@
       "Web情報の検索",
       "オンラインでの保存"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 105,
@@ -1965,7 +2069,8 @@
       "5",
       "7"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 106,
@@ -1983,7 +2088,8 @@
       "32ビット",
       "64ビット"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 107,
@@ -2001,7 +2107,8 @@
       "1000MB",
       "1000GB"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 108,
@@ -2017,7 +2124,8 @@
       "画像の細かさの指標",
       "明暗などの段階"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 109,
@@ -2033,7 +2141,8 @@
       "緑",
       "青"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 110,
@@ -2051,7 +2160,8 @@
       "マゼンタ",
       "白"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 111,
@@ -2071,7 +2181,8 @@
       "処理の流れ",
       "入出力"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 112,
@@ -2089,7 +2200,8 @@
       "真偽を判定する式",
       "まとめられた処理"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 113,
@@ -2109,7 +2221,8 @@
       "以下",
       "以上"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 114,
@@ -2125,7 +2238,8 @@
       "少なくとも一方が真",
       "真偽を反転する"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 115,
@@ -2143,7 +2257,8 @@
       "電子体温計",
       "自動調光装置"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 116,
@@ -2159,7 +2274,8 @@
       "動作を判断する",
       "指示に従い動作する"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 117,
@@ -2177,7 +2293,8 @@
       "縦方向の並び",
       "表を構成する作業面"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 118,
@@ -2197,7 +2314,8 @@
       "最小値",
       "数値の個数"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 119,
@@ -2217,7 +2335,8 @@
       "最上位の見出し",
       "改行"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 120,
@@ -2235,7 +2354,8 @@
       "情報通信技術",
       "衛星測位システム"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 121,
@@ -2251,7 +2371,8 @@
       "利用のしやすさへの配慮",
       "使いやすさ"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 122,
@@ -2271,7 +2392,8 @@
       "16",
       "21"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 123,
@@ -2291,7 +2413,8 @@
       "31",
       "255"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 124,
@@ -2311,7 +2434,8 @@
       "1100",
       "1111"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 125,
@@ -2331,7 +2455,8 @@
       "256通り",
       "1024通り"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 126,
@@ -2351,7 +2476,8 @@
       "少なくとも一方が0",
       "両方の入力が0"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 127,
@@ -2367,7 +2493,8 @@
       "値を離散的な段階に変換",
       "値をビット列に変換"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 128,
@@ -2385,7 +2512,8 @@
       "32KB",
       "96KB"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 129,
@@ -2405,7 +2533,8 @@
       "白",
       "黒"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 130,
@@ -2421,7 +2550,8 @@
       "日本語向けの文字コード",
       "1〜4バイトで表現"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 131,
@@ -2437,7 +2567,8 @@
       "完全復元できない圧縮",
       "圧縮データを展開"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 132,
@@ -2457,7 +2588,8 @@
       "名前とIPの対応",
       "IP設定の自動配布"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 133,
@@ -2477,7 +2609,8 @@
       "25",
       "22"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 134,
@@ -2495,7 +2628,8 @@
       "IP",
       "Ethernet"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 135,
@@ -2511,7 +2645,8 @@
       "情報の正確さを維持",
       "必要な時に利用可能"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 136,
@@ -2527,7 +2662,8 @@
       "公開鍵と秘密鍵を使用",
       "固定長の値を生成"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 137,
@@ -2545,7 +2681,8 @@
       "改ざんや署名者の確認",
       "異なる認証要素の併用"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 138,
@@ -2563,7 +2700,8 @@
       "\"Hello\"",
       "true"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 139,
@@ -2583,7 +2721,8 @@
       "剰余",
       "累乗"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 140,
@@ -2603,7 +2742,8 @@
       "整数に変換する",
       "文字列に変換する"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 141,
@@ -2623,7 +2763,8 @@
       "関数の戻り値を指定",
       "ループから抜ける"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 142,
@@ -2641,7 +2782,8 @@
       "階層的な構造",
       "添字で要素を参照"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 143,
@@ -2659,7 +2801,8 @@
       "隣接要素を交換する",
       "最小値を順に選ぶ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 144,
@@ -2677,7 +2820,8 @@
       "O(n²)",
       "O(n log n)"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 145,
@@ -2697,7 +2841,8 @@
       "行を一意に識別する鍵",
       "他の表を参照する鍵"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 146,
@@ -2717,7 +2862,8 @@
       "データの削除",
       "表などの作成"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 147,
@@ -2735,7 +2881,8 @@
       "データのグループ化",
       "集計後の抽出条件"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 148,
@@ -2753,7 +2900,8 @@
       "摂氏温度",
       "物体の質量"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 149,
@@ -2771,7 +2919,8 @@
       "四分位数などを見る",
       "複数項目の特徴を比較"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 150,
@@ -2787,7 +2936,8 @@
       "データの構造を発見",
       "報酬をもとに学習"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 151,
@@ -2805,6 +2955,7 @@
       "動的な処理を実装",
       "データベースを操作"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   }
 ]

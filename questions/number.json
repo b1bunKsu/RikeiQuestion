@@ -4,49 +4,56 @@
     "type": "NUMBER",
     "question": "化学において、アンモニアの化学式を\n英数字で答えなさい",
     "answer": "NH3",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
     "type": "NUMBER",
     "question": "数学において、正六角形の内角の和は\n何度になる？数字で答えなさい",
     "answer": "720",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
     "type": "NUMBER",
     "question": "数学において、2の10乗はいくつ？\n数字で答えなさい",
     "answer": "1024",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
     "type": "NUMBER",
     "question": "生物学において、細胞内でエネルギーの\n受け渡しに使われるアデノシン三リン酸を\n表す3文字の略称は何？",
     "answer": "ATP",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
     "type": "NUMBER",
     "question": "数学において、2進数の101101を\n10進数に変換するといくつ？",
     "answer": "45",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
     "type": "NUMBER",
     "question": "物理学において、仕事率のSI単位である\nワットを表す単位記号は何？",
     "answer": "W",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
     "type": "NUMBER",
     "question": "7の階乗を計算するといくつになる？\n数字で答えなさい",
     "answer": "5040",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -54,7 +61,8 @@
     "question": "これを計算するといくつ？\n数字で答えなさい",
     "answer": "3",
     "image": "../images/math/log_1.png",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -62,6 +70,7 @@
     "question": "これを計算するといくつ？\n数字で答えなさい",
     "answer": "6",
     "image": "../images/math/log_2.png",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   }
 ]

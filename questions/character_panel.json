@@ -16,7 +16,8 @@
       "倍",
       "方"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
@@ -35,7 +36,8 @@
       "倍",
       "部"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
@@ -54,7 +56,8 @@
       "酸",
       "窒"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -73,7 +76,8 @@
       "物",
       "体"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
@@ -92,7 +96,8 @@
       "力",
       "線"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
@@ -111,7 +116,8 @@
       "力",
       "線"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
@@ -130,7 +136,8 @@
       "胞",
       "糸"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -149,7 +156,8 @@
       "然",
       "気"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -168,7 +176,8 @@
       "動",
       "熱"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
@@ -187,7 +196,8 @@
       "辺",
       "長"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 11,
@@ -206,7 +216,8 @@
       "熱",
       "温"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 12,
@@ -225,7 +236,8 @@
       "幅",
       "源"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 13,
@@ -244,7 +256,8 @@
       "溝",
       "説"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 14,
@@ -263,7 +276,8 @@
       "進",
       "化"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 15,
@@ -282,7 +296,8 @@
       "塩",
       "基"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 16,
@@ -301,7 +316,8 @@
       "間",
       "期"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 17,
@@ -320,7 +336,8 @@
       "属",
       "性"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 18,
@@ -339,7 +356,8 @@
       "夜",
       "空"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 19,
@@ -378,7 +396,8 @@
       "均",
       "線"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 21,
@@ -397,7 +416,8 @@
       "均",
       "線"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 22,
@@ -416,7 +436,8 @@
       "手",
       "掌"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 23,
@@ -435,7 +456,8 @@
       "サ",
       "ル"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 24,
@@ -454,7 +476,8 @@
       "オ",
       "ス"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 25,
@@ -473,7 +496,8 @@
       "イ",
       "ル"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 26,
@@ -492,7 +516,8 @@
       "ト",
       "ル"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 27,
@@ -511,7 +536,8 @@
       "ル",
       "パ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 28,
@@ -530,7 +556,8 @@
       "ケ",
       "ン"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 29,
@@ -549,7 +576,8 @@
       "メ",
       "ア"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 30,
@@ -568,7 +596,8 @@
       "メ",
       "ア"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 31,
@@ -587,7 +616,8 @@
       "ン",
       "ア"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 32,
@@ -606,7 +636,8 @@
       "ン",
       "ド"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 33,
@@ -625,7 +656,8 @@
       "古",
       "期"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 34,
@@ -644,7 +676,8 @@
       "和",
       "角"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 35,
@@ -663,7 +696,8 @@
       "転",
       "子"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 36,
@@ -682,7 +716,8 @@
       "数",
       "曲"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 37,
@@ -701,7 +736,8 @@
       "数",
       "剰"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 38,
@@ -720,7 +756,8 @@
       "数",
       "剰"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 39,
@@ -739,7 +776,8 @@
       "円",
       "関"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 40,
@@ -758,7 +796,8 @@
       "曲",
       "線"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 41,
@@ -777,7 +816,8 @@
       "楕",
       "偏"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 42,
@@ -796,7 +836,8 @@
       "フ",
       "マ"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 43,
@@ -815,7 +856,8 @@
       "明",
       "式"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 44,
@@ -834,7 +876,8 @@
       "化",
       "性"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 45,
@@ -853,7 +896,8 @@
       "移",
       "帯"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 46,
@@ -872,7 +916,8 @@
       "線",
       "形"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 47,
@@ -891,7 +936,8 @@
       "線",
       "形"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 48,
@@ -910,7 +956,8 @@
       "字",
       "雷"
     ],
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 49,
@@ -929,7 +976,8 @@
       "網",
       "膜"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 50,
@@ -948,7 +996,8 @@
       "信",
       "号"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 51,
@@ -967,7 +1016,8 @@
       "形",
       "極"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 52,
@@ -986,7 +1036,8 @@
       "形",
       "極"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 53,
@@ -1005,7 +1056,8 @@
       "抵",
       "抗"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 54,
@@ -1024,7 +1076,8 @@
       "上",
       "逆"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 55,
@@ -1043,7 +1096,8 @@
       "な",
       "除"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 56,
@@ -1062,7 +1116,8 @@
       "ス",
       "ト"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 57,
@@ -1081,7 +1136,8 @@
       "中",
       "心"
     ],
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 58,
@@ -1100,6 +1156,7 @@
       "中",
       "心"
     ],
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   }
 ]

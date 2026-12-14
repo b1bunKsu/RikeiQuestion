@@ -3,592 +3,808 @@
     "id": 1,
     "type": "CUBE",
     "question": "キャベツなどの葉に卵を産む、\n白い翅を持つチョウ",
+    "author": "びぶ*´",
     "answer": "モンシロチョウ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 2,
     "type": "CUBE",
     "question": "発達した大あごを持ち、その形が\n武士のかぶとの飾りに似ている昆虫",
+    "author": "びぶ*´",
     "answer": "クワガタムシ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 3,
     "type": "CUBE",
     "question": "丸みを帯びた体を持ち、\nアブラムシを食べる種類も多い昆虫",
+    "author": "びぶ*´",
     "answer": "テントウムシ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 4,
     "type": "CUBE",
     "question": "卵からかえったカエルの幼生",
+    "author": "びぶ*´",
     "answer": "オタマジャクシ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 5,
     "type": "CUBE",
     "question": "小学校の理科で種子の発芽条件を\n調べる実験によく使われるマメ科の植物",
+    "author": "びぶ*´",
     "answer": "インゲンマメ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 6,
     "type": "CUBE",
     "question": "熟した果実に触れるとはじけて種子を飛ばす、\nツリフネソウ科の植物",
+    "author": "びぶ*´",
     "answer": "ホウセンカ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 7,
     "type": "CUBE",
     "question": "地下の茎にでんぷんを蓄える、ナス科の植物",
+    "author": "びぶ*´",
     "answer": "ジャガイモ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 8,
     "type": "CUBE",
     "question": "缶や箔などの材料に使われる、\n元素記号Alで表される軽い金属",
+    "author": "びぶ*´",
     "answer": "アルミニウム",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 9,
     "type": "CUBE",
     "question": "電気を蓄えたり放出したりすることができる\n電子部品",
+    "author": "びぶ*´",
     "answer": "コンデンサー",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 10,
     "type": "CUBE",
     "question": "少量の液体を吸い取ったり、\n滴下したりするための実験器具",
+    "author": "びぶ*´",
     "answer": "スポイト",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 11,
     "type": "CUBE",
     "question": "酸性やアルカリ性を調べるための\n試験紙に使われる色素",
+    "author": "びぶ*´",
     "answer": "リトマス",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 12,
     "type": "CUBE",
     "question": "オリオン座にある赤色の恒星で、\n冬の大三角を構成する星の一つ",
+    "author": "びぶ*´",
     "answer": "ベテルギウス",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 13,
     "type": "CUBE",
     "question": "わし座の一等星で、\n七夕の彦星として知られる恒星",
+    "author": "びぶ*´",
     "answer": "アルタイル",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 14,
     "type": "CUBE",
     "question": "渦巻き状の殻を持ち、\n中生代の示準化石として知られる生物",
+    "author": "びぶ*´",
     "answer": "アンモナイト",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 15,
     "type": "CUBE",
     "question": "古生代に繁栄した、体が縦に三つの部分に\n分かれて見える節足動物",
+    "author": "びぶ*´",
     "answer": "サンヨウチュウ",
-    "difficulty": "HARD",
-    "author": "びぶ*´"
+    "difficulty": "HARD"
   },
   {
     "id": 16,
     "type": "CUBE",
     "question": "植物が光のエネルギーを利用して、\n二酸化炭素と水から養分を作る働き",
+    "author": "びぶ*´",
     "answer": "こうごうせい",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 17,
     "type": "CUBE",
     "question": "植物の葉などから、\n水分が水蒸気となって放出される現象",
+    "author": "びぶ*´",
     "answer": "じょうさん",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 18,
     "type": "CUBE",
     "question": "石灰水を白く濁らせる性質を持ち、\n人間の呼気にも含まれる気体",
+    "author": "びぶ*´",
     "answer": "にさんかたんそ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 19,
     "type": "CUBE",
     "question": "鉄心に巻いた導線に電流を流すことで\n磁力を発生させる装置",
+    "author": "びぶ*´",
     "answer": "でんじしゃく",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 20,
     "type": "CUBE",
     "question": "乾電池と導線を使った電気回路の\n実験などで用いられる小型の電球",
+    "author": "びぶ*´",
     "answer": "まめでんきゅう",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 21,
     "type": "CUBE",
     "question": "電気回路において、電池や電球などを\n枝分かれのない一つの経路につなぐ方法",
+    "author": "びぶ*´",
     "answer": "ちょくれつ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 22,
     "type": "CUBE",
     "question": "液体の内部からも気泡が発生し、\n盛んに気体へと変化する現象",
+    "author": "びぶ*´",
     "answer": "ふっとう",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 23,
     "type": "CUBE",
     "question": "天の北極付近に位置し、\n北の方角を知る目印となる恒星",
+    "author": "びぶ*´",
     "answer": "ほっきょくせい",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 24,
     "type": "CUBE",
     "question": "入道雲とも呼ばれ、雷や激しい雨を\nもたらすことがある雲",
+    "author": "びぶ*´",
     "answer": "せきらんうん",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 25,
     "type": "CUBE",
     "question": "ある位の数字が4以下なら切り捨て、\n5以上なら切り上げる方法",
+    "author": "びぶ*´",
     "answer": "ししゃごにゅう",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 26,
     "type": "CUBE",
     "question": "円周の長さを直径で割った値で、\nおよそ3.14となる数",
+    "author": "びぶ*´",
     "answer": "えんしゅうりつ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 27,
     "type": "CUBE",
     "question": "6つの面が長方形または正方形である、\n箱のような形をした立体",
+    "author": "びぶ*´",
     "answer": "ちょくほうたい",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 28,
     "type": "CUBE",
     "question": "ある直線を折り目として折り返したとき、\n両側がぴったり重なる図形の性質",
+    "author": "びぶ*´",
     "answer": "せんたいしょう",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 29,
     "type": "CUBE",
     "question": "多角形において、隣り合わない\n二つの頂点を結んだ線分",
+    "author": "びぶ*´",
     "answer": "たいかくせん",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 30,
     "type": "CUBE",
     "question": "整数部分と真分数を組み合わせて表した分数",
+    "author": "びぶ*´",
     "answer": "たいぶんすう",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 31,
     "type": "CUBE",
     "question": "光が屈折して進むことなく、\n境界面ですべて反射する現象",
+    "author": "びぶ*´",
     "answer": "ぜんはんしゃ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 32,
     "type": "CUBE",
     "question": "コイルを貫く磁界の変化によって\n起電力が生じる現象",
+    "author": "びぶ*´",
     "answer": "でんじゆうどう",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 33,
     "type": "CUBE",
     "question": "電気エネルギーを利用して物質を\n化学的に分解する操作",
+    "author": "びぶ*´",
     "answer": "でんきぶんかい",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 34,
     "type": "CUBE",
     "question": "物質の溶解度の違いなどを利用して、\n溶液から再び結晶を取り出す操作",
+    "author": "びぶ*´",
     "answer": "さいけっしょう",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 35,
     "type": "CUBE",
     "question": "植物細胞などに存在し、光合成を行う細胞小器官",
+    "author": "びぶ*´",
     "answer": "ようりょくたい",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 36,
     "type": "CUBE",
     "question": "胚珠が子房に包まれていない植物の総称",
+    "author": "びぶ*´",
     "answer": "らししょくぶつ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 37,
     "type": "CUBE",
     "question": "生殖細胞の形成などに伴って行われる、\n染色体数が半分になる細胞分裂",
+    "author": "びぶ*´",
     "answer": "げんすうぶんれつ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 38,
     "type": "CUBE",
     "question": "生態系における生物同士の\n食べる・食べられるというつながり",
+    "author": "びぶ*´",
     "answer": "しょくもつれんさ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 39,
     "type": "CUBE",
     "question": "主に火山灰が堆積して固まることで\n形成される岩石",
+    "author": "びぶ*´",
     "answer": "ぎょうかいがん",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 40,
     "type": "CUBE",
     "question": "地層が形成された年代を推定するために\n用いられる化石",
+    "author": "びぶ*´",
     "answer": "しじゅんかせき",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 41,
     "type": "CUBE",
     "question": "寒冷前線が温暖前線に追いつくことで\n形成される前線",
+    "author": "びぶ*´",
     "answer": "へいそくぜんせん",
-    "difficulty": "HARD",
-    "author": "びぶ*´"
+    "difficulty": "HARD"
   },
   {
     "id": 42,
     "type": "CUBE",
     "question": "多項式を複数の因数の積の形に変形すること",
+    "author": "びぶ*´",
     "answer": "いんすうぶんかい",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 43,
     "type": "CUBE",
     "question": "連立方程式において、一方の式を\n他方の式に代入して解く方法",
+    "author": "びぶ*´",
     "answer": "だいにゅうほう",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 44,
     "type": "CUBE",
     "question": "平面図形をある直線の周りに\n回転させることで得られる立体",
+    "author": "びぶ*´",
     "answer": "かいてんたい",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 45,
     "type": "CUBE",
     "question": "全体の度数に対する、ある階級の度数の割合",
+    "author": "びぶ*´",
     "answer": "そうたいどすう",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 46,
     "type": "CUBE",
     "question": "電気信号の増幅やスイッチングなどに\n用いられる半導体素子",
+    "author": "びぶ*´",
     "answer": "トランジスタ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 47,
     "type": "CUBE",
     "question": "導線を円筒状に何重にも巻いたコイル",
+    "author": "びぶ*´",
     "answer": "ソレノイド",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 48,
     "type": "CUBE",
     "question": "金箔にアルファ粒子を照射する実験などを通じて、\n原子核の存在を明らかにした物理学者",
+    "author": "びぶ*´",
     "answer": "ラザフォード",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 49,
     "type": "CUBE",
     "question": "特殊相対性理論や一般相対性理論を提唱した\n物理学者",
+    "author": "びぶ*´",
     "answer": "アインシュタイン",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 50,
     "type": "CUBE",
     "question": "物体の質量と速度の積で表されるベクトル量",
+    "author": "びぶ*´",
     "answer": "うんどうりょう",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 51,
     "type": "CUBE",
     "question": "摩擦や空気抵抗などによって、\n時間とともに振幅が小さくなる振動",
+    "author": "びぶ*´",
     "answer": "げんすいしんどう",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 52,
     "type": "CUBE",
     "question": "物質に光を照射することで、\nその物質から電子が放出される現象",
+    "author": "びぶ*´",
     "answer": "こうでんこうか",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 53,
     "type": "CUBE",
     "question": "元素の性質の周期性に着目して\n周期表を作成したロシアの化学者",
+    "author": "びぶ*´",
     "answer": "メンデレーエフ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 54,
     "type": "CUBE",
     "question": "分子式C2H2で表される、炭素間に\n三重結合を持つ最も単純な炭化水素",
+    "author": "びぶ*´",
     "answer": "アセチレン",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 55,
     "type": "CUBE",
     "question": "分子式C6H6で表される、6個の炭素原子からなる\n環状構造を持つ芳香族炭化水素",
+    "author": "びぶ*´",
     "answer": "ベンゼン",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 56,
     "type": "CUBE",
     "question": "分子式C3H8O3で表される、\n3個のヒドロキシ基を持つアルコール",
+    "author": "びぶ*´",
     "answer": "グリセリン",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 57,
     "type": "CUBE",
     "question": "植物の細胞壁の主成分である、\nグルコースが多数結合した多糖類",
+    "author": "びぶ*´",
     "answer": "セルロース",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 58,
     "type": "CUBE",
     "question": "ショ糖とも呼ばれる、\nグルコースとフルクトースからなる二糖類",
+    "author": "びぶ*´",
     "answer": "スクロース",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 59,
     "type": "CUBE",
     "question": "エチレンを付加重合させることで得られる\n合成樹脂",
+    "author": "びぶ*´",
     "answer": "ポリエチレン",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 60,
     "type": "CUBE",
     "question": "少量の酸や塩基を加えても、\npHが大きく変化しにくい溶液",
+    "author": "びぶ*´",
     "answer": "かんしょうえき",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 61,
     "type": "CUBE",
     "question": "細胞呼吸によってATPを合成する働きを\n主に担う細胞小器官",
+    "author": "びぶ*´",
     "answer": "ミトコンドリア",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 62,
     "type": "CUBE",
     "question": "塩基・糖・リン酸からなる、\nDNAやRNAを構成する基本単位",
+    "author": "びぶ*´",
     "answer": "ヌクレオチド",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 63,
     "type": "CUBE",
     "question": "DNAがヒストンの複合体に巻き付くことで\n形成されるクロマチンの基本構造",
+    "author": "びぶ*´",
     "answer": "ヌクレオソーム",
-    "difficulty": "HARD",
-    "author": "びぶ*´"
+    "difficulty": "HARD"
   },
   {
     "id": 64,
     "type": "CUBE",
     "question": "葉緑体の内部に存在し、\n光合成の光化学反応が行われる膜状構造",
+    "author": "びぶ*´",
     "answer": "チラコイド",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 65,
     "type": "CUBE",
     "question": "膵臓のランゲルハンス島のA細胞から分泌され、\n血糖濃度を上昇させるホルモン",
+    "author": "びぶ*´",
     "answer": "グルカゴン",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 66,
     "type": "CUBE",
     "question": "植物の細胞分裂を促進し、葉の老化を遅らせる\n作用などを持つ植物ホルモン",
+    "author": "びぶ*´",
     "answer": "サイトカイニン",
-    "difficulty": "HARD",
-    "author": "びぶ*´"
+    "difficulty": "HARD"
   },
   {
     "id": 67,
     "type": "CUBE",
     "question": "赤色光や遠赤色光を受容し、植物の発芽や\n花芽形成などの調節に関与する光受容体",
+    "author": "びぶ*´",
     "answer": "フィトクロム",
-    "difficulty": "HARD",
-    "author": "びぶ*´"
+    "difficulty": "HARD"
   },
   {
     "id": 68,
     "type": "CUBE",
     "question": "生体の内部環境を一定の範囲に\n維持しようとする性質",
+    "author": "びぶ*´",
     "answer": "ホメオスタシス",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 69,
     "type": "CUBE",
     "question": "地殻と最上部マントルからなる、\n地球表層の硬い岩石の層",
+    "author": "びぶ*´",
     "answer": "リソスフェア",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 70,
     "type": "CUBE",
     "question": "太平洋赤道域の中部から東部にかけて、\n海面水温が平年より高い状態が続く現象",
+    "author": "びぶ*´",
     "answer": "エルニーニョ",
-    "difficulty": "EASY",
-    "author": "びぶ*´"
+    "difficulty": "EASY"
   },
   {
     "id": 71,
     "type": "CUBE",
     "question": "太陽の縁から炎のように突き出して見える\nプラズマの構造",
+    "author": "びぶ*´",
     "answer": "プロミネンス",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 72,
     "type": "CUBE",
     "question": "関数の積の微分公式を利用して\n積分を求める方法",
+    "author": "びぶ*´",
     "answer": "ぶぶんせきぶん",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 73,
     "type": "CUBE",
     "question": "平均を中心とする左右対称な釣鐘型の確率分布",
+    "author": "びぶ*´",
     "answer": "せいきぶんぷ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
   },
   {
     "id": 74,
     "type": "CUBE",
     "question": "ある数列に名を残す数学者",
+    "author": "びぶ*´",
     "answer": "フィボナッチ",
-    "difficulty": "NORMAL",
-    "author": "びぶ*´"
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 75,
+    "type": "CUBE",
+    "question": "細胞内で不要になったタンパク質や\n細胞小器官を分解する小胞",
+    "author": "びぶ*´",
+    "answer": "リソソーム",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 76,
+    "type": "CUBE",
+    "question": "血液中のグルコース濃度を低下させる\n膵臓ランゲルハンス島B細胞由来のホルモン",
+    "author": "びぶ*´",
+    "answer": "インスリン",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 77,
+    "type": "CUBE",
+    "question": "mRNAの遺伝情報をもとに、アミノ酸を結合\nさせてタンパク質を合成する細胞小器官",
+    "author": "びぶ*´",
+    "answer": "リボソーム",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 78,
+    "type": "CUBE",
+    "question": "血液中のグルコース濃度を上昇させる\n膵臓ランゲルハンス島A細胞由来のホルモン",
+    "author": "びぶ*´",
+    "answer": "グルカゴン",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 79,
+    "type": "CUBE",
+    "question": "副腎髄質から分泌され、心拍数の増加や\n血糖値の上昇などを引き起こすホルモン",
+    "author": "びぶ*´",
+    "answer": "アドレナリン",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 80,
+    "type": "CUBE",
+    "question": "アメリカの生化学者エイベルが命名した、\nアドレナリンの別名としても知られるホルモン",
+    "author": "びぶ*´",
+    "answer": "エピネフリン",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 81,
+    "type": "CUBE",
+    "question": "植物の茎や根の細胞伸長を促進し、\n頂芽優勢や屈性などに関与する植物ホルモン",
+    "author": "びぶ*´",
+    "answer": "オーキシン",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 82,
+    "type": "CUBE",
+    "question": "茎の伸長や種子の発芽促進、\n休眠打破などに関わる植物ホルモン",
+    "author": "びぶ*´",
+    "answer": "ジベレリン",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 83,
+    "type": "CUBE",
+    "question": "気体の状態で作用し、果実の成熟や\n落葉のための離層形成を促す植物ホルモン",
+    "author": "びぶ*´",
+    "answer": "エチレン",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 84,
+    "type": "CUBE",
+    "question": "分散質が分散媒中に均一に分散し、\n光を当てるとチンダル現象を示す状態",
+    "author": "びぶ*´",
+    "answer": "コロイド",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 85,
+    "type": "CUBE",
+    "question": "ベンゼン環が6個平面状に縮合した構造を持ち、\n特有の芳香を持つ無色の結晶",
+    "author": "びぶ*´",
+    "answer": "ナフタレン",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 86,
+    "type": "CUBE",
+    "question": "ベンゼン環の水素原子1個を\nヒドロキシ基で置換した芳香族化合物",
+    "author": "びぶ*´",
+    "answer": "フェノール",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 87,
+    "type": "CUBE",
+    "question": "炭素原子60個がサッカーボール状の\nかご型構造をとる炭素の同素体",
+    "author": "びぶ*´",
+    "answer": "フラーレン",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 88,
+    "type": "CUBE",
+    "question": "1811年に同体積の気体は同温・同圧で\n同数の分子を含むという仮説を唱えた人物",
+    "author": "びぶ*´",
+    "answer": "アボガドロ",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 89,
+    "type": "CUBE",
+    "question": "mRNA上の連続する3つの塩基配列で、\n1つのアミノ酸や終止を指定する単位",
+    "author": "びぶ*´",
+    "answer": "コドン",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 90,
+    "type": "CUBE",
+    "question": "tRNAが持つ、mRNA上のコドンと\n相補的に結合する3つの塩基配列",
+    "author": "びぶ*´",
+    "answer": "アンチコドン",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 91,
+    "type": "CUBE",
+    "question": "真核生物のmRNA前駆体からイントロンを除き、\nエキソン同士をつなぎ合わせる過程",
+    "author": "びぶ*´",
+    "answer": "スプライシング",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 92,
+    "type": "CUBE",
+    "question": "原核生物で見られる、機能的に関連する\n複数の遺伝子群と調節領域のまとまり",
+    "author": "びぶ*´",
+    "answer": "オペロン",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 93,
+    "type": "CUBE",
+    "question": "細菌などの細胞内で染色体DNAとは別に\n独立して存在する環状の2本鎖DNA",
+    "author": "びぶ*´",
+    "answer": "プラスミド",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 94,
+    "type": "CUBE",
+    "question": "神経細胞同士や神経細胞と効果器の間にある、\n情報伝達の接合部",
+    "author": "びぶ*´",
+    "answer": "シナプス",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 95,
+    "type": "CUBE",
+    "question": "気温や降水量などの気候条件や植生をもとに\n区分される、広域の生物群系",
+    "author": "びぶ*´",
+    "answer": "バイオーム",
+    "difficulty": "EASY"
+  },
+  {
+    "id": 96,
+    "type": "CUBE",
+    "question": "向きと大きさを持つ量",
+    "author": "びぶ*´",
+    "answer": "ベクトル",
+    "difficulty": "NORMAL"
+  },
+  {
+    "id": 97,
+    "type": "CUBE",
+    "question": "大きさだけを持つ量",
+    "author": "びぶ*´",
+    "answer": "スカラー",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 98,
+    "type": "CUBE",
+    "question": "円が直線上を滑らずに転がるときの\n定点の軌跡",
+    "author": "びぶ*´",
+    "answer": "サイクロイド",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 99,
+    "type": "CUBE",
+    "question": "心臓形とも呼ばれる極方程式の曲線",
+    "author": "びぶ*´",
+    "answer": "カージオイド",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 100,
+    "type": "CUBE",
+    "question": "星芒形とも呼ばれる、定円の内側を\n半径1/4の円が転がるときの軌跡",
+    "author": "びぶ*´",
+    "answer": "アステロイド",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 101,
+    "type": "CUBE",
+    "question": "円に内接・外接する正96角形を用いて、\n円周率の近似値を求めた古代ギリシャの数学者",
+    "author": "びぶ*´",
+    "answer": "アルキメデス",
+    "difficulty": "NORMAL"
   }
 ]

@@ -4,21 +4,24 @@
     "type": "KATAKANA",
     "question": "細胞内でエネルギー産生を担い\nATPの合成が行われる\n細胞小器官は何？",
     "answer": "ミトコンドリア",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
     "type": "KATAKANA",
     "question": "地球の大気中に存在し\n太陽からの有害な紫外線を吸収する\n酸素原子3個からなる分子は何？",
     "answer": "オゾン",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
     "type": "KATAKANA",
     "question": "細胞内でタンパク質の合成を行い\nメッセンジャーRNAの情報をもとに\nアミノ酸をつなぎ合わせる構造体は何？",
     "answer": "リボソーム",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -26,6 +29,7 @@
     "question": "この公式の名前は「〇〇〇〇の公式」？",
     "answer": "オイラー",
     "difficulty": "NORMAL",
-    "image": "../images/math/euler_formula.png"
+    "image": "../images/math/euler_formula.png",
+    "author": "びぶ*´"
   }
 ]

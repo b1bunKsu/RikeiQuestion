@@ -5,7 +5,8 @@
     "question": "複数の前提を積み重ねて根拠付けする方法",
     "hint": "演繹法",
     "answer": "えんえきほう",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
@@ -13,7 +14,8 @@
     "question": "複数の具体的な例から根拠付けする方法",
     "hint": "帰納法",
     "answer": "きのうほう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
@@ -21,7 +23,8 @@
     "question": "ある事柄が真実として認められる確実性の度合い",
     "hint": "蓋然性",
     "answer": "がいぜんせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
@@ -29,7 +32,8 @@
     "question": "もろくて弱い性質のこと",
     "hint": "脆弱性",
     "answer": "ぜいじゃくせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
@@ -37,7 +41,8 @@
     "question": "数列の隣り合う項や前の項との関係を数式で表したもの",
     "hint": "漸化式",
     "answer": "ぜんかしき",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
@@ -45,7 +50,8 @@
     "question": "景色が空中に浮かんで見える現象",
     "hint": "蜃気楼",
     "answer": "しんきろう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
@@ -53,7 +59,8 @@
     "question": "石灰岩が溶けてできた洞窟",
     "hint": "鍾乳洞",
     "answer": "しょうにゅうどう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
@@ -61,7 +68,8 @@
     "question": "炭酸カルシウムを主成分とする炭酸塩鉱物",
     "hint": "方解石",
     "answer": "ほうかいせき",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
@@ -69,7 +77,8 @@
     "question": "分子の熱運動がほぼ止まる温度",
     "hint": "絶対零度",
     "answer": "ぜったいれいど",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
@@ -77,7 +86,8 @@
     "question": "分数の分母と分子を隔てる横棒をこう言います",
     "hint": "括線",
     "answer": "かっせん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 11,
@@ -85,7 +95,8 @@
     "question": "2数の最大公約数を求めるアルゴリズムは\n「ユークリッドの〇〇〇」？",
     "hint": "互除法",
     "answer": "ごじょほう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 12,
@@ -93,7 +104,8 @@
     "question": "異なる生物が、互いに利益を得る関係",
     "hint": "相利共生",
     "answer": "そうりきょうせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 13,
@@ -101,7 +113,8 @@
     "question": "地層が横方向から圧縮され、波状に曲がる地質構造",
     "hint": "褶曲",
     "answer": "しゅうきょく",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 14,
@@ -109,7 +122,8 @@
     "question": "ある集団の遺伝子頻度が、偶然によって世代ごとに\n変化する現象",
     "hint": "遺伝的浮動",
     "answer": "いでんてきふどう",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 15,
@@ -117,7 +131,8 @@
     "question": "海底に堆積した砂や泥が固結して形成される岩石",
     "hint": "堆積岩",
     "answer": "たいせきがん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 16,
@@ -125,7 +140,8 @@
     "question": "不定積分で出てくる任意の定数",
     "hint": "積分定数",
     "answer": "せきぶんていすう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 17,
@@ -133,7 +149,8 @@
     "question": "手足などの震えを医療用語で？",
     "hint": "振戦",
     "answer": "しんせん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 18,
@@ -141,7 +158,8 @@
     "question": "脚の付け根の部分",
     "hint": "鼠径部",
     "answer": "そけいぶ",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 19,
@@ -149,7 +167,8 @@
     "question": "吐き気を医療用語で？",
     "hint": "悪心",
     "answer": "おしん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 20,
@@ -157,7 +176,8 @@
     "question": "咳を医療用語で？",
     "hint": "咳嗽",
     "answer": "がいそう",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 21,
@@ -165,7 +185,8 @@
     "question": "飲み込むことを医療用語で？",
     "hint": "嚥下",
     "answer": "えんげ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 22,
@@ -173,7 +194,8 @@
     "question": "歯が生えることを医療用語で？",
     "hint": "萌出",
     "answer": "ほうしゅつ",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 23,
@@ -181,7 +203,8 @@
     "question": "データなどが1か所に集中して激しく混み合う状態",
     "hint": "輻輳",
     "answer": "ふくそう",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 24,
@@ -189,7 +212,8 @@
     "question": "植物が群がって生えること",
     "hint": "叢生",
     "answer": "そうせい",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 25,
@@ -197,7 +221,8 @@
     "question": "しゃっくりはこれの痙攣によるもの",
     "hint": "横隔膜",
     "answer": "おうかくまく",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 26,
@@ -205,7 +230,8 @@
     "question": "2乗するとマイナスになる数",
     "hint": "虚数",
     "answer": "きょすう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 27,
@@ -213,7 +239,8 @@
     "question": "同じ数を繰り返し掛ける演算",
     "hint": "冪乗",
     "answer": "べきじょう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 28,
@@ -221,7 +248,8 @@
     "question": "光のスペクトルが長波長側へずれる現象",
     "hint": "赤方偏移",
     "answer": "せきほうへんい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 29,
@@ -229,7 +257,8 @@
     "question": "異なるものからいくつか選び\n順序を考えて並べる方法の数",
     "hint": "順列",
     "answer": "じゅんれつ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 30,
@@ -237,7 +266,8 @@
     "question": "種をまくこと",
     "hint": "播種",
     "answer": "はしゅ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 31,
@@ -245,7 +275,8 @@
     "question": "回転している物体の回転軸が、別の軸を中心にして\n円を描くようにゆっくりと向きを変える現象",
     "hint": "歳差",
     "answer": "さいさ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 32,
@@ -253,7 +284,8 @@
     "question": "仰向けを医療用語で？",
     "hint": "仰臥位",
     "answer": "ぎょうがい",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 33,
@@ -261,7 +293,8 @@
     "question": "うつ伏せを医療用語で？",
     "hint": "腹臥位",
     "answer": "ふくがい",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 34,
@@ -269,7 +302,8 @@
     "question": "細胞培養において増殖した細胞の一部を\n新しい培養容器と新鮮な培地に移し替える操作",
     "hint": "継代",
     "answer": "けいだい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 35,
@@ -277,7 +311,8 @@
     "question": "核酸の塩基同士が特定の組み合わせで結合する性質",
     "hint": "相補性",
     "answer": "そうほせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 36,
@@ -285,7 +320,8 @@
     "question": "発生生物学で、胚の各部分が将来どのような\n組織や器官に分化するかを示すもの",
     "hint": "予定運命",
     "answer": "よていうんめい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 37,
@@ -293,7 +329,8 @@
     "question": "生物が刺激の方向に応じて移動する性質",
     "hint": "趨性",
     "answer": "すうせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 38,
@@ -301,7 +338,8 @@
     "question": "生物が新たな環境条件に生理的に適応すること",
     "hint": "馴化",
     "answer": "じゅんか",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 39,
@@ -309,7 +347,8 @@
     "question": "種子から芽が出ること",
     "hint": "発芽",
     "answer": "はつが",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 40,
@@ -317,7 +356,8 @@
     "question": "種子の発芽時に現れる最初の葉",
     "hint": "子葉",
     "answer": "しよう",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 41,
@@ -325,7 +365,8 @@
     "question": "花粉を作る花の器官",
     "hint": "雄蕊",
     "answer": "おしべ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 42,
@@ -333,7 +374,8 @@
     "question": "受粉後に種子の形成などに関わる花の器官",
     "hint": "雌蕊",
     "answer": "めしべ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 43,
@@ -341,7 +383,8 @@
     "question": "植物が光合成で作った糖から合成する多糖類",
     "hint": "澱粉",
     "answer": "でんぷん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 44,
@@ -349,7 +392,8 @@
     "question": "液体の内部からも気体が発生する現象",
     "hint": "沸騰",
     "answer": "ふっとう",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 45,
@@ -357,7 +401,8 @@
     "question": "液体に混ざった固体をろ紙などで分離する操作",
     "hint": "濾過",
     "answer": "ろか",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 46,
@@ -365,7 +410,8 @@
     "question": "礫を主成分とする堆積岩",
     "hint": "礫岩",
     "answer": "れきがん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 47,
@@ -373,7 +419,8 @@
     "question": "立体の全体的な形を平面上に表した図",
     "hint": "見取図",
     "answer": "みとりず",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 48,
@@ -381,7 +428,8 @@
     "question": "比例関係における一定の比の値",
     "hint": "比例定数",
     "answer": "ひれいていすう",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 49,
@@ -389,7 +437,8 @@
     "question": "胎児と胎盤をつなぐ組織",
     "hint": "臍帯",
     "answer": "さいたい",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 50,
@@ -397,7 +446,8 @@
     "question": "文字にどの値を代入しても成り立つ等式",
     "hint": "恒等式",
     "answer": "こうとうしき",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 51,
@@ -405,7 +455,8 @@
     "question": "直線などが座標軸と交わる点の座標の値",
     "hint": "切片",
     "answer": "せっぺん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 52,
@@ -413,7 +464,8 @@
     "question": "場合の数などを枝分かれする形で表した図",
     "hint": "樹形図",
     "answer": "じゅけいず",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 53,
@@ -421,7 +473,8 @@
     "question": "緑色を呈することが多い鉱物",
     "hint": "橄欖石",
     "answer": "かんらんせき",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 54,
@@ -429,7 +482,8 @@
     "question": "DNAの情報をもとにRNAを合成する過程",
     "hint": "転写",
     "answer": "てんしゃ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 55,
@@ -437,7 +491,8 @@
     "question": "mRNAの情報をもとにタンパク質を合成する過程",
     "hint": "翻訳",
     "answer": "ほんやく",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 56,
@@ -445,7 +500,8 @@
     "question": "頂芽が側芽の成長を抑制する現象",
     "hint": "頂芽優勢",
     "answer": "ちょうがゆうせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 57,
@@ -453,7 +509,8 @@
     "question": "鉱物が特定の方向に沿って割れる性質",
     "hint": "劈開",
     "answer": "へきかい",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 58,
@@ -461,7 +518,8 @@
     "question": "光のスペクトルが短波長側へずれる現象",
     "hint": "青方偏移",
     "answer": "せいほうへんい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 59,
@@ -469,7 +527,8 @@
     "question": "除法によって生じる余り",
     "hint": "剰余",
     "answer": "じょうよ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 60,
@@ -477,7 +536,8 @@
     "question": "要素を一つも持たない集合",
     "hint": "空集合",
     "answer": "くうしゅうごう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 61,
@@ -485,7 +545,8 @@
     "question": "関数がその近傍で最大となる値",
     "hint": "極大値",
     "answer": "きょくだいち",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 62,
@@ -493,7 +554,8 @@
     "question": "関数がその近傍で最小となる値",
     "hint": "極小値",
     "answer": "きょくしょうち",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 63,
@@ -501,7 +563,8 @@
     "question": "曲線の凹凸が切り替わる点",
     "hint": "変曲点",
     "answer": "へんきょくてん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 64,
@@ -509,7 +572,8 @@
     "question": "エステルを塩基によって加水分解する反応",
     "hint": "鹸化",
     "answer": "けんか",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 65,
@@ -517,7 +581,8 @@
     "question": "小分子の脱離などを伴って分子同士が結合する反応",
     "hint": "縮合",
     "answer": "しゅくごう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 66,
@@ -525,7 +590,8 @@
     "question": "体内環境を一定の範囲に維持する性質",
     "hint": "恒常性",
     "answer": "こうじょうせい",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 67,
@@ -533,7 +599,8 @@
     "question": "受精卵が繰り返し細胞分裂する過程",
     "hint": "卵割",
     "answer": "らんかつ",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 68,
@@ -541,7 +608,8 @@
     "question": "曲線が限りなく近づいていく直線",
     "hint": "漸近線",
     "answer": "ぜんきんせん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 69,
@@ -549,7 +617,8 @@
     "question": "関数の瞬間的な変化率を求める操作",
     "hint": "微分",
     "answer": "びぶん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 70,
@@ -557,6 +626,7 @@
     "question": "原始関数や区間における量の累積を求める操作",
     "hint": "積分",
     "answer": "せきぶん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   }
 ]

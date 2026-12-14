@@ -4,69 +4,79 @@
     "type": "KANA",
     "question": "物体に働く、地球の中心に向かって\n引き寄せる力を何という？",
     "answer": "じゅうりょく",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 2,
     "type": "KANA",
     "question": "水が冷やされて固体になる現象を何という？",
     "answer": "ぎょうこ",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 3,
     "type": "KANA",
     "question": "地球の表面を覆う、窒素や酸素などからなる\n気体の集まりを何という？",
     "answer": "たいき",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 4,
     "type": "KANA",
     "question": "植物が光のエネルギーを利用して、\n二酸化炭素と水から有機物を\n合成する働きを何という？",
     "answer": "こうごうせい",
-    "difficulty": "EASY"
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   },
   {
     "id": 5,
     "type": "KANA",
     "question": "数学において、ある数を掛け合わせると\n1になるような数を、元の数の何という？",
     "answer": "ぎゃくすう",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 6,
     "type": "KANA",
     "question": "地震が発生した地下の場所を何という？",
     "answer": "しんげん",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 7,
     "type": "KANA",
     "question": "生物の細胞分裂において、染色体が\n細胞の赤道面に並ぶ時期を何という？",
     "answer": "ちゅうき",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 8,
     "type": "KANA",
     "question": "化学反応において、物質が電子を失うことを\n何という？",
     "answer": "さんか",
-    "difficulty": "NORMAL"
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   },
   {
     "id": 9,
     "type": "KANA",
     "question": "数学において、ある関数の導関数を\n求める操作を何という？",
     "answer": "びぶん",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   },
   {
     "id": 10,
     "type": "KANA",
     "question": "量子力学において、粒子の位置と運動量を\n同時に任意の精度で確定できないという原理を\n「〇〇〇性原理」という？〇の漢字をひらがなで\n答えなさい",
     "answer": "ふかくてい",
-    "difficulty": "HARD"
+    "difficulty": "HARD",
+    "author": "びぶ*´"
   }
 ]

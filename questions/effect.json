@@ -628,5 +628,284 @@
     "answer": "せきぶん",
     "difficulty": "NORMAL",
     "author": "びぶ*´"
+  },
+  {
+    "id": 71,
+    "type": "EFFECT",
+    "question": "二次方程式の解の種類を調べる式",
+    "hint": "判別式",
+    "answer": "はんべつしき",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 72,
+    "type": "EFFECT",
+    "question": "集合において、条件を満たす要素の集まり",
+    "hint": "真理集合",
+    "answer": "しんりしゅうごう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 73,
+    "type": "EFFECT",
+    "question": "命題の仮定と結論を入れ替えたもの",
+    "hint": "逆",
+    "answer": "ぎゃく",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 74,
+    "type": "EFFECT",
+    "question": "命題の仮定と結論をそれぞれ否定し、入れ替えたもの",
+    "hint": "対偶",
+    "answer": "たいぐう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 75,
+    "type": "EFFECT",
+    "question": "結論を否定して矛盾を導く証明法",
+    "hint": "背理法",
+    "answer": "はいりほう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 76,
+    "type": "EFFECT",
+    "question": "隣り合う項の差が一定である数列",
+    "hint": "等差数列",
+    "answer": "とうさすうれつ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 77,
+    "type": "EFFECT",
+    "question": "隣り合う項の比が一定である数列",
+    "hint": "等比数列",
+    "answer": "とうひすうれつ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 78,
+    "type": "EFFECT",
+    "question": "円周の長さと直径の比",
+    "hint": "円周率",
+    "answer": "えんしゅうりつ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 79,
+    "type": "EFFECT",
+    "question": "指数関数や対数関数の基準となる数",
+    "hint": "底",
+    "answer": "てい",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 80,
+    "type": "EFFECT",
+    "question": "二つのベクトルが垂直のとき0になる演算値",
+    "hint": "内積",
+    "answer": "ないせき",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 81,
+    "type": "EFFECT",
+    "question": "起こる可能性が全くない事象",
+    "hint": "空事象",
+    "answer": "くうじしょう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 82,
+    "type": "EFFECT",
+    "question": "ある事象が起こらないという事象",
+    "hint": "余事象",
+    "answer": "よじしょう",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 83,
+    "type": "EFFECT",
+    "question": "二つの事象の一方の起こることが\n他方の起こる確率に影響しない性質",
+    "hint": "独立",
+    "answer": "どくりつ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 84,
+    "type": "EFFECT",
+    "question": "同じ試行を独立に繰り返す試行",
+    "hint": "反復試行",
+    "answer": "はんぷくしこう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 85,
+    "type": "EFFECT",
+    "question": "確率変数がとる値の平均として得られる\n期待される値",
+    "hint": "期待値",
+    "answer": "きたいち",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 86,
+    "type": "EFFECT",
+    "question": "関数の平均変化率において\nxの変化量を0に近づけた極限値",
+    "hint": "微分係数",
+    "answer": "びぶんけいすう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 87,
+    "type": "EFFECT",
+    "question": "関数を微分して得られる関数",
+    "hint": "導関数",
+    "answer": "どうかんすう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 88,
+    "type": "EFFECT",
+    "question": "接点を通って接線に垂直に交わる直線",
+    "hint": "法線",
+    "answer": "ほうせん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 89,
+    "type": "EFFECT",
+    "question": "微分すると f(x) になる関数 F(x)のこと",
+    "hint": "原始関数",
+    "answer": "げんしかんすう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 90,
+    "type": "EFFECT",
+    "question": "定積分の計算で、積分範囲の上端と下端の\n差として表される量",
+    "hint": "定積分",
+    "answer": "ていせきぶん",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 91,
+    "type": "EFFECT",
+    "question": "三角形の3つの内角の二等分線が交わる点",
+    "hint": "内心",
+    "answer": "ないしん",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 92,
+    "type": "EFFECT",
+    "question": "三角形の3辺の垂直二等分線が交わる点",
+    "hint": "外心",
+    "answer": "がいしん",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 93,
+    "type": "EFFECT",
+    "question": "三角形の各頂点と対辺の中点を結ぶ線分が交わる点",
+    "hint": "重心",
+    "answer": "じゅうしん",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 94,
+    "type": "EFFECT",
+    "question": "一定の条件を満たして動く点が描く図形",
+    "hint": "軌跡",
+    "answer": "きせき",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 95,
+    "type": "EFFECT",
+    "question": "楕円や双曲線の形を決定づける定点",
+    "hint": "焦点",
+    "answer": "しょうてん",
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 96,
+    "type": "EFFECT",
+    "question": "1からその自然数までのすべての自然数の積",
+    "hint": "階乗",
+    "answer": "かいじょう",
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 97,
+    "type": "EFFECT",
+    "question": "原子番号は同じで、質量数が異なる原子同士の関係",
+    "hint": "同位体",
+    "answer": "どういたい",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 98,
+    "type": "EFFECT",
+    "question": "同じ元素の原子からなり、性質が異なる単体同士の関係",
+    "hint": "同素体",
+    "answer": "どうそたい",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 99,
+    "type": "EFFECT",
+    "question": "炭素の同素体のうち、層状構造をもち電気伝導性がある黒色結晶",
+    "hint": "黒鉛",
+    "answer": "こくえん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 100,
+    "type": "EFFECT",
+    "question": "硫黄の同素体のうち、常温で最も安定な黄色塊状の結晶",
+    "hint": "斜方硫黄",
+    "answer": "しゃほういおう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 101,
+    "type": "EFFECT",
+    "question": "硫黄の同素体のうち、融解した硫黄を冷やすと生じる針状結晶",
+    "hint": "単斜硫黄",
+    "answer": "たんしゃいおう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   }
 ]

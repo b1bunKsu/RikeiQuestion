@@ -78,5 +78,164 @@
     "answer": "ふかくてい",
     "difficulty": "HARD",
     "author": "びぶ*´"
+  },
+  {
+    "id": 11,
+    "type": "KANA",
+    "question": "花の中心にあり、先端にやくがついて\n花粉をつくる部分を何という？",
+    "answer": "おしべ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 12,
+    "type": "KANA",
+    "question": "花の中心にあり、根元に子房がある\n部分を何という？",
+    "answer": "めしべ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 13,
+    "type": "KANA",
+    "question": "おしべの花粉がめしべの柱頭につく\nことを何という？",
+    "answer": "じゅふん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 14,
+    "type": "KANA",
+    "question": "種子が水・空気・温度などの条件を満たして\n芽を出すことを何という？",
+    "answer": "はつが",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 15,
+    "type": "KANA",
+    "question": "流れる水や波などの働きによって、\n土砂やれきが積もることを何という？",
+    "answer": "たいせき",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 16,
+    "type": "KANA",
+    "question": "流れる水や波などの働きによって、\n地面や岩石が削られることを何という？",
+    "answer": "しんしょく",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 17,
+    "type": "KANA",
+    "question": "鉄を引きつける力を持つ物体のことを\n何という？",
+    "answer": "じしゃく",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 18,
+    "type": "KANA",
+    "question": "光をさえぎる物体の後ろ側に、\n光が当たらずにできる暗い部分を\n何という？",
+    "answer": "かげ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 19,
+    "type": "KANA",
+    "question": "地球が地軸を中心として、およそ1日で\n1回転する動きを何という？",
+    "answer": "じてん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 20,
+    "type": "KANA",
+    "question": "地球が太陽の周りを、およそ1年かけて\n1周する動きを何という？",
+    "answer": "こうてん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 21,
+    "type": "KANA",
+    "question": "植物の葉の裏側などに多くあり、\n水蒸気や酸素などの出入り口となる小さな穴を\n何という？",
+    "answer": "きこう",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 22,
+    "type": "KANA",
+    "question": "植物が根から取り入れた水を、\n水蒸気として葉などから空気中へ出す働きを\n何という？",
+    "answer": "じょうさん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 23,
+    "type": "KANA",
+    "question": "昆虫の体はを構成する3つの部分のうち、1つ答えなさい",
+    "answer": [
+      "あたま",
+      "はら",
+      "むね",
+      "とうぶ",
+      "きょうぶ",
+      "ふくぶ"
+    ],
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 24,
+    "type": "KANA",
+    "question": "口の中ででんぷんを糖に変える働きを持つ\n消化液を何という？",
+    "answer": "だえき",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 25,
+    "type": "KANA",
+    "question": "てこの働きで、力点と作用点のほかに\n支える中心となる点を何という？",
+    "answer": "してん",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 26,
+    "type": "KANA",
+    "question": "水蒸気を含んだ空気が冷やされて、\n小さな水滴や氷の粒が集まってできたものを\n何という？",
+    "answer": "くも",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 27,
+    "type": "KANA",
+    "question": "れき・砂・泥・火山灰などが層状に\n重なったものを何という？",
+    "answer": "ちそう",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 28,
+    "type": "KANA",
+    "question": "月が太陽と地球の間に入り、太陽の\n一部または全部が隠れて見える現象を\n何という？",
+    "answer": "にっしょく",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 29,
+    "type": "KANA",
+    "question": "物質が水にとけて均一になり、\n時間がたっても濁ったり沈んだりしない\n液を何という？",
+    "answer": "すいようえき",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
   }
 ]

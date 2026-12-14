@@ -31,5 +31,232 @@
     "difficulty": "NORMAL",
     "image": "../images/math/euler_formula.png",
     "author": "びぶ*´"
+  },
+  {
+    "id": 5,
+    "type": "KATAKANA",
+    "question": "川や池などにすみ、背びれと尻びれの\n切れ込みの位置に特徴がある小さな魚を\n何という？",
+    "answer": "メダカ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 6,
+    "type": "KATAKANA",
+    "question": "おたまじゃくしから成長して、水中だけでなく\n陸上でも暮らせるようになる生き物を\n何という？",
+    "answer": "カエル",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 7,
+    "type": "KATAKANA",
+    "question": "幼虫がキャベツやブロッコリーなどの\n葉を食べて育つ、白い羽のチョウを\n何という？",
+    "answer": "モンシロチョウ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 8,
+    "type": "KATAKANA",
+    "question": "夏に黄色い花を咲かせ、つるを伸ばして\n育つ植物で、実がたわしなどにも使われる\nものを何という？",
+    "answer": "ヘチマ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 9,
+    "type": "KATAKANA",
+    "question": "植物の茎や葉などに集まり、汁を吸う\n小さな昆虫を何という？",
+    "answer": "アブラムシ",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 10,
+    "type": "KATAKANA",
+    "question": "液体燃料を入れて火をつけ、実験で\n物をあたためるときに使う器具を\n何という？",
+    "answer": "アルコールランプ",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 11,
+    "type": "KATAKANA",
+    "question": "冬の南の空に見え、三ツ星やベテルギウス\nなどの星で知られる星座は\n何座？",
+    "answer": "オリオン",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 12,
+    "type": "KATAKANA",
+    "question": "Wの形に並んだ5つの明るい星が特徴で、\n北極星を探す目印にもなる星座は\n何座？",
+    "answer": [
+      "カシオペヤ",
+      "カシオペア"
+    ],
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 13,
+    "type": "KATAKANA",
+    "question": "夏の大三角を構成する星を1つ答えなさい",
+    "answer": [
+      "ベガ",
+      "デネブ",
+      "アルタイル"
+    ],
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 14,
+    "type": "KATAKANA",
+    "question": "冬の大三角を構成する星を1つ答えなさい",
+    "answer": [
+      "シリウス",
+      "プロキオン",
+      "ベテルギウス"
+    ],
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 15,
+    "type": "KATAKANA",
+    "question": "地震の規模を表す指標を何という？",
+    "answer": "マグニチュード",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 16,
+    "type": "KATAKANA",
+    "question": "刺激臭があり、水に非常によく溶けて\nアルカリ性を示す気体を何という？",
+    "answer": "アンモニア",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 17,
+    "type": "KATAKANA",
+    "question": "原子や原子の集まりが、電子を受け取るか\n放すかして電気を帯びた粒子を何という？",
+    "answer": "イオン",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 18,
+    "type": "KATAKANA",
+    "question": "物体が他の物体に対して仕事をする\n能力のことを何という？",
+    "answer": "エネルギー",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 19,
+    "type": "KATAKANA",
+    "question": "地球の表面を覆う十数枚の硬い岩盤の\nことを何という？",
+    "answer": "プレート",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 20,
+    "type": "KATAKANA",
+    "question": "地下の深いところで岩石がどろどろに\nとけた物質を何という？",
+    "answer": "マグマ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 21,
+    "type": "KATAKANA",
+    "question": "植物の細胞などで、光合成の場となる\n緑色の色素を何という？",
+    "answer": "クロロフィル",
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 22,
+    "type": "KATAKANA",
+    "question": "共有結合の結晶のうち、炭素原子が\n正四面体構造をとって立体網目状に\nつながった物質を何という？",
+    "answer": "ダイヤモンド",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 23,
+    "type": "KATAKANA",
+    "question": "分子内にカルボキシ基とアミノ基を\nあわせもつ有機化合物の総称は\n「〇〇〇酸」？〇の部分を答えなさい",
+    "answer": "アミノ酸",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 24,
+    "type": "KATAKANA",
+    "question": "植物の成長や休眠、落葉などに\n関わる植物ホルモンの1つで、気体として\nはたらくものを何という？",
+    "answer": "エチレン",
+    "difficulty": "HARD",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 25,
+    "type": "KATAKANA",
+    "question": "6個の炭素原子が正六角形に結合した\n環状構造をもつ芳香族炭化水素の\n代表的な物質を何という？",
+    "answer": "ベンゼン",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 26,
+    "type": "KATAKANA",
+    "question": "カルボン酸とアルコールが脱水縮合して\n生じる化合物群を何という？",
+    "answer": "エステル",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 27,
+    "type": "KATAKANA",
+    "question": "力のSI単位として用いられる、\n万有引力の法則などにも名を残す\nイギリスの科学者は誰？",
+    "answer": "ニュートン",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 28,
+    "type": "KATAKANA",
+    "question": "二項係数を三角形に並べた「〇〇の三角形」\nに名を残す、確率論や圧力の単位でも\n知られるフランスの数学者は誰？",
+    "answer": "パスカル",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 29,
+    "type": "KATAKANA",
+    "question": "直角三角形の3辺の長さの関係を表す\n三平方の定理の別名にも名を残す\n古代ギリシャの数学者は誰？",
+    "answer": "ピタゴラス",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 30,
+    "type": "KATAKANA",
+    "question": "座標平面の考案や「我思う、ゆえに我あり」\nの言葉で知られるフランスの哲学者・\n数学者は誰？",
+    "answer": "デカルト",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 31,
+    "type": "KATAKANA",
+    "question": "問題を解くための明確な手順や\n計算方法のことを何という？",
+    "answer": "アルゴリズム",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
   }
 ]

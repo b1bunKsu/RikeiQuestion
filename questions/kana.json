@@ -178,7 +178,7 @@
   {
     "id": 23,
     "type": "KANA",
-    "question": "昆虫の体を構成する3つの部分のうち、1つ答えなさい",
+    "question": "昆虫の体はを構成する3つの部分のうち、1つ答えなさい",
     "answer": [
       "あたま",
       "はら",
@@ -236,6 +236,30 @@
     "question": "物質が水にとけて均一になり、\n時間がたっても濁ったり沈んだりしない\n液を何という？",
     "answer": "すいようえき",
     "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 30,
+    "type": "KANA",
+    "question": "生物の体内で、化学反応を進める働きを\nもつタンパク質を何という？",
+    "answer": "こうそ",
+    "difficulty": "NORMAL",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 31,
+    "type": "KANA",
+    "question": "それ以上、化学的な方法では別の物質に\n分けることができない物質の基本成分を\n何という？",
+    "answer": "げんそ",
+    "difficulty": "EASY",
+    "author": "びぶ*´"
+  },
+  {
+    "id": 32,
+    "type": "KANA",
+    "question": "複数の原子が結びついてできる、物質の\n性質を示す最小の粒子を何という？",
+    "answer": "ぶんし",
+    "difficulty": "EASY",
     "author": "びぶ*´"
   }
 ]

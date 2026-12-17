@@ -1044,5 +1044,37 @@
     "author": "びぶ*´",
     "answer": "height",
     "difficulty": "HARD"
+  },
+  {
+    "id": 132,
+    "type": "REARRANGEMENT",
+    "question": "2の正の平方根の近似値は？",
+    "author": "びぶ*´",
+    "answer": "1.4142135",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 133,
+    "type": "REARRANGEMENT",
+    "question": "3の正の平方根の近似値は？",
+    "author": "びぶ*´",
+    "answer": "1.7320508",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 134,
+    "type": "REARRANGEMENT",
+    "question": "5の正の平方根の近似値は？",
+    "author": "びぶ*´",
+    "answer": "2.2360679",
+    "difficulty": "HARD"
+  },
+  {
+    "id": 135,
+    "type": "REARRANGEMENT",
+    "question": "7の正の平方根の近似値は？",
+    "author": "びぶ*´",
+    "answer": "2.64575",
+    "difficulty": "HARD"
   }
 ]

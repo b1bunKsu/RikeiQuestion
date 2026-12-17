@@ -1881,7 +1881,7 @@
   },
   {
     "id": 138,
-    "type": "ORDER",
+    "type": "ORDER-A",
     "question": "空のキューにA、B、C、Dの順で\nデータを追加したとき、すべて\n取り出される順に選びなさい",
     "choices": [
       "A",
